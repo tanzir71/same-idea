@@ -71,6 +71,8 @@ function row(r, wide) {
   const mix = r.languages?.length > 1 ? r.languages.map(([n, p]) => `${n} ${p}%`).join(', ') : '';
   const change = r.starsSince?.change ? `${r.starsSince.change > 0 ? '+' : ''}${r.starsSince.change} since ${r.starsSince.week}` : '';
   const updated = ago(r.days);
+  // A repo can match a language filter by a language that is not its main one, so show both.
+  const lang = [r.language || 'Mixed', state.language !== r.language && state.language].filter(Boolean).join(', ');
   return el('tr', {},
     el('td', { className: 'rank', textContent: r.rank, title: wide ? `${r.rank} of ${r.of} in ${r.conceptName}` : '' }),
     el('td', { className: 'tool' },
@@ -80,12 +82,12 @@ function row(r, wide) {
         r.isNew ? el('span', { className: 'tag new', textContent: 'New', title: 'Added in the latest round' }) : null,
         r.archived ? el('span', { className: 'tag', textContent: 'Archived' }) : null),
       wide ? `${r.conceptName}. ${r.does}` : r.does,
-      el('div', { className: 'meta' }, ...[`${compact(r.stars)} stars`, `${compact(r.forks)} forks`, size(r.sizeKb), r.language || 'No main language', licenceLabel(r.license), updated === 'Today' ? 'Updated today' : `Updated ${updated} ago`].map((t) => el('span', { textContent: t })))),
+      el('div', { className: 'meta' }, ...[`${compact(r.stars)} stars`, `${compact(r.forks)} forks`, size(r.sizeKb), lang, licenceLabel(r.license), updated === 'Today' ? 'Updated today' : `Updated ${updated} ago`].map((t) => el('span', { textContent: t })))),
     el('td', { className: 'num score', textContent: r.score, title: Object.entries(r.parts).map(([k, v]) => `${k} ${Math.round(v)}`).join(', ') }),
     el('td', { className: 'num', textContent: compact(r.stars), title: change }),
     el('td', { className: 'num', textContent: compact(r.forks) }),
     el('td', { className: 'num', textContent: size(r.sizeKb) }),
-    el('td', { className: 'lang', textContent: state.language && state.language !== r.language ? `${r.language || 'Mixed'}, ${state.language}` : r.language || 'Mixed', title: mix }),
+    el('td', { className: 'lang', textContent: lang, title: mix }),
     el('td', { textContent: licenceLabel(r.license) }),
     el('td', { textContent: updated, title: r.pushed }));
 }
