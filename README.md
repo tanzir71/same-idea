@@ -8,7 +8,7 @@ Page: https://tanzir71.github.io/same-idea/
 
 ## How it stays current
 
-One run each Monday morning does all of it and pushes the result to `main`. The page is served straight from `main`. There are no workflows in this repo and nothing to install.
+One run each Monday does all of it and pushes the result to `main`. The page is served straight from `main`. There are no workflows in this repo and nothing to install.
 
 1. Reads the feeds and creator pages in `data/sources.json`, and checks the repos they name at GitHub.
 2. Sorts the good ones into concepts in `data/tools.json`.
