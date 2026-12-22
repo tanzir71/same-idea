@@ -1,12 +1,17 @@
 {
- "readAt": "2026-12-22T07:46:53Z",
+ "readAt": "2026-12-22T07:56:26Z",
  "repos": {
   "stablyai/orca": {
-   "stars": 203255,
-   "forks": 13184,
+   "stars": 203280,
+   "forks": 13188,
    "sizeKb": 5673222,
    "language": "TypeScript",
-   "languages": [],
+   "languages": [
+    [
+     "TypeScript",
+     97
+    ]
+   ],
    "topics": [
     "ade",
     "agent-ide",
@@ -21,16 +26,20 @@
    "archived": false,
    "created": "2026-03-17",
    "pushed": "2026-12-22",
-   "issues": 15441,
-   "homepage": "https://orca.dev",
-   "avatar": null
+   "issues": 15446,
+   "homepage": "https://orca.dev"
   },
   "generalaction/emdash": {
    "stars": 6390,
    "forks": 717,
    "sizeKb": 184346,
    "language": "TypeScript",
-   "languages": [],
+   "languages": [
+    [
+     "TypeScript",
+     99
+    ]
+   ],
    "topics": [
     "agenticdevelopment",
     "agenticdevelopmentenvironment",
@@ -46,30 +55,46 @@
    "created": "2025-08-28",
    "pushed": "2026-12-22",
    "issues": 95,
-   "homepage": "https://emdash.com/classic",
-   "avatar": null
+   "homepage": "https://emdash.com/classic"
   },
   "supabitapp/supacode": {
    "stars": 2406,
    "forks": 276,
    "sizeKb": 21211,
    "language": "Swift",
-   "languages": [],
+   "languages": [
+    [
+     "Swift",
+     98
+    ]
+   ],
    "topics": [],
    "license": "NOASSERTION",
    "archived": false,
    "created": "2026-01-21",
    "pushed": "2026-12-22",
    "issues": 66,
-   "homepage": "https://supacode.sh",
-   "avatar": null
+   "homepage": "https://supacode.sh"
   },
   "standardagents/dmux": {
    "stars": 1835,
    "forks": 140,
    "sizeKb": 64881,
    "language": "HTML",
-   "languages": [],
+   "languages": [
+    [
+     "HTML",
+     64
+    ],
+    [
+     "TypeScript",
+     29
+    ],
+    [
+     "JavaScript",
+     5
+    ]
+   ],
    "topics": [
     "agentic-workflow",
     "ai",
@@ -84,15 +109,19 @@
    "created": "2025-08-20",
    "pushed": "2026-08-16",
    "issues": 40,
-   "homepage": "https://dmux.ai",
-   "avatar": null
+   "homepage": "https://dmux.ai"
   },
   "johannesjo/parallel-code": {
    "stars": 1140,
    "forks": 156,
    "sizeKb": 80122,
    "language": "TypeScript",
-   "languages": [],
+   "languages": [
+    [
+     "TypeScript",
+     91
+    ]
+   ],
    "topics": [
     "ai-agents",
     "ai-coding",
@@ -108,15 +137,19 @@
    "created": "2026-02-18",
    "pushed": "2026-12-22",
    "issues": 54,
-   "homepage": "https://parallelcode.app",
-   "avatar": null
+   "homepage": "https://parallelcode.app"
   },
   "nimbalyst/nimbalyst": {
    "stars": 2221,
    "forks": 368,
    "sizeKb": 101292,
    "language": "TypeScript",
-   "languages": [],
+   "languages": [
+    [
+     "TypeScript",
+     90
+    ]
+   ],
    "topics": [
     "agentic-ai",
     "agentic-ide",
@@ -132,15 +165,27 @@
    "created": "2025-10-30",
    "pushed": "2026-12-21",
    "issues": 791,
-   "homepage": "https://nimbalyst.com/",
-   "avatar": null
+   "homepage": "https://nimbalyst.com/"
   },
   "hanshuaikang/nezha": {
    "stars": 1901,
    "forks": 173,
    "sizeKb": 19163,
    "language": "TypeScript",
-   "languages": [],
+   "languages": [
+    [
+     "TypeScript",
+     68
+    ],
+    [
+     "Rust",
+     27
+    ],
+    [
+     "CSS",
+     5
+    ]
+   ],
    "topics": [
     "ai",
     "claude-code",
@@ -155,15 +200,23 @@
    "created": "2026-03-22",
    "pushed": "2026-09-17",
    "issues": 47,
-   "homepage": "https://nezha.hanshutx.com/",
-   "avatar": null
+   "homepage": "https://nezha.hanshutx.com/"
   },
   "BloopAI/vibe-kanban": {
-   "stars": 29070,
+   "stars": 29071,
    "forks": 3099,
    "sizeKb": 104781,
    "language": "Rust",
-   "languages": [],
+   "languages": [
+    [
+     "Rust",
+     51
+    ],
+    [
+     "TypeScript",
+     45
+    ]
+   ],
    "topics": [
     "agent",
     "ai-agents",
@@ -176,15 +229,19 @@
    "created": "2025-06-14",
    "pushed": "2026-12-05",
    "issues": 481,
-   "homepage": "https://www.vibekanban.com/",
-   "avatar": null
+   "homepage": "https://www.vibekanban.com/"
   },
   "smtg-ai/claude-squad": {
    "stars": 9009,
    "forks": 649,
    "sizeKb": 3440,
    "language": "Go",
-   "languages": [],
+   "languages": [
+    [
+     "Go",
+     90
+    ]
+   ],
    "topics": [
     "claude-code",
     "cli",
@@ -197,15 +254,31 @@
    "created": "2025-03-09",
    "pushed": "2026-11-13",
    "issues": 50,
-   "homepage": "https://smtg-ai.github.io/claude-squad/",
-   "avatar": null
+   "homepage": "https://smtg-ai.github.io/claude-squad/"
   },
   "manaflow-ai/cmux": {
-   "stars": 29273,
+   "stars": 29274,
    "forks": 2775,
    "sizeKb": 31874738,
    "language": "Swift",
-   "languages": [],
+   "languages": [
+    [
+     "Swift",
+     57
+    ],
+    [
+     "Python",
+     12
+    ],
+    [
+     "Rust",
+     10
+    ],
+    [
+     "TypeScript",
+     10
+    ]
+   ],
    "topics": [
     "amp",
     "claude-code",
@@ -221,15 +294,27 @@
    "created": "2026-01-28",
    "pushed": "2026-12-22",
    "issues": 16150,
-   "homepage": "https://cmux.com",
-   "avatar": null
+   "homepage": "https://cmux.com"
   },
   "walidboulanouar/freefall": {
-   "stars": 39074,
-   "forks": 6564,
+   "stars": 39088,
+   "forks": 6567,
    "sizeKb": 14929,
    "language": "Python",
-   "languages": [],
+   "languages": [
+    [
+     "Python",
+     50
+    ],
+    [
+     "Swift",
+     29
+    ],
+    [
+     "Rust",
+     19
+    ]
+   ],
    "topics": [
     "ai-agent",
     "claude",
@@ -244,16 +329,24 @@
    "archived": false,
    "created": "2026-12-15",
    "pushed": "2026-12-21",
-   "issues": 2376,
-   "homepage": "freefall.run",
-   "avatar": null
+   "issues": 2377,
+   "homepage": "freefall.run"
   },
   "lymvista/DeskDive": {
-   "stars": 5059,
+   "stars": 5060,
    "forks": 562,
    "sizeKb": 12241,
    "language": "Rust",
-   "languages": [],
+   "languages": [
+    [
+     "Rust",
+     92
+    ],
+    [
+     "HTML",
+     5
+    ]
+   ],
    "topics": [
     "codex",
     "computer-use",
@@ -269,15 +362,31 @@
    "created": "2026-12-15",
    "pushed": "2026-12-22",
    "issues": 50,
-   "homepage": "https://lymvista.github.io/DeskDive/",
-   "avatar": null
+   "homepage": "https://lymvista.github.io/DeskDive/"
   },
   "trycua/cua": {
-   "stars": 36749,
+   "stars": 36751,
    "forks": 2793,
    "sizeKb": 850784,
    "language": "Rust",
-   "languages": [],
+   "languages": [
+    [
+     "Rust",
+     54
+    ],
+    [
+     "TypeScript",
+     17
+    ],
+    [
+     "Python",
+     14
+    ],
+    [
+     "Swift",
+     8
+    ]
+   ],
    "topics": [
     "agent",
     "ai-agent",
@@ -292,16 +401,28 @@
    "archived": false,
    "created": "2025-01-31",
    "pushed": "2026-12-22",
-   "issues": 1716,
-   "homepage": "https://cua.ai",
-   "avatar": null
+   "issues": 1710,
+   "homepage": "https://cua.ai"
   },
   "vercel-labs/agent-desktop": {
-   "stars": 29413,
+   "stars": 29415,
    "forks": 2209,
    "sizeKb": 82269,
    "language": "Rust",
-   "languages": [],
+   "languages": [
+    [
+     "Rust",
+     75
+    ],
+    [
+     "PowerShell",
+     11
+    ],
+    [
+     "Python",
+     6
+    ]
+   ],
    "topics": [
     "accessibility",
     "accessibility-api",
@@ -317,15 +438,27 @@
    "created": "2026-02-19",
    "pushed": "2026-12-22",
    "issues": 130,
-   "homepage": "https://agent-browser.dev/desktop",
-   "avatar": null
+   "homepage": "https://agent-browser.dev/desktop"
   },
   "simular-ai/Agent-S": {
    "stars": 13277,
    "forks": 1562,
    "sizeKb": 66991,
    "language": "Swift",
-   "languages": [],
+   "languages": [
+    [
+     "Swift",
+     43
+    ],
+    [
+     "Python",
+     34
+    ],
+    [
+     "C#",
+     18
+    ]
+   ],
    "topics": [
     "agent-computer-interface",
     "ai-agents",
@@ -341,15 +474,19 @@
    "created": "2024-10-09",
    "pushed": "2026-12-21",
    "issues": 96,
-   "homepage": "https://www.simular.ai",
-   "avatar": null
+   "homepage": "https://www.simular.ai"
   },
   "bytebot-ai/bytebot": {
    "stars": 11091,
    "forks": 1517,
    "sizeKb": 19011,
    "language": "TypeScript",
-   "languages": [],
+   "languages": [
+    [
+     "TypeScript",
+     92
+    ]
+   ],
    "topics": [
     "agent",
     "agentic-ai",
@@ -365,15 +502,23 @@
    "created": "2025-02-03",
    "pushed": "2025-09-12",
    "issues": 73,
-   "homepage": "https://www.bytebot.ai/",
-   "avatar": null
+   "homepage": "https://www.bytebot.ai/"
   },
   "bytedance/UI-TARS-desktop": {
    "stars": 39603,
    "forks": 4084,
    "sizeKb": 193003,
    "language": "TypeScript",
-   "languages": [],
+   "languages": [
+    [
+     "TypeScript",
+     89
+    ],
+    [
+     "MDX",
+     8
+    ]
+   ],
    "topics": [
     "agent",
     "agent-tars",
@@ -389,15 +534,19 @@
    "created": "2025-01-19",
    "pushed": "2026-10-09",
    "issues": 491,
-   "homepage": "https://agent-tars.com",
-   "avatar": null
+   "homepage": "https://agent-tars.com"
   },
   "OthersideAI/self-operating-computer": {
    "stars": 10326,
    "forks": 1410,
    "sizeKb": 12879,
    "language": "Python",
-   "languages": [],
+   "languages": [
+    [
+     "Python",
+     100
+    ]
+   ],
    "topics": [
     "agentic-ai",
     "ai-agent",
@@ -413,15 +562,23 @@
    "created": "2023-11-04",
    "pushed": "2026-12-21",
    "issues": 109,
-   "homepage": "https://www.hyperwriteai.com/self-operating-computer",
-   "avatar": null
+   "homepage": "https://www.hyperwriteai.com/self-operating-computer"
   },
   "saadkamal/opensky": {
-   "stars": 7186,
+   "stars": 7188,
    "forks": 1035,
    "sizeKb": 96971,
    "language": "JavaScript",
-   "languages": [],
+   "languages": [
+    [
+     "JavaScript",
+     89
+    ],
+    [
+     "HTML",
+     7
+    ]
+   ],
    "topics": [
     "ai-agent",
     "chatgpt",
@@ -437,15 +594,23 @@
    "created": "2026-12-14",
    "pushed": "2026-12-22",
    "issues": 18,
-   "homepage": "https://saadkamal.github.io/opensky/",
-   "avatar": null
+   "homepage": "https://saadkamal.github.io/opensky/"
   },
   "microsoft/UFO": {
    "stars": 10243,
    "forks": 1108,
    "sizeKb": 103377,
    "language": "Python",
-   "languages": [],
+   "languages": [
+    [
+     "Python",
+     95
+    ],
+    [
+     "TypeScript",
+     5
+    ]
+   ],
    "topics": [
     "agent",
     "automation",
@@ -459,15 +624,23 @@
    "created": "2024-01-08",
    "pushed": "2026-10-30",
    "issues": 107,
-   "homepage": "https://microsoft.github.io/UFO/",
-   "avatar": null
+   "homepage": "https://microsoft.github.io/UFO/"
   },
   "HKUDS/Vibe-Trading": {
-   "stars": 41952,
-   "forks": 6719,
+   "stars": 41961,
+   "forks": 6720,
    "sizeKb": 114828,
    "language": "Python",
-   "languages": [],
+   "languages": [
+    [
+     "Python",
+     88
+    ],
+    [
+     "TypeScript",
+     10
+    ]
+   ],
    "topics": [
     "ai-agent",
     "algorithmic-trading",
@@ -483,30 +656,42 @@
    "created": "2026-04-01",
    "pushed": "2026-12-22",
    "issues": 73,
-   "homepage": "https://vibetrading.wiki/",
-   "avatar": null
+   "homepage": "https://vibetrading.wiki/"
   },
   "HKUDS/AI-Trader": {
    "stars": 23698,
    "forks": 3546,
    "sizeKb": 20958,
    "language": "Python",
-   "languages": [],
+   "languages": [
+    [
+     "Python",
+     73
+    ],
+    [
+     "TypeScript",
+     22
+    ]
+   ],
    "topics": [],
    "license": null,
    "archived": false,
    "created": "2025-10-23",
    "pushed": "2026-12-20",
    "issues": 67,
-   "homepage": "https://ai4trade.ai",
-   "avatar": null
+   "homepage": "https://ai4trade.ai"
   },
   "TauricResearch/TradingAgents": {
    "stars": 127022,
    "forks": 24232,
    "sizeKb": 11679,
    "language": "TypeScript",
-   "languages": [],
+   "languages": [
+    [
+     "TypeScript",
+     100
+    ]
+   ],
    "topics": [
     "agent",
     "finance",
@@ -520,30 +705,42 @@
    "created": "2024-12-28",
    "pushed": "2026-12-15",
    "issues": 193,
-   "homepage": "https://tauric.ai",
-   "avatar": null
+   "homepage": "https://tauric.ai"
   },
   "virattt/ai-hedge-fund": {
    "stars": 65228,
    "forks": 11446,
    "sizeKb": 4529,
    "language": "Python",
-   "languages": [],
+   "languages": [
+    [
+     "Python",
+     100
+    ]
+   ],
    "topics": [],
    "license": "MIT",
    "archived": false,
    "created": "2024-11-29",
    "pushed": "2026-12-08",
    "issues": 196,
-   "homepage": null,
-   "avatar": null
+   "homepage": null
   },
   "OpenByteInc/QuantDinger": {
    "stars": 14607,
    "forks": 2977,
    "sizeKb": 110443,
    "language": "Python",
-   "languages": [],
+   "languages": [
+    [
+     "Python",
+     93
+    ],
+    [
+     "PLpgSQL",
+     7
+    ]
+   ],
    "topics": [
     "agentic-ai",
     "ai-agents",
@@ -559,30 +756,46 @@
    "created": "2025-12-28",
    "pushed": "2026-12-21",
    "issues": 44,
-   "homepage": "https://ai.quantdinger.com",
-   "avatar": null
+   "homepage": "https://ai.quantdinger.com"
   },
   "TraderAlice/OpenAlice": {
    "stars": 7567,
    "forks": 1183,
    "sizeKb": 68471,
    "language": "TypeScript",
-   "languages": [],
+   "languages": [
+    [
+     "TypeScript",
+     83
+    ],
+    [
+     "Python",
+     7
+    ],
+    [
+     "JavaScript",
+     7
+    ]
+   ],
    "topics": [],
    "license": "AGPL-3.0",
    "archived": false,
    "created": "2026-02-18",
    "pushed": "2026-12-21",
    "issues": 131,
-   "homepage": "https://openalice.ai",
-   "avatar": null
+   "homepage": "https://openalice.ai"
   },
   "The-Swarm-Corporation/AutoHedge": {
    "stars": 6825,
    "forks": 991,
    "sizeKb": 8737,
    "language": "Python",
-   "languages": [],
+   "languages": [
+    [
+     "Python",
+     100
+    ]
+   ],
    "topics": [
     "ai",
     "blackrock",
@@ -598,15 +811,31 @@
    "created": "2024-12-10",
    "pushed": "2026-05-11",
    "issues": 25,
-   "homepage": "https://swarms.xyz/",
-   "avatar": null
+   "homepage": "https://swarms.xyz/"
   },
   "AI4Finance-Foundation/FinRobot": {
    "stars": 8634,
    "forks": 1463,
    "sizeKb": 38351,
    "language": "Python",
-   "languages": [],
+   "languages": [
+    [
+     "Python",
+     43
+    ],
+    [
+     "Jupyter Notebook",
+     33
+    ],
+    [
+     "TypeScript",
+     11
+    ],
+    [
+     "HTML",
+     11
+    ]
+   ],
    "topics": [
     "aiagent",
     "chatgpt",
@@ -622,15 +851,23 @@
    "created": "2024-02-27",
    "pushed": "2026-12-15",
    "issues": 89,
-   "homepage": "https://finrobot.ai",
-   "avatar": null
+   "homepage": "https://finrobot.ai"
   },
   "AI4Finance-Foundation/FinRL": {
    "stars": 17370,
    "forks": 3698,
    "sizeKb": 84672,
    "language": "Jupyter Notebook",
-   "languages": [],
+   "languages": [
+    [
+     "Jupyter Notebook",
+     81
+    ],
+    [
+     "Python",
+     19
+    ]
+   ],
    "topics": [
     "algorithmic-trading",
     "deep-reinforcement-learning",
@@ -646,30 +883,38 @@
    "created": "2020-07-26",
    "pushed": "2026-12-15",
    "issues": 331,
-   "homepage": "https://finrl.ai",
-   "avatar": null
+   "homepage": "https://finrl.ai"
   },
   "Polymarket/agents": {
    "stars": 3820,
    "forks": 838,
    "sizeKb": 107,
    "language": "Python",
-   "languages": [],
+   "languages": [
+    [
+     "Python",
+     100
+    ]
+   ],
    "topics": [],
    "license": "MIT",
    "archived": true,
    "created": "2024-07-03",
    "pushed": "2024-11-05",
    "issues": 44,
-   "homepage": null,
-   "avatar": null
+   "homepage": null
   },
   "0x4m4/hexstrike-ai": {
-   "stars": 16300,
+   "stars": 16301,
    "forks": 3346,
    "sizeKb": 2175,
    "language": "Python",
-   "languages": [],
+   "languages": [
+    [
+     "Python",
+     100
+    ]
+   ],
    "topics": [
     "0x4m4",
     "ai",
@@ -685,15 +930,31 @@
    "created": "2025-07-10",
    "pushed": "2026-08-03",
    "issues": 142,
-   "homepage": "https://www.hexstrike.com/",
-   "avatar": null
+   "homepage": "https://www.hexstrike.com/"
   },
   "BitterSecurity/Decepticon": {
-   "stars": 22118,
-   "forks": 3726,
+   "stars": 22125,
+   "forks": 3727,
    "sizeKb": 342349,
    "language": "Python",
-   "languages": [],
+   "languages": [
+    [
+     "Python",
+     45
+    ],
+    [
+     "Cypher",
+     26
+    ],
+    [
+     "Rust",
+     18
+    ],
+    [
+     "Go",
+     5
+    ]
+   ],
    "topics": [
     "agent",
     "ai",
@@ -709,15 +970,27 @@
    "created": "2025-06-06",
    "pushed": "2026-12-22",
    "issues": 83,
-   "homepage": "https://decepticon.red",
-   "avatar": null
+   "homepage": "https://decepticon.red"
   },
   "usestrix/strix": {
-   "stars": 81603,
+   "stars": 81607,
    "forks": 9576,
-   "sizeKb": 19791,
+   "sizeKb": 19984,
    "language": "Python",
-   "languages": [],
+   "languages": [
+    [
+     "Python",
+     79
+    ],
+    [
+     "Go",
+     11
+    ],
+    [
+     "TypeScript",
+     8
+    ]
+   ],
    "topics": [
     "agents",
     "ai-hacking",
@@ -733,15 +1006,19 @@
    "created": "2025-08-05",
    "pushed": "2026-12-22",
    "issues": 776,
-   "homepage": "https://strix.ai",
-   "avatar": null
+   "homepage": "https://strix.ai"
   },
   "KeygraphHQ/shannon": {
    "stars": 55066,
    "forks": 6478,
    "sizeKb": 96308,
    "language": "TypeScript",
-   "languages": [],
+   "languages": [
+    [
+     "TypeScript",
+     95
+    ]
+   ],
    "topics": [
     "ai-penetration-testing",
     "ai-security",
@@ -757,15 +1034,19 @@
    "created": "2025-09-27",
    "pushed": "2026-12-21",
    "issues": 32,
-   "homepage": "https://keygraph.io/",
-   "avatar": null
+   "homepage": "https://keygraph.io/"
   },
   "GreyDGL/PentestGPT": {
    "stars": 17036,
    "forks": 3050,
    "sizeKb": 37035,
    "language": "Python",
-   "languages": [],
+   "languages": [
+    [
+     "Python",
+     94
+    ]
+   ],
    "topics": [
     "large-language-models",
     "llm",
@@ -777,15 +1058,23 @@
    "created": "2023-02-27",
    "pushed": "2026-07-14",
    "issues": 119,
-   "homepage": null,
-   "avatar": null
+   "homepage": null
   },
   "vxcontrol/pentagi": {
-   "stars": 36692,
-   "forks": 6077,
+   "stars": 36694,
+   "forks": 6079,
    "sizeKb": 61314,
    "language": "Go",
-   "languages": [],
+   "languages": [
+    [
+     "Go",
+     62
+    ],
+    [
+     "TypeScript",
+     35
+    ]
+   ],
    "topics": [
     "ai-agents",
     "ai-security-tool",
@@ -801,15 +1090,19 @@
    "created": "2025-01-06",
    "pushed": "2026-12-08",
    "issues": 98,
-   "homepage": "https://pentagi.com",
-   "avatar": null
+   "homepage": "https://pentagi.com"
   },
   "Armur-Ai/Pentest-Swarm-AI": {
    "stars": 3791,
    "forks": 749,
    "sizeKb": 106322,
    "language": "Go",
-   "languages": [],
+   "languages": [
+    [
+     "Go",
+     94
+    ]
+   ],
    "topics": [
     "agentic-ai",
     "ai-agents",
@@ -825,15 +1118,19 @@
    "created": "2024-03-26",
    "pushed": "2026-12-22",
    "issues": 22,
-   "homepage": "https://armur.ai/open-source",
-   "avatar": null
+   "homepage": "https://armur.ai/open-source"
   },
   "GH05TCREW/pentestagent": {
    "stars": 3409,
    "forks": 680,
    "sizeKb": 7920,
    "language": "Python",
-   "languages": [],
+   "languages": [
+    [
+     "Python",
+     97
+    ]
+   ],
    "topics": [
     "ai",
     "ai-agents",
@@ -849,15 +1146,19 @@
    "created": "2025-05-15",
    "pushed": "2026-12-22",
    "issues": 33,
-   "homepage": null,
-   "avatar": null
+   "homepage": null
   },
   "aliasrobotics/cai": {
    "stars": 9908,
    "forks": 1618,
    "sizeKb": 156458,
    "language": "Python",
-   "languages": [],
+   "languages": [
+    [
+     "Python",
+     97
+    ]
+   ],
    "topics": [
     "artificial-intelligence",
     "cybersecurity",
@@ -871,15 +1172,23 @@
    "created": "2025-03-31",
    "pushed": "2026-08-22",
    "issues": 0,
-   "homepage": "https://aliasrobotics.com/cybersecuritysuperintelligence.php",
-   "avatar": null
+   "homepage": "https://aliasrobotics.com/cybersecuritysuperintelligence.php"
   },
   "xalgorix/xalgorix": {
    "stars": 1704,
    "forks": 391,
    "sizeKb": 52526,
    "language": "Go",
-   "languages": [],
+   "languages": [
+    [
+     "Go",
+     91
+    ],
+    [
+     "TypeScript",
+     7
+    ]
+   ],
    "topics": [
     "ai-hacking",
     "ai-penetration-testing",
@@ -895,15 +1204,27 @@
    "created": "2026-03-13",
    "pushed": "2026-12-21",
    "issues": 1,
-   "homepage": "https://www.xalgorix.com",
-   "avatar": null
+   "homepage": "https://www.xalgorix.com"
   },
   "NVIDIA/garak": {
-   "stars": 12130,
+   "stars": 12139,
    "forks": 1848,
    "sizeKb": 21068,
    "language": "Python",
-   "languages": [],
+   "languages": [
+    [
+     "Python",
+     56
+    ],
+    [
+     "HTML",
+     33
+    ],
+    [
+     "TypeScript",
+     11
+    ]
+   ],
    "topics": [
     "ai",
     "llm-evaluation",
@@ -916,15 +1237,19 @@
    "created": "2023-05-10",
    "pushed": "2026-12-22",
    "issues": 731,
-   "homepage": "https://discord.gg/uVch4puUCs",
-   "avatar": null
+   "homepage": "https://discord.gg/uVch4puUCs"
   },
   "promptfoo/promptfoo": {
    "stars": 28715,
-   "forks": 3100,
+   "forks": 3101,
    "sizeKb": 867628,
    "language": "TypeScript",
-   "languages": [],
+   "languages": [
+    [
+     "TypeScript",
+     97
+    ]
+   ],
    "topics": [
     "ci",
     "ci-cd",
@@ -939,16 +1264,24 @@
    "archived": false,
    "created": "2023-04-28",
    "pushed": "2026-12-22",
-   "issues": 1234,
-   "homepage": "https://promptfoo.dev",
-   "avatar": null
+   "issues": 1235,
+   "homepage": "https://promptfoo.dev"
   },
   "microsoft/PyRIT": {
    "stars": 5417,
    "forks": 1269,
    "sizeKb": 595476,
    "language": "Python",
-   "languages": [],
+   "languages": [
+    [
+     "Python",
+     80
+    ],
+    [
+     "TypeScript",
+     20
+    ]
+   ],
    "topics": [
     "ai-attacks",
     "ai-evals",
@@ -963,16 +1296,28 @@
    "archived": false,
    "created": "2023-12-12",
    "pushed": "2026-12-22",
-   "issues": 261,
-   "homepage": "https://microsoft.github.io/PyRIT/",
-   "avatar": null
+   "issues": 262,
+   "homepage": "https://microsoft.github.io/PyRIT/"
   },
   "Tencent/AI-Infra-Guard": {
    "stars": 8018,
    "forks": 889,
    "sizeKb": 170716,
    "language": "Python",
-   "languages": [],
+   "languages": [
+    [
+     "Python",
+     70
+    ],
+    [
+     "TypeScript",
+     15
+    ],
+    [
+     "Go",
+     13
+    ]
+   ],
    "topics": [
     "agent",
     "agent-security",
@@ -988,15 +1333,19 @@
    "created": "2024-12-25",
    "pushed": "2026-12-11",
    "issues": 82,
-   "homepage": "https://tencent.github.io/AI-Infra-Guard/",
-   "avatar": null
+   "homepage": "https://tencent.github.io/AI-Infra-Guard/"
   },
   "msoedov/agentic_security": {
    "stars": 2090,
    "forks": 371,
    "sizeKb": 14491,
    "language": "Python",
-   "languages": [],
+   "languages": [
+    [
+     "Python",
+     99
+    ]
+   ],
    "topics": [
     "agent-framework",
     "agent-security",
@@ -1012,15 +1361,19 @@
    "created": "2024-04-11",
    "pushed": "2026-12-21",
    "issues": 67,
-   "homepage": "https://agentic-security.vercel.app",
-   "avatar": null
+   "homepage": "https://agentic-security.vercel.app"
   },
   "confident-ai/deepteam": {
    "stars": 3174,
    "forks": 527,
    "sizeKb": 106549,
    "language": "Python",
-   "languages": [],
+   "languages": [
+    [
+     "Python",
+     100
+    ]
+   ],
    "topics": [
     "llm-guardrails",
     "llm-red-teaming",
@@ -1033,15 +1386,19 @@
    "created": "2025-03-05",
    "pushed": "2026-12-10",
    "issues": 86,
-   "homepage": "https://trydeepteam.com",
-   "avatar": null
+   "homepage": "https://trydeepteam.com"
   },
   "Giskard-AI/giskard-oss": {
    "stars": 6021,
    "forks": 600,
-   "sizeKb": 181842,
+   "sizeKb": 181606,
    "language": "Python",
-   "languages": [],
+   "languages": [
+    [
+     "Python",
+     96
+    ]
+   ],
    "topics": [
     "agent-evaluation",
     "ai-red-team",
@@ -1057,15 +1414,19 @@
    "created": "2022-03-06",
    "pushed": "2026-12-22",
    "issues": 114,
-   "homepage": "https://docs.giskard.ai",
-   "avatar": null
+   "homepage": "https://docs.giskard.ai"
   },
   "protectai/llm-guard": {
    "stars": 3230,
    "forks": 483,
    "sizeKb": 4342,
    "language": "Python",
-   "languages": [],
+   "languages": [
+    [
+     "Python",
+     99
+    ]
+   ],
    "topics": [
     "adversarial-machine-learning",
     "chatgpt",
@@ -1081,15 +1442,23 @@
    "created": "2023-07-27",
    "pushed": "2026-07-08",
    "issues": 37,
-   "homepage": "https://protectai.github.io/llm-guard/",
-   "avatar": null
+   "homepage": "https://protectai.github.io/llm-guard/"
   },
   "cyberark/FuzzyAI": {
    "stars": 1653,
    "forks": 228,
    "sizeKb": 18342,
    "language": "Jupyter Notebook",
-   "languages": [],
+   "languages": [
+    [
+     "Jupyter Notebook",
+     85
+    ],
+    [
+     "Python",
+     15
+    ]
+   ],
    "topics": [
     "ai",
     "ai-red-team",
@@ -1105,15 +1474,27 @@
    "created": "2024-12-03",
    "pushed": "2026-02-06",
    "issues": 7,
-   "homepage": null,
-   "avatar": null
+   "homepage": null
   },
   "Leonxlnx/cinetic": {
-   "stars": 9488,
-   "forks": 597,
+   "stars": 9507,
+   "forks": 599,
    "sizeKb": 220223,
    "language": "TypeScript",
-   "languages": [],
+   "languages": [
+    [
+     "TypeScript",
+     66
+    ],
+    [
+     "JavaScript",
+     18
+    ],
+    [
+     "Python",
+     13
+    ]
+   ],
    "topics": [
     "agent-skills",
     "claude-code",
@@ -1127,15 +1508,31 @@
    "created": "2026-09-28",
    "pushed": "2026-12-19",
    "issues": 43,
-   "homepage": null,
-   "avatar": null
+   "homepage": null
   },
   "remotion-dev/remotion": {
-   "stars": 80828,
+   "stars": 80829,
    "forks": 7135,
    "sizeKb": 4552774,
    "language": "TypeScript",
-   "languages": [],
+   "languages": [
+    [
+     "TypeScript",
+     73
+    ],
+    [
+     "Rust",
+     9
+    ],
+    [
+     "PHP",
+     7
+    ],
+    [
+     "MDX",
+     6
+    ]
+   ],
    "topics": [
     "javascript",
     "react",
@@ -1146,15 +1543,23 @@
    "created": "2020-06-23",
    "pushed": "2026-12-22",
    "issues": 360,
-   "homepage": "https://remotion.dev",
-   "avatar": null
+   "homepage": "https://remotion.dev"
   },
   "motion-canvas/motion-canvas": {
    "stars": 21496,
    "forks": 1097,
    "sizeKb": 11047,
    "language": "TypeScript",
-   "languages": [],
+   "languages": [
+    [
+     "TypeScript",
+     79
+    ],
+    [
+     "MDX",
+     15
+    ]
+   ],
    "topics": [
     "animation",
     "presentation",
@@ -1165,15 +1570,23 @@
    "created": "2022-08-03",
    "pushed": "2026-07-02",
    "issues": 182,
-   "homepage": "https://motion-canvas.io",
-   "avatar": null
+   "homepage": "https://motion-canvas.io"
   },
   "3b1b/manim": {
-   "stars": 98021,
+   "stars": 98022,
    "forks": 8055,
    "sizeKb": 77331,
    "language": "Python",
-   "languages": [],
+   "languages": [
+    [
+     "Python",
+     95
+    ],
+    [
+     "WGSL",
+     5
+    ]
+   ],
    "topics": [
     "3b1b-videos",
     "animation",
@@ -1185,15 +1598,19 @@
    "created": "2015-03-22",
    "pushed": "2026-09-09",
    "issues": 524,
-   "homepage": null,
-   "avatar": null
+   "homepage": null
   },
   "ManimCommunity/manim": {
    "stars": 44656,
    "forks": 3698,
    "sizeKb": 50462,
    "language": "Python",
-   "languages": [],
+   "languages": [
+    [
+     "Python",
+     99
+    ]
+   ],
    "topics": [
     "animations",
     "hacktoberfest",
@@ -1206,15 +1623,23 @@
    "created": "2020-05-19",
    "pushed": "2026-12-22",
    "issues": 386,
-   "homepage": "https://www.manim.community",
-   "avatar": null
+   "homepage": "https://www.manim.community"
   },
   "nexu-io/html-video": {
    "stars": 5045,
    "forks": 622,
    "sizeKb": 9582,
    "language": "HTML",
-   "languages": [],
+   "languages": [
+    [
+     "HTML",
+     87
+    ],
+    [
+     "TypeScript",
+     9
+    ]
+   ],
    "topics": [
     "ai-agent",
     "apache-2",
@@ -1230,15 +1655,23 @@
    "created": "2026-05-27",
    "pushed": "2026-11-17",
    "issues": 61,
-   "homepage": "https://open-design.ai/html-video",
-   "avatar": null
+   "homepage": "https://open-design.ai/html-video"
   },
   "heygen-com/hyperframes": {
-   "stars": 111716,
+   "stars": 111717,
    "forks": 10491,
    "sizeKb": 596174,
    "language": "TypeScript",
-   "languages": [],
+   "languages": [
+    [
+     "TypeScript",
+     91
+    ],
+    [
+     "JavaScript",
+     9
+    ]
+   ],
    "topics": [
     "agent-skills",
     "ai",
@@ -1253,16 +1686,24 @@
    "archived": false,
    "created": "2026-03-10",
    "pushed": "2026-12-22",
-   "issues": 306,
-   "homepage": "https://hyperframes.studio",
-   "avatar": null
+   "issues": 307,
+   "homepage": "https://hyperframes.studio"
   },
   "mifi/editly": {
    "stars": 5687,
    "forks": 404,
    "sizeKb": 729,
    "language": "TypeScript",
-   "languages": [],
+   "languages": [
+    [
+     "TypeScript",
+     88
+    ],
+    [
+     "JavaScript",
+     11
+    ]
+   ],
    "topics": [
     "animations",
     "cli",
@@ -1278,15 +1719,19 @@
    "created": "2020-04-15",
    "pushed": "2025-05-12",
    "issues": 82,
-   "homepage": null,
-   "avatar": null
+   "homepage": null
   },
   "Zulko/moviepy": {
    "stars": 15381,
    "forks": 2229,
    "sizeKb": 169976,
    "language": "Python",
-   "languages": [],
+   "languages": [
+    [
+     "Python",
+     100
+    ]
+   ],
    "topics": [
     "animation",
     "gif",
@@ -1301,45 +1746,61 @@
    "created": "2013-08-12",
    "pushed": "2026-08-26",
    "issues": 111,
-   "homepage": "https://zulko.github.io/moviepy/",
-   "avatar": null
+   "homepage": "https://zulko.github.io/moviepy/"
   },
   "ChrisTitusTech/winutil": {
-   "stars": 68505,
-   "forks": 3996,
+   "stars": 68511,
+   "forks": 3997,
    "sizeKb": 19467,
    "language": "PowerShell",
-   "languages": [],
+   "languages": [
+    [
+     "PowerShell",
+     97
+    ]
+   ],
    "topics": [],
    "license": "MIT",
    "archived": false,
    "created": "2022-04-28",
    "pushed": "2026-12-21",
    "issues": 12,
-   "homepage": "https://winutil.christitus.com/",
-   "avatar": null
+   "homepage": "https://winutil.christitus.com/"
   },
   "ntdevlabs/tiny11builder": {
    "stars": 23132,
    "forks": 1748,
    "sizeKb": 1709,
    "language": "C#",
-   "languages": [],
+   "languages": [
+    [
+     "C#",
+     94
+    ],
+    [
+     "PowerShell",
+     6
+    ]
+   ],
    "topics": [],
    "license": null,
    "archived": false,
    "created": "2023-02-24",
    "pushed": "2026-10-30",
    "issues": 92,
-   "homepage": null,
-   "avatar": null
+   "homepage": null
   },
   "crazy-max/WindowsSpyBlocker": {
-   "stars": 5250,
+   "stars": 5251,
    "forks": 393,
    "sizeKb": 38493,
    "language": "Go",
-   "languages": [],
+   "languages": [
+    [
+     "Go",
+     100
+    ]
+   ],
    "topics": [
     "blocker",
     "dnscrypt",
@@ -1355,15 +1816,19 @@
    "created": "2016-03-04",
    "pushed": "2026-12-10",
    "issues": 47,
-   "homepage": "https://crazymax.dev/WindowsSpyBlocker/",
-   "avatar": null
+   "homepage": "https://crazymax.dev/WindowsSpyBlocker/"
   },
   "Raphire/Win11Debloat": {
-   "stars": 66440,
+   "stars": 66441,
    "forks": 2984,
    "sizeKb": 4748,
    "language": "PowerShell",
-   "languages": [],
+   "languages": [
+    [
+     "PowerShell",
+     100
+    ]
+   ],
    "topics": [
     "automated",
     "bloatware",
@@ -1379,15 +1844,19 @@
    "created": "2020-10-27",
    "pushed": "2026-12-21",
    "issues": 27,
-   "homepage": null,
-   "avatar": null
+   "homepage": null
   },
   "farag2/Sophia-Script-for-Windows": {
    "stars": 10060,
    "forks": 651,
    "sizeKb": 244858,
    "language": "PowerShell",
-   "languages": [],
+   "languages": [
+    [
+     "PowerShell",
+     100
+    ]
+   ],
    "topics": [
     "25h2",
     "26h2",
@@ -1403,15 +1872,19 @@
    "created": "2018-10-17",
    "pushed": "2026-12-22",
    "issues": 1,
-   "homepage": null,
-   "avatar": null
+   "homepage": null
   },
   "hellzerg/optimizer": {
    "stars": 18926,
    "forks": 1253,
    "sizeKb": 51679,
    "language": "C#",
-   "languages": [],
+   "languages": [
+    [
+     "C#",
+     99
+    ]
+   ],
    "topics": [
     "cleanup",
     "hosts-file",
@@ -1427,15 +1900,23 @@
    "created": "2017-09-13",
    "pushed": "2026-12-19",
    "issues": 13,
-   "homepage": null,
-   "avatar": null
+   "homepage": null
   },
   "undergroundwires/privacy.sexy": {
    "stars": 6230,
    "forks": 312,
    "sizeKb": 26972,
    "language": "TypeScript",
-   "languages": [],
+   "languages": [
+    [
+     "TypeScript",
+     91
+    ],
+    [
+     "Vue",
+     6
+    ]
+   ],
    "topics": [
     "bloatware",
     "bloatware-removal",
@@ -1451,15 +1932,19 @@
    "created": "2019-12-31",
    "pushed": "2026-02-13",
    "issues": 253,
-   "homepage": "https://privacy.sexy",
-   "avatar": null
+   "homepage": "https://privacy.sexy"
   },
   "memstechtips/Winhance": {
    "stars": 15890,
    "forks": 739,
    "sizeKb": 57420,
    "language": "C#",
-   "languages": [],
+   "languages": [
+    [
+     "C#",
+     98
+    ]
+   ],
    "topics": [
     "autounattend",
     "bloatware",
@@ -1475,8 +1960,7 @@
    "created": "2025-01-13",
    "pushed": "2026-12-20",
    "issues": 9,
-   "homepage": null,
-   "avatar": null
+   "homepage": null
   },
   "memstechtips/UnattendedWinstall": {
    "stars": 6042,
@@ -1499,15 +1983,19 @@
    "created": "2024-06-13",
    "pushed": "2026-12-09",
    "issues": 1,
-   "homepage": null,
-   "avatar": null
+   "homepage": null
   },
   "rayenghanmi/RyTuneX": {
    "stars": 5714,
    "forks": 188,
    "sizeKb": 20929,
    "language": "C#",
-   "languages": [],
+   "languages": [
+    [
+     "C#",
+     98
+    ]
+   ],
    "topics": [
     "customization-tool",
     "debloat",
@@ -1523,15 +2011,31 @@
    "created": "2023-12-30",
    "pushed": "2026-12-16",
    "issues": 1,
-   "homepage": "https://rayenghanmi.github.io/rytunex",
-   "avatar": null
+   "homepage": "https://rayenghanmi.github.io/rytunex"
   },
   "flick9000/winscript": {
    "stars": 3163,
    "forks": 194,
    "sizeKb": 18367,
    "language": "Astro",
-   "languages": [],
+   "languages": [
+    [
+     "Astro",
+     45
+    ],
+    [
+     "TypeScript",
+     26
+    ],
+    [
+     "PowerShell",
+     22
+    ],
+    [
+     "CSS",
+     6
+    ]
+   ],
    "topics": [
     "bloatware",
     "cleanup",
@@ -1547,15 +2051,27 @@
    "created": "2024-05-29",
    "pushed": "2026-12-20",
    "issues": 8,
-   "homepage": "https://winscript.cc/",
-   "avatar": null
+   "homepage": "https://winscript.cc/"
   },
   "Atlas-OS/Atlas": {
    "stars": 22732,
    "forks": 811,
    "sizeKb": 431583,
    "language": "PowerShell",
-   "languages": [],
+   "languages": [
+    [
+     "PowerShell",
+     48
+    ],
+    [
+     "Rust",
+     30
+    ],
+    [
+     "Fluent",
+     20
+    ]
+   ],
    "topics": [
     "atlas",
     "atlasos",
@@ -1571,15 +2087,23 @@
    "created": "2021-02-08",
    "pushed": "2026-12-19",
    "issues": 36,
-   "homepage": "https://atlasos.net",
-   "avatar": null
+   "homepage": "https://atlasos.net"
   },
   "thedogecraft/sparkle": {
    "stars": 2219,
    "forks": 80,
    "sizeKb": 9443,
    "language": "TypeScript",
-   "languages": [],
+   "languages": [
+    [
+     "TypeScript",
+     75
+    ],
+    [
+     "PowerShell",
+     22
+    ]
+   ],
    "topics": [
     "debloater",
     "opimization",
@@ -1595,15 +2119,27 @@
    "created": "2023-12-19",
    "pushed": "2026-12-13",
    "issues": 9,
-   "homepage": "https://getsparkle.net",
-   "avatar": null
+   "homepage": "https://getsparkle.net"
   },
   "0xCodez/cleanly": {
-   "stars": 564,
+   "stars": 566,
    "forks": 69,
    "sizeKb": 666,
    "language": "TypeScript",
-   "languages": [],
+   "languages": [
+    [
+     "TypeScript",
+     56
+    ],
+    [
+     "HTML",
+     28
+    ],
+    [
+     "CSS",
+     16
+    ]
+   ],
    "topics": [
     "cleaner",
     "disk-cleanup",
@@ -1616,15 +2152,19 @@
    "created": "2026-10-29",
    "pushed": "2026-11-03",
    "issues": 24,
-   "homepage": "https://getcleanly.vercel.app/",
-   "avatar": null
+   "homepage": "https://getcleanly.vercel.app/"
   },
   "henrypp/memreduct": {
    "stars": 11827,
    "forks": 664,
    "sizeKb": 2156,
    "language": "C",
-   "languages": [],
+   "languages": [
+    [
+     "C",
+     99
+    ]
+   ],
    "topics": [
     "cleaner",
     "foss",
@@ -1640,15 +2180,27 @@
    "created": "2014-12-15",
    "pushed": "2026-12-06",
    "issues": 29,
-   "homepage": null,
-   "avatar": null
+   "homepage": null
   },
   "harry0703/MangoDisk": {
-   "stars": 7478,
+   "stars": 7479,
    "forks": 524,
    "sizeKb": 10922,
    "language": "Rust",
-   "languages": [],
+   "languages": [
+    [
+     "Rust",
+     72
+    ],
+    [
+     "TypeScript",
+     16
+    ],
+    [
+     "Vue",
+     11
+    ]
+   ],
    "topics": [
     "app-uninstaller",
     "cache-cleaner",
@@ -1664,15 +2216,27 @@
    "created": "2026-08-01",
    "pushed": "2026-12-19",
    "issues": 23,
-   "homepage": "https://mangodisk.app",
-   "avatar": null
+   "homepage": "https://mangodisk.app"
   },
   "bleachbit/bleachbit": {
    "stars": 7854,
    "forks": 498,
    "sizeKb": 40536,
    "language": "Python",
-   "languages": [],
+   "languages": [
+    [
+     "Python",
+     79
+    ],
+    [
+     "NSIS",
+     11
+    ],
+    [
+     "CSS",
+     6
+    ]
+   ],
    "topics": [
     "antiforensics",
     "bleachbit",
@@ -1688,15 +2252,27 @@
    "created": "2014-03-10",
    "pushed": "2026-12-21",
    "issues": 231,
-   "homepage": "https://www.bleachbit.org",
-   "avatar": null
+   "homepage": "https://www.bleachbit.org"
   },
   "qarmin/czkawka": {
-   "stars": 36449,
+   "stars": 36450,
    "forks": 1319,
    "sizeKb": 13439,
    "language": "Rust",
-   "languages": [],
+   "languages": [
+    [
+     "Rust",
+     45
+    ],
+    [
+     "Fluent",
+     42
+    ],
+    [
+     "Slint",
+     11
+    ]
+   ],
    "topics": [
     "cleaner",
     "duplicates",
@@ -1712,15 +2288,23 @@
    "created": "2020-09-01",
    "pushed": "2026-12-17",
    "issues": 307,
-   "homepage": null,
-   "avatar": null
+   "homepage": null
   },
   "tw93/Mole": {
-   "stars": 78775,
+   "stars": 78776,
    "forks": 2901,
    "sizeKb": 337980,
    "language": "Shell",
-   "languages": [],
+   "languages": [
+    [
+     "Shell",
+     82
+    ],
+    [
+     "Go",
+     15
+    ]
+   ],
    "topics": [
     "analyzer",
     "appcleaner",
@@ -1736,30 +2320,38 @@
    "created": "2025-09-23",
    "pushed": "2026-12-22",
    "issues": 14,
-   "homepage": "https://mole.fit",
-   "avatar": null
+   "homepage": "https://mole.fit"
   },
   "alienator88/Pearcleaner": {
    "stars": 15340,
    "forks": 421,
    "sizeKb": 18922,
    "language": "Swift",
-   "languages": [],
+   "languages": [
+    [
+     "Swift",
+     98
+    ]
+   ],
    "topics": [],
    "license": "NOASSERTION",
    "archived": false,
    "created": "2023-11-13",
    "pushed": "2026-06-22",
    "issues": 104,
-   "homepage": "https://itsalin.com/appInfo/?id=pearcleaner",
-   "avatar": null
+   "homepage": "https://itsalin.com/appInfo/?id=pearcleaner"
   },
   "IgorMundstein/WinMemoryCleaner": {
    "stars": 5533,
    "forks": 335,
    "sizeKb": 2824,
    "language": "C#",
-   "languages": [],
+   "languages": [
+    [
+     "C#",
+     100
+    ]
+   ],
    "topics": [
     "csharp",
     "dotnet",
@@ -1775,15 +2367,19 @@
    "created": "2019-07-03",
    "pushed": "2026-12-14",
    "issues": 38,
-   "homepage": "https://winmemorycleaner.com",
-   "avatar": null
+   "homepage": "https://winmemorycleaner.com"
   },
   "arsenetar/dupeguru": {
    "stars": 8032,
    "forks": 563,
    "sizeKb": 18702,
    "language": "Python",
-   "languages": [],
+   "languages": [
+    [
+     "Python",
+     95
+    ]
+   ],
    "topics": [
     "deduplication",
     "python"
@@ -1793,15 +2389,27 @@
    "created": "2013-06-22",
    "pushed": "2026-11-12",
    "issues": 596,
-   "homepage": "https://dupeguru.voltaicideas.net",
-   "avatar": null
+   "homepage": "https://dupeguru.voltaicideas.net"
   },
   "bookorbit/bookorbit": {
-   "stars": 8773,
+   "stars": 8775,
    "forks": 671,
    "sizeKb": 149755,
    "language": "TypeScript",
-   "languages": [],
+   "languages": [
+    [
+     "TypeScript",
+     77
+    ],
+    [
+     "Vue",
+     15
+    ],
+    [
+     "Lua",
+     6
+    ]
+   ],
    "topics": [
     "audiobook-player",
     "digital-library",
@@ -1817,15 +2425,31 @@
    "created": "2026-05-09",
    "pushed": "2026-12-22",
    "issues": 782,
-   "homepage": "https://bookorbit.app",
-   "avatar": null
+   "homepage": "https://bookorbit.app"
   },
   "grimmory-tools/grimmory": {
    "stars": 5066,
    "forks": 403,
    "sizeKb": 67251,
    "language": "Java",
-   "languages": [],
+   "languages": [
+    [
+     "Java",
+     54
+    ],
+    [
+     "TypeScript",
+     31
+    ],
+    [
+     "HTML",
+     8
+    ],
+    [
+     "SCSS",
+     5
+    ]
+   ],
    "topics": [
     "angular",
     "azw3",
@@ -1841,15 +2465,31 @@
    "created": "2026-03-12",
    "pushed": "2026-12-21",
    "issues": 234,
-   "homepage": "https://grimmory.org",
-   "avatar": null
+   "homepage": "https://grimmory.org"
   },
   "booklore-app/booklore": {
    "stars": 1438,
    "forks": 107,
    "sizeKb": 52870,
    "language": "Java",
-   "languages": [],
+   "languages": [
+    [
+     "Java",
+     58
+    ],
+    [
+     "TypeScript",
+     23
+    ],
+    [
+     "HTML",
+     10
+    ],
+    [
+     "SCSS",
+     7
+    ]
+   ],
    "topics": [
     "angular",
     "book-management",
@@ -1865,15 +2505,19 @@
    "created": "2024-12-13",
    "pushed": "2026-12-18",
    "issues": 567,
-   "homepage": "https://booklore.org",
-   "avatar": null
+   "homepage": "https://booklore.org"
   },
   "advplyr/audiobookshelf": {
    "stars": 15409,
    "forks": 1353,
    "sizeKb": 41642,
    "language": "JavaScript",
-   "languages": [],
+   "languages": [
+    [
+     "JavaScript",
+     100
+    ]
+   ],
    "topics": [
     "audiobook-manager",
     "audiobooks",
@@ -1886,15 +2530,31 @@
    "created": "2021-08-17",
    "pushed": "2026-12-22",
    "issues": 1312,
-   "homepage": "https://audiobookshelf.org",
-   "avatar": null
+   "homepage": "https://audiobookshelf.org"
   },
   "janeczku/calibre-web": {
    "stars": 18727,
    "forks": 1945,
    "sizeKb": 122641,
    "language": "Fluent",
-   "languages": [],
+   "languages": [
+    [
+     "Fluent",
+     42
+    ],
+    [
+     "Python",
+     22
+    ],
+    [
+     "JavaScript",
+     19
+    ],
+    [
+     "HTML",
+     13
+    ]
+   ],
    "topics": [
     "calibre",
     "ebook",
@@ -1907,15 +2567,27 @@
    "created": "2015-08-02",
    "pushed": "2026-12-13",
    "issues": 431,
-   "homepage": null,
-   "avatar": null
+   "homepage": null
   },
   "Kareadita/Kavita": {
    "stars": 12361,
    "forks": 723,
    "sizeKb": 347510,
    "language": "C#",
-   "languages": [],
+   "languages": [
+    [
+     "C#",
+     66
+    ],
+    [
+     "TypeScript",
+     21
+    ],
+    [
+     "HTML",
+     10
+    ]
+   ],
    "topics": [
     "annotations",
     "cbz",
@@ -1931,15 +2603,27 @@
    "created": "2020-12-12",
    "pushed": "2026-12-22",
    "issues": 145,
-   "homepage": "http://www.kavitareader.com",
-   "avatar": null
+   "homepage": "http://www.kavitareader.com"
   },
   "gotson/komga": {
    "stars": 6951,
    "forks": 452,
    "sizeKb": 87631,
    "language": "Kotlin",
-   "languages": [],
+   "languages": [
+    [
+     "Kotlin",
+     41
+    ],
+    [
+     "TypeScript",
+     29
+    ],
+    [
+     "Vue",
+     29
+    ]
+   ],
    "topics": [
     "api",
     "comics",
@@ -1955,15 +2639,23 @@
    "created": "2019-08-08",
    "pushed": "2026-12-21",
    "issues": 23,
-   "homepage": "https://komga.org",
-   "avatar": null
+   "homepage": "https://komga.org"
   },
   "kovidgoyal/calibre": {
    "stars": 26816,
    "forks": 2811,
    "sizeKb": 346356,
    "language": "Python",
-   "languages": [],
+   "languages": [
+    [
+     "Python",
+     82
+    ],
+    [
+     "C",
+     14
+    ]
+   ],
    "topics": [
     "calibre",
     "ebook",
@@ -1979,15 +2671,23 @@
    "created": "2013-05-28",
    "pushed": "2026-12-22",
    "issues": 6,
-   "homepage": "https://calibre-ebook.com",
-   "avatar": null
+   "homepage": "https://calibre-ebook.com"
   },
   "stumpapp/stump": {
    "stars": 2831,
    "forks": 195,
    "sizeKb": 155638,
    "language": "TypeScript",
-   "languages": [],
+   "languages": [
+    [
+     "TypeScript",
+     60
+    ],
+    [
+     "Rust",
+     35
+    ]
+   ],
    "topics": [
     "books",
     "comics",
@@ -2003,15 +2703,31 @@
    "created": "2021-12-30",
    "pushed": "2026-12-21",
    "issues": 134,
-   "homepage": "https://stumpapp.dev",
-   "avatar": null
+   "homepage": "https://stumpapp.dev"
   },
   "crocodilestick/Calibre-Web-Automated": {
    "stars": 6806,
    "forks": 602,
    "sizeKb": 162132,
    "language": "JavaScript",
-   "languages": [],
+   "languages": [
+    [
+     "JavaScript",
+     46
+    ],
+    [
+     "Python",
+     30
+    ],
+    [
+     "Fluent",
+     13
+    ],
+    [
+     "HTML",
+     7
+    ]
+   ],
    "topics": [
     "automation",
     "calibre",
@@ -2027,15 +2743,23 @@
    "created": "2024-06-23",
    "pushed": "2026-12-21",
    "issues": 78,
-   "homepage": "https://github.com/crocodilestick/Calibre-Web-Automated",
-   "avatar": null
+   "homepage": "https://github.com/crocodilestick/Calibre-Web-Automated"
   },
   "Goblinmine/homelab-diagram": {
-   "stars": 3469,
+   "stars": 3471,
    "forks": 283,
    "sizeKb": 10225,
    "language": "C#",
-   "languages": [],
+   "languages": [
+    [
+     "C#",
+     75
+    ],
+    [
+     "HTML",
+     19
+    ]
+   ],
    "topics": [
     "blazor",
     "blazor-webassembly",
@@ -2051,15 +2775,27 @@
    "created": "2026-11-07",
    "pushed": "2026-12-21",
    "issues": 17,
-   "homepage": "https://goblinmine.github.io/homelab-diagram/",
-   "avatar": null
+   "homepage": "https://goblinmine.github.io/homelab-diagram/"
   },
   "scanopy/scanopy": {
-   "stars": 6119,
+   "stars": 6120,
    "forks": 331,
    "sizeKb": 122709,
    "language": "Rust",
-   "languages": [],
+   "languages": [
+    [
+     "Rust",
+     70
+    ],
+    [
+     "TypeScript",
+     13
+    ],
+    [
+     "Svelte",
+     11
+    ]
+   ],
    "topics": [
     "documentation",
     "documentation-generator",
@@ -2075,15 +2811,23 @@
    "created": "2025-09-29",
    "pushed": "2026-12-21",
    "issues": 41,
-   "homepage": "https://scanopy.net",
-   "avatar": null
+   "homepage": "https://scanopy.net"
   },
   "Pouzor/homelable": {
    "stars": 6012,
    "forks": 281,
    "sizeKb": 6704,
    "language": "TypeScript",
-   "languages": [],
+   "languages": [
+    [
+     "TypeScript",
+     53
+    ],
+    [
+     "Python",
+     46
+    ]
+   ],
    "topics": [
     "diagram",
     "homelab",
@@ -2099,15 +2843,23 @@
    "created": "2026-03-06",
    "pushed": "2026-12-21",
    "issues": 34,
-   "homepage": "https://homelable.net",
-   "avatar": null
+   "homepage": "https://homelable.net"
   },
   "cidrblock/drawthe.net": {
    "stars": 1184,
    "forks": 132,
    "sizeKb": 22974,
    "language": "TypeScript",
-   "languages": [],
+   "languages": [
+    [
+     "TypeScript",
+     86
+    ],
+    [
+     "HTML",
+     8
+    ]
+   ],
    "topics": [
     "diagram",
     "icons",
@@ -2118,15 +2870,23 @@
    "created": "2016-09-20",
    "pushed": "2026-12-11",
    "issues": 11,
-   "homepage": null,
-   "avatar": null
+   "homepage": null
   },
   "oddlama/nix-topology": {
    "stars": 1047,
    "forks": 48,
    "sizeKb": 3871,
    "language": "Nix",
-   "languages": [],
+   "languages": [
+    [
+     "Nix",
+     92
+    ],
+    [
+     "JavaScript",
+     8
+    ]
+   ],
    "topics": [
     "architecture",
     "diagram",
@@ -2142,15 +2902,19 @@
    "created": "2024-04-03",
    "pushed": "2026-11-16",
    "issues": 20,
-   "homepage": "https://oddlama.github.io/nix-topology",
-   "avatar": null
+   "homepage": "https://oddlama.github.io/nix-topology"
   },
   "jgraph/drawio": {
    "stars": 9998,
    "forks": 1456,
    "sizeKb": 1945268,
    "language": "JavaScript",
-   "languages": [],
+   "languages": [
+    [
+     "JavaScript",
+     98
+    ]
+   ],
    "topics": [
     "diagram",
     "javascript",
@@ -2161,15 +2925,27 @@
    "created": "2016-09-06",
    "pushed": "2026-12-21",
    "issues": 25,
-   "homepage": "https://www.drawio.com",
-   "avatar": null
+   "homepage": "https://www.drawio.com"
   },
   "mingrammer/diagrams": {
-   "stars": 42863,
+   "stars": 42864,
    "forks": 2739,
    "sizeKb": 78484,
    "language": "Python",
-   "languages": [],
+   "languages": [
+    [
+     "Python",
+     63
+    ],
+    [
+     "TypeScript",
+     26
+    ],
+    [
+     "CSS",
+     7
+    ]
+   ],
    "topics": [
     "architecture",
     "diagram",
@@ -2181,15 +2957,19 @@
    "created": "2020-02-02",
    "pushed": "2026-12-20",
    "issues": 408,
-   "homepage": "https://diagrams.mingrammer.com",
-   "avatar": null
+   "homepage": "https://diagrams.mingrammer.com"
   },
   "excalidraw/excalidraw": {
-   "stars": 137838,
+   "stars": 137840,
    "forks": 16719,
    "sizeKb": 113421,
    "language": "TypeScript",
-   "languages": [],
+   "languages": [
+    [
+     "TypeScript",
+     94
+    ]
+   ],
    "topics": [
     "canvas",
     "collaboration",
@@ -2204,30 +2984,46 @@
    "created": "2020-01-02",
    "pushed": "2026-12-21",
    "issues": 3920,
-   "homepage": "https://excalidraw.com",
-   "avatar": null
+   "homepage": "https://excalidraw.com"
   },
   "shreya-d2604/wlinux": {
    "stars": 68,
    "forks": 5,
    "sizeKb": 1888,
    "language": "Rust",
-   "languages": [],
+   "languages": [
+    [
+     "Rust",
+     57
+    ],
+    [
+     "JavaScript",
+     23
+    ],
+    [
+     "Kotlin",
+     13
+    ]
+   ],
    "topics": [],
    "license": "MIT",
    "archived": false,
    "created": "2026-12-15",
    "pushed": "2026-12-16",
    "issues": 1,
-   "homepage": null,
-   "avatar": null
+   "homepage": null
   },
   "termux/termux-app": {
    "stars": 67617,
    "forks": 8807,
    "sizeKb": 5343,
    "language": "Java",
-   "languages": [],
+   "languages": [
+    [
+     "Java",
+     98
+    ]
+   ],
    "topics": [
     "android",
     "hacktoberfest",
@@ -2240,15 +3036,19 @@
    "created": "2015-10-23",
    "pushed": "2026-12-19",
    "issues": 660,
-   "homepage": "https://f-droid.org/en/packages/com.termux",
-   "avatar": null
+   "homepage": "https://f-droid.org/en/packages/com.termux"
   },
   "termux/proot-distro": {
    "stars": 3720,
    "forks": 514,
    "sizeKb": 5203,
    "language": "Python",
-   "languages": [],
+   "languages": [
+    [
+     "Python",
+     98
+    ]
+   ],
    "topics": [
     "linux",
     "proot",
@@ -2262,8 +3062,7 @@
    "created": "2020-07-20",
    "pushed": "2026-12-21",
    "issues": 3,
-   "homepage": null,
-   "avatar": null
+   "homepage": null
   },
   "CypherpunkArmory/UserLAnd": {
    "stars": 4362,
@@ -2277,15 +3076,19 @@
    "created": "2018-03-20",
    "pushed": "2026-11-18",
    "issues": 20,
-   "homepage": null,
-   "avatar": null
+   "homepage": null
   },
   "mayukh4/linux-android": {
    "stars": 4139,
    "forks": 311,
    "sizeKb": 7771,
    "language": "Shell",
-   "languages": [],
+   "languages": [
+    [
+     "Shell",
+     100
+    ]
+   ],
    "topics": [
     "adreno",
     "android",
@@ -2301,15 +3104,23 @@
    "created": "2026-03-01",
    "pushed": "2026-12-09",
    "issues": 1,
-   "homepage": "https://youtu.be/tYm2rQpkOcg",
-   "avatar": null
+   "homepage": "https://youtu.be/tYm2rQpkOcg"
   },
   "sabamdarif/termux-desktop": {
    "stars": 2434,
    "forks": 1043,
    "sizeKb": 457783,
    "language": "Shell",
-   "languages": [],
+   "languages": [
+    [
+     "Shell",
+     84
+    ],
+    [
+     "Python",
+     16
+    ]
+   ],
    "topics": [
     "termux",
     "termux-desktop",
@@ -2325,15 +3136,19 @@
    "created": "2024-03-27",
    "pushed": "2026-12-12",
    "issues": 43,
-   "homepage": null,
-   "avatar": null
+   "homepage": null
   },
   "LinuxDroidMaster/Termux-Desktops": {
    "stars": 2268,
    "forks": 272,
    "sizeKb": 8012,
    "language": "Shell",
-   "languages": [],
+   "languages": [
+    [
+     "Shell",
+     100
+    ]
+   ],
    "topics": [
     "termux",
     "termux-desktop",
@@ -2345,15 +3160,23 @@
    "created": "2024-01-02",
    "pushed": "2026-12-17",
    "issues": 101,
-   "homepage": "https://www.youtube.com/@LinuxDroidMaster/videos",
-   "avatar": null
+   "homepage": "https://www.youtube.com/@LinuxDroidMaster/videos"
   },
   "meefik/linuxdeploy": {
    "stars": 5994,
    "forks": 743,
    "sizeKb": 53204,
    "language": "Java",
-   "languages": [],
+   "languages": [
+    [
+     "Java",
+     87
+    ],
+    [
+     "C",
+     6
+    ]
+   ],
    "topics": [
     "android",
     "chroot",
@@ -2366,15 +3189,19 @@
    "created": "2012-08-21",
    "pushed": "2022-06-16",
    "issues": 738,
-   "homepage": "https://meefik.dev/linuxdeploy/",
-   "avatar": null
+   "homepage": "https://meefik.dev/linuxdeploy/"
   },
   "RandomCoderOrg/ubuntu-on-android": {
    "stars": 1624,
    "forks": 126,
    "sizeKb": 73471,
    "language": "Shell",
-   "languages": [],
+   "languages": [
+    [
+     "Shell",
+     100
+    ]
+   ],
    "topics": [
     "android",
     "hacktoberfest",
@@ -2390,15 +3217,27 @@
    "created": "2021-05-25",
    "pushed": "2026-09-18",
    "issues": 1,
-   "homepage": "https://docs.udroid.org",
-   "avatar": null
+   "homepage": "https://docs.udroid.org"
   },
   "seemoo-lab/openhaystack": {
    "stars": 15287,
    "forks": 793,
    "sizeKb": 9424,
    "language": "Swift",
-   "languages": [],
+   "languages": [
+    [
+     "Swift",
+     45
+    ],
+    [
+     "Dart",
+     29
+    ],
+    [
+     "Objective-C",
+     12
+    ]
+   ],
    "topics": [
     "airtag",
     "apple",
@@ -2414,15 +3253,19 @@
    "created": "2021-02-22",
    "pushed": "2026-08-17",
    "issues": 147,
-   "homepage": "https://owlink.org",
-   "avatar": null
+   "homepage": "https://owlink.org"
   },
   "hybridgroup/go-haystack": {
    "stars": 1560,
    "forks": 51,
    "sizeKb": 1947,
    "language": "Go",
-   "languages": [],
+   "languages": [
+    [
+     "Go",
+     99
+    ]
+   ],
    "topics": [
     "airtag",
     "bluetooth",
@@ -2438,15 +3281,27 @@
    "created": "2025-01-09",
    "pushed": "2026-10-13",
    "issues": 4,
-   "homepage": null,
-   "avatar": null
+   "homepage": null
   },
   "dchristl/macless-haystack": {
-   "stars": 2391,
+   "stars": 2392,
    "forks": 282,
    "sizeKb": 118086,
    "language": "Dart",
-   "languages": [],
+   "languages": [
+    [
+     "Dart",
+     76
+    ],
+    [
+     "C",
+     13
+    ],
+    [
+     "Python",
+     5
+    ]
+   ],
    "topics": [
     "esp32",
     "findmy",
@@ -2457,30 +3312,42 @@
    "created": "2023-01-16",
    "pushed": "2026-12-21",
    "issues": 0,
-   "homepage": null,
-   "avatar": null
+   "homepage": null
   },
   "biemster/FindMy": {
    "stars": 737,
    "forks": 80,
    "sizeKb": 1735,
    "language": "Python",
-   "languages": [],
+   "languages": [
+    [
+     "Python",
+     91
+    ],
+    [
+     "Shell",
+     9
+    ]
+   ],
    "topics": [],
    "license": null,
    "archived": false,
    "created": "2022-05-31",
    "pushed": "2024-12-12",
    "issues": 27,
-   "homepage": null,
-   "avatar": null
+   "homepage": null
   },
   "malmeloo/FindMy.py": {
    "stars": 3412,
    "forks": 171,
    "sizeKb": 4970,
    "language": "Python",
-   "languages": [],
+   "languages": [
+    [
+     "Python",
+     100
+    ]
+   ],
    "topics": [
     "airtag",
     "apple",
@@ -2495,45 +3362,69 @@
    "created": "2023-12-30",
    "pushed": "2026-12-01",
    "issues": 34,
-   "homepage": "http://docs.mikealmel.ooo/FindMy.py/",
-   "avatar": null
+   "homepage": "http://docs.mikealmel.ooo/FindMy.py/"
   },
   "leonboe1/GoogleFindMyTools": {
    "stars": 1248,
    "forks": 183,
    "sizeKb": 207,
    "language": "Python",
-   "languages": [],
+   "languages": [
+    [
+     "Python",
+     96
+    ]
+   ],
    "topics": [],
    "license": "GPL-3.0",
    "archived": false,
    "created": "2024-11-06",
    "pushed": "2026-10-23",
    "issues": 79,
-   "homepage": null,
-   "avatar": null
+   "homepage": null
   },
   "MatthewKuKanich/FindMyFlipper": {
    "stars": 2255,
    "forks": 101,
    "sizeKb": 283,
    "language": "Python",
-   "languages": [],
+   "languages": [
+    [
+     "Python",
+     52
+    ],
+    [
+     "C",
+     48
+    ]
+   ],
    "topics": [],
    "license": null,
    "archived": false,
    "created": "2024-03-05",
    "pushed": "2025-04-01",
    "issues": 72,
-   "homepage": null,
-   "avatar": null
+   "homepage": null
   },
   "deepseek-ai/3FS": {
-   "stars": 11815,
+   "stars": 11822,
    "forks": 1274,
    "sizeKb": 16471,
    "language": "C++",
-   "languages": [],
+   "languages": [
+    [
+     "C++",
+     54
+    ],
+    [
+     "C",
+     32
+    ],
+    [
+     "Rust",
+     10
+    ]
+   ],
    "topics": [
     "ai-infra",
     "distributed-file-system",
@@ -2546,15 +3437,23 @@
    "created": "2025-02-27",
    "pushed": "2026-12-21",
    "issues": 232,
-   "homepage": null,
-   "avatar": null
+   "homepage": null
   },
   "seaweedfs/seaweedfs": {
    "stars": 36717,
    "forks": 3184,
    "sizeKb": 292781,
    "language": "Go",
-   "languages": [],
+   "languages": [
+    [
+     "Go",
+     85
+    ],
+    [
+     "Rust",
+     8
+    ]
+   ],
    "topics": [
     "blob-storage",
     "cloud-drive",
@@ -2570,15 +3469,23 @@
    "created": "2014-07-14",
    "pushed": "2026-12-22",
    "issues": 722,
-   "homepage": "https://seaweedfs.com",
-   "avatar": null
+   "homepage": "https://seaweedfs.com"
   },
   "juicedata/juicefs": {
    "stars": 14862,
    "forks": 1409,
-   "sizeKb": 74787,
+   "sizeKb": 74789,
    "language": "Go",
-   "languages": [],
+   "languages": [
+    [
+     "Go",
+     86
+    ],
+    [
+     "Java",
+     8
+    ]
+   ],
    "topics": [
     "bigdata",
     "cloud-native",
@@ -2594,15 +3501,19 @@
    "created": "2021-01-08",
    "pushed": "2026-12-22",
    "issues": 287,
-   "homepage": "https://juicefs.com",
-   "avatar": null
+   "homepage": "https://juicefs.com"
   },
   "minio/minio": {
    "stars": 61243,
    "forks": 8447,
    "sizeKb": 125263,
    "language": "Go",
-   "languages": [],
+   "languages": [
+    [
+     "Go",
+     99
+    ]
+   ],
    "topics": [
     "amazon-s3",
     "cloud",
@@ -2618,15 +3529,19 @@
    "created": "2015-01-14",
    "pushed": "2026-04-24",
    "issues": 78,
-   "homepage": null,
-   "avatar": null
+   "homepage": null
   },
   "rustfs/rustfs": {
    "stars": 37457,
    "forks": 1767,
    "sizeKb": 225016,
    "language": "Rust",
-   "languages": [],
+   "languages": [
+    [
+     "Rust",
+     94
+    ]
+   ],
    "topics": [
     "ai-native",
     "ai-storage",
@@ -2641,16 +3556,28 @@
    "archived": false,
    "created": "2023-11-23",
    "pushed": "2026-12-22",
-   "issues": 60,
-   "homepage": "https://rustfs.com/download/",
-   "avatar": null
+   "issues": 61,
+   "homepage": "https://rustfs.com/download/"
   },
   "ceph/ceph": {
    "stars": 17348,
    "forks": 6636,
    "sizeKb": 1038769,
    "language": "C++",
-   "languages": [],
+   "languages": [
+    [
+     "C++",
+     59
+    ],
+    [
+     "Python",
+     20
+    ],
+    [
+     "TypeScript",
+     5
+    ]
+   ],
    "topics": [
     "block-storage",
     "cloud-storage",
@@ -2666,15 +3593,19 @@
    "created": "2011-09-01",
    "pushed": "2026-12-22",
    "issues": 2807,
-   "homepage": "https://ceph.io",
-   "avatar": null
+   "homepage": "https://ceph.io"
   },
   "cubefs/cubefs": {
    "stars": 5709,
    "forks": 731,
    "sizeKb": 177484,
    "language": "Go",
-   "languages": [],
+   "languages": [
+    [
+     "Go",
+     98
+    ]
+   ],
    "topics": [
     "ai-native-storage",
     "cloud-native-storage",
@@ -2690,15 +3621,19 @@
    "created": "2019-02-19",
    "pushed": "2026-12-04",
    "issues": 292,
-   "homepage": "https://cubefs.io",
-   "avatar": null
+   "homepage": "https://cubefs.io"
   },
   "Alluxio/alluxio": {
    "stars": 7275,
    "forks": 2924,
    "sizeKb": 204920,
    "language": "Java",
-   "languages": [],
+   "languages": [
+    [
+     "Java",
+     94
+    ]
+   ],
    "topics": [
     "alluxio",
     "data-analysis",
@@ -2714,15 +3649,31 @@
    "created": "2012-12-21",
    "pushed": "2026-09-01",
    "issues": 1051,
-   "homepage": "https://www.alluxio.io",
-   "avatar": null
+   "homepage": "https://www.alluxio.io"
   },
   "happyfish100/fastdfs": {
    "stars": 9265,
    "forks": 1976,
    "sizeKb": 13200,
    "language": "C",
-   "languages": [],
+   "languages": [
+    [
+     "C",
+     56
+    ],
+    [
+     "C#",
+     15
+    ],
+    [
+     "Rust",
+     8
+    ],
+    [
+     "C++",
+     6
+    ]
+   ],
    "topics": [
     "distributed-file-storage",
     "distributed-file-system",
@@ -2733,15 +3684,23 @@
    "created": "2013-07-04",
    "pushed": "2026-12-19",
    "issues": 469,
-   "homepage": null,
-   "avatar": null
+   "homepage": null
   },
   "gluster/glusterfs": {
    "stars": 5276,
    "forks": 1114,
    "sizeKb": 178080,
    "language": "C",
-   "languages": [],
+   "languages": [
+    [
+     "C",
+     84
+    ],
+    [
+     "Shell",
+     10
+    ]
+   ],
    "topics": [
     "c",
     "distributed-systems",
@@ -2757,15 +3716,19 @@
    "created": "2011-02-17",
    "pushed": "2026-12-22",
    "issues": 336,
-   "homepage": "https://www.gluster.org",
-   "avatar": null
+   "homepage": "https://www.gluster.org"
   },
   "deuxfleurs-org/garage": {
-   "stars": 5066,
+   "stars": 5067,
    "forks": 205,
    "sizeKb": 60901,
    "language": "Rust",
-   "languages": [],
+   "languages": [
+    [
+     "Rust",
+     95
+    ]
+   ],
    "topics": [
     "object-storage",
     "rust",
@@ -2776,15 +3739,27 @@
    "created": "2021-11-17",
    "pushed": "2026-12-21",
    "issues": 2,
-   "homepage": "https://garagehq.deuxfleurs.fr",
-   "avatar": null
+   "homepage": "https://garagehq.deuxfleurs.fr"
   },
   "Sujalx77/RustyRelay": {
    "stars": 54,
    "forks": 7,
    "sizeKb": 1598,
    "language": "Rust",
-   "languages": [],
+   "languages": [
+    [
+     "Rust",
+     64
+    ],
+    [
+     "Kotlin",
+     23
+    ],
+    [
+     "TypeScript",
+     10
+    ]
+   ],
    "topics": [
     "android",
     "android-app",
@@ -2800,15 +3775,23 @@
    "created": "2026-12-21",
    "pushed": "2026-12-21",
    "issues": 0,
-   "homepage": null,
-   "avatar": null
+   "homepage": null
   },
   "mkckr0/audio-share": {
-   "stars": 2241,
+   "stars": 2242,
    "forks": 140,
    "sizeKb": 3641,
    "language": "C++",
-   "languages": [],
+   "languages": [
+    [
+     "C++",
+     48
+    ],
+    [
+     "Kotlin",
+     47
+    ]
+   ],
    "topics": [
     "android",
     "asio",
@@ -2824,15 +3807,23 @@
    "created": "2022-10-24",
    "pushed": "2025-05-29",
    "issues": 70,
-   "homepage": null,
-   "avatar": null
+   "homepage": null
   },
   "teamclouday/AndroidMic": {
    "stars": 1812,
    "forks": 129,
    "sizeKb": 7078,
    "language": "Rust",
-   "languages": [],
+   "languages": [
+    [
+     "Rust",
+     66
+    ],
+    [
+     "Kotlin",
+     32
+    ]
+   ],
    "topics": [
     "android-application",
     "audio-streaming",
@@ -2847,15 +3838,23 @@
    "created": "2021-05-24",
    "pushed": "2026-12-19",
    "issues": 70,
-   "homepage": null,
-   "avatar": null
+   "homepage": null
   },
   "sonosaurus/sonobus": {
    "stars": 2277,
    "forks": 205,
    "sizeKb": 77826,
    "language": "C++",
-   "languages": [],
+   "languages": [
+    [
+     "C++",
+     89
+    ],
+    [
+     "C",
+     7
+    ]
+   ],
    "topics": [
     "aax",
     "audio",
@@ -2871,15 +3870,23 @@
    "created": "2020-07-30",
    "pushed": "2026-09-04",
    "issues": 199,
-   "homepage": "https://sonobus.net",
-   "avatar": null
+   "homepage": "https://sonobus.net"
   },
   "Genymobile/scrcpy": {
-   "stars": 158812,
+   "stars": 158813,
    "forks": 14517,
    "sizeKb": 9468,
    "language": "C",
-   "languages": [],
+   "languages": [
+    [
+     "C",
+     65
+    ],
+    [
+     "Java",
+     31
+    ]
+   ],
    "topics": [
     "android",
     "c",
@@ -2895,15 +3902,27 @@
    "created": "2017-11-21",
    "pushed": "2026-12-21",
    "issues": 2983,
-   "homepage": null,
-   "avatar": null
+   "homepage": null
   },
   "rom1v/sndcpy": {
    "stars": 3571,
    "forks": 324,
    "sizeKb": 166,
    "language": "Java",
-   "languages": [],
+   "languages": [
+    [
+     "Java",
+     82
+    ],
+    [
+     "Shell",
+     10
+    ],
+    [
+     "Batchfile",
+     9
+    ]
+   ],
    "topics": [
     "android",
     "audio",
@@ -2915,8 +3934,7 @@
    "created": "2020-06-09",
    "pushed": "2026-07-15",
    "issues": 176,
-   "homepage": null,
-   "avatar": null
+   "homepage": null
   }
  }
 }
