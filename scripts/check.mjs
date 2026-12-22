@@ -16,6 +16,7 @@ for (const c of concepts) {
     if (seen.has(k)) errors.push(`${t.repo} is in ${seen.get(k)} and ${c.id}`);
     seen.set(k, c.id);
     if (!t.does || t.does.length > 70) errors.push(`${t.repo}: "does" must be 1 to 70 characters`);
+    if (t.name !== undefined && (!t.name || t.name.length > 24)) errors.push(`${t.repo}: "name" must be 1 to 24 characters`);
     if (t.via !== 'github-search' && !sources.has(t.via)) errors.push(`${t.repo}: unknown source ${t.via}`);
     if (!/^\d{4}-W\d\d$/.test(t.added)) errors.push(`${t.repo}: added must look like 2026-W52`);
   }

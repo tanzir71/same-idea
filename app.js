@@ -6,7 +6,7 @@ const get = async (p) => { const r = await fetch(p, { cache: 'no-cache' }); if (
 
 const COLUMNS = [
   { id: 'rank', label: '#', cls: 'rank' },
-  { id: 'tool', label: 'Tool', first: 1, value: (r) => r.repo.split('/')[1].toLowerCase() },
+  { id: 'tool', label: 'Tool', first: 1, value: (r) => (r.name ?? r.repo.split('/')[1]).toLowerCase() },
   { id: 'score', label: 'Score', cls: 'num score', first: -1, value: (r) => r.score },
   { id: 'stars', label: 'Stars', cls: 'num', first: -1, value: (r) => r.stars },
   { id: 'forks', label: 'Forks', cls: 'num', first: -1, value: (r) => r.forks },
@@ -60,7 +60,7 @@ function matches(r) {
   if (state.size) { const [a, b] = state.size.split('-'); if (r.sizeKb < +a || (b && r.sizeKb >= +b)) return false; }
   if (state.updated && r.days > +state.updated) return false;
   if (state.q) {
-    const hay = `${r.repo} ${r.does} ${r.conceptName} ${stack(r).join(' ')} ${(r.topics || []).join(' ')}`.toLowerCase();
+    const hay = `${r.name ?? ''} ${r.repo} ${r.does} ${r.conceptName} ${stack(r).join(' ')} ${(r.topics || []).join(' ')}`.toLowerCase();
     if (!state.q.toLowerCase().trim().split(/\s+/).every((w) => hay.includes(w))) return false;
   }
   return true;
@@ -75,7 +75,7 @@ function row(r, wide) {
     el('td', { className: 'rank', textContent: r.rank, title: wide ? `${r.rank} of ${r.of} in ${r.conceptName}` : '' }),
     el('td', { className: 'tool' },
       el('div', { className: 'name' },
-        el('a', { href: `https://github.com/${r.repo}`, textContent: name, rel: 'noopener' }),
+        el('a', { href: `https://github.com/${r.repo}`, textContent: r.name ?? name, rel: 'noopener' }),
         el('span', { className: 'owner', textContent: owner }),
         r.isNew ? el('span', { className: 'tag new', textContent: 'New', title: 'Added in the latest round' }) : null,
         r.archived ? el('span', { className: 'tag', textContent: 'Archived' }) : null),

@@ -17,7 +17,7 @@ const word = (n) => NUM[n] ?? String(n);
 const lower = (n) => word(n).toLowerCase();
 const countFinds = (n) => (n === 1 ? 'One new find' : `${word(n)} new finds`);
 const and = (a) => (a.length < 2 ? a.join('') : `${a.slice(0, -1).join(', ')} and ${a.at(-1)}`);
-const short = (r) => r.repo.split('/')[1];
+const short = (r) => r.name ?? r.repo.split('/')[1];
 // Concept names start a heading on the page. Inside a sentence only real names keep their capitals.
 const inline = (name) => name.split(' ').map((w, i) => (i === 0 && !/^(AI|LLM|PC|DIY|Windows|Linux)$/.test(w) ? w.toLowerCase() : w)).join(' ');
 

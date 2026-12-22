@@ -15,7 +15,7 @@ Page: https://tanzir71.github.io/same-idea/
 
 ## Files
 
-- `data/tools.json`: the list. Concepts, their repos, one line on each, and where it was found.
+- `data/tools.json`: the list. Concepts, their repos, one line on each, and where it was found. A tool can carry a `name` when its repo is called something else.
 - `data/sources.json`: the creators and feeds. Add or drop a source here without touching the page.
 - `data/skipped.json`: repos that were looked at and left out, with the reason.
 - `data/figures.json`, `data/history/`, `data/candidates.json`, `data/source-status.json`, `posts/`: written by the workflow. Do not edit them by hand.
