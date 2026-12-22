@@ -51,14 +51,16 @@ function options(select, pairs, value) {
 }
 const tally = (rows, key) => [...rows.reduce((m, r) => m.set(key(r), (m.get(key(r)) || 0) + 1), new Map())].sort((a, b) => b[1] - a[1] || a[0].localeCompare(b[0]));
 
+const stack = (r) => [...new Set([r.language, ...(r.languages || []).map(([n]) => n)].filter(Boolean))];
+
 function matches(r) {
-  if (state.language && !(r.language === state.language || r.languages?.some(([n]) => n === state.language))) return false;
+  if (state.language && !stack(r).includes(state.language)) return false;
   if (state.licence && licenceLabel(r.license) !== state.licence) return false;
   if (state.stars && r.stars < +state.stars) return false;
   if (state.size) { const [a, b] = state.size.split('-'); if (r.sizeKb < +a || (b && r.sizeKb >= +b)) return false; }
   if (state.updated && r.days > +state.updated) return false;
   if (state.q) {
-    const hay = `${r.repo} ${r.does} ${r.conceptName} ${r.language || ''} ${(r.topics || []).join(' ')}`.toLowerCase();
+    const hay = `${r.repo} ${r.does} ${r.conceptName} ${stack(r).join(' ')} ${(r.topics || []).join(' ')}`.toLowerCase();
     if (!state.q.toLowerCase().trim().split(/\s+/).every((w) => hay.includes(w))) return false;
   }
   return true;
@@ -66,7 +68,7 @@ function matches(r) {
 
 function row(r, wide) {
   const [owner, name] = r.repo.split('/');
-  const stack = r.languages?.length > 1 ? r.languages.map(([n, p]) => `${n} ${p}%`).join(', ') : '';
+  const mix = r.languages?.length > 1 ? r.languages.map(([n, p]) => `${n} ${p}%`).join(', ') : '';
   const change = r.starsSince?.change ? `${r.starsSince.change > 0 ? '+' : ''}${r.starsSince.change} since ${r.starsSince.week}` : '';
   const updated = ago(r.days);
   return el('tr', {},
@@ -83,7 +85,7 @@ function row(r, wide) {
     el('td', { className: 'num', textContent: compact(r.stars), title: change }),
     el('td', { className: 'num', textContent: compact(r.forks) }),
     el('td', { className: 'num', textContent: size(r.sizeKb) }),
-    el('td', { className: 'lang', textContent: r.language || 'Mixed', title: stack }),
+    el('td', { className: 'lang', textContent: r.language || 'Mixed', title: mix }),
     el('td', { textContent: licenceLabel(r.license) }),
     el('td', { textContent: updated, title: r.pushed }));
 }
@@ -110,7 +112,7 @@ function draw() {
   }));
   options($('pick'), links.map(([id, l, n]) => [`${l} (${n})`, id]), state.concept);
 
-  options($('language'), [['Language', ''], ...tally(base.filter((r) => r.language), (r) => r.language).map(([l, n]) => [`${l} (${n})`, l])], state.language);
+  options($('language'), [['Language', ''], ...tally(base.flatMap(stack), (l) => l).map(([l, n]) => [`${l} (${n})`, l])], state.language);
   if (state.language && !$('language').value) $('language').append(el('option', { value: state.language, textContent: state.language, selected: true }));
   options($('licence'), [['Licence', ''], ...tally(base, (r) => licenceLabel(r.license)).map(([l, n]) => [`${l} (${n})`, l])], state.licence);
   if (state.licence && $('licence').value !== state.licence) $('licence').append(el('option', { value: state.licence, textContent: state.licence, selected: true }));
