@@ -1,0 +1,10 @@
+{
+ "note": "Repos looked at and left out. The scan skips them. Give a short reason.",
+ "repos": {
+  "positive-security/find-you": "Built to avoid anti-tracking alerts",
+  "madriztra/Madify": "Source code is not open",
+  "php/php-src": "No matching concept yet",
+  "google/GNM": "No matching concept yet",
+  "hunvreus/clackety": "No matching concept yet"
+ }
+}

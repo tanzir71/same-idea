@@ -1,0 +1,5 @@
+Two new finds in desktop control agents: freefall and DeskDive, ranked beside eight that do the same job.
+
+Sort by stars, forks, size, language or last update.
+
+https://tanzir71.github.io/same-idea/?concept=computer-use

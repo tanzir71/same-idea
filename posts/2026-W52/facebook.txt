@@ -1,0 +1,15 @@
+Two new finds in desktop control agents this week, ranked beside eight that do the same job.
+
+• freefall: Voice and screen agent for macOS, any model
+• DeskDive: Single small Rust binary for Linux, Windows and macOS
+• orca: Desktop and mobile workspace for running a fleet of agents
+• winutil: Installs, tweaks, fixes and updates in one window
+• Vibe-Trading: Chat-style research, backtests and simulated trades
+• tiny11builder: Builds a smaller Windows 11 installer
+• hexstrike-ai: MCP server that connects agents to 150+ security tools
+• openhaystack: The original framework for home-made tags
+
+And 10 more on the page.
+
+The full table sorts and filters by stars, forks, repo size, language, licence and last update:
+https://tanzir71.github.io/same-idea/?concept=computer-use

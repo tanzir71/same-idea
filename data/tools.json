@@ -1,0 +1,889 @@
+{
+ "note": "Edited by the weekly scan. Figures are never typed here: they are read from GitHub into figures.json.",
+ "concepts": [
+  {
+   "id": "agent-workspaces",
+   "name": "Coding agent workspaces",
+   "about": "Run several coding agents side by side and review what each one did.",
+   "tools": [
+    {
+     "repo": "stablyai/orca",
+     "does": "Desktop and mobile workspace for running a fleet of agents",
+     "via": "fb-pinoyfreecoder",
+     "added": "2026-W52"
+    },
+    {
+     "repo": "generalaction/emdash",
+     "does": "Desktop app that gives each agent its own Git worktree",
+     "via": "github-search",
+     "added": "2026-W52"
+    },
+    {
+     "repo": "supabitapp/supacode",
+     "does": "Native Mac command centre for agents in worktrees",
+     "via": "github-search",
+     "added": "2026-W52"
+    },
+    {
+     "repo": "standardagents/dmux",
+     "does": "Terminal multiplexer built around worktrees and agents",
+     "via": "github-search",
+     "added": "2026-W52"
+    },
+    {
+     "repo": "johannesjo/parallel-code",
+     "does": "Runs agents in parallel, then compares results before a merge",
+     "via": "github-search",
+     "added": "2026-W52"
+    },
+    {
+     "repo": "nimbalyst/nimbalyst",
+     "does": "Visual workspace for editing and tracking agent sessions",
+     "via": "github-search",
+     "added": "2026-W52"
+    },
+    {
+     "repo": "hanshuaikang/nezha",
+     "does": "Code editor with many agents across projects",
+     "via": "github-search",
+     "added": "2026-W52"
+    },
+    {
+     "repo": "BloopAI/vibe-kanban",
+     "does": "Kanban board that hands cards to coding agents",
+     "via": "github-search",
+     "added": "2026-W52"
+    },
+    {
+     "repo": "smtg-ai/claude-squad",
+     "does": "Terminal app that manages several agent sessions",
+     "via": "github-search",
+     "added": "2026-W52"
+    },
+    {
+     "repo": "manaflow-ai/cmux",
+     "does": "Mac terminal with vertical tabs and agent notifications",
+     "via": "github-search",
+     "added": "2026-W52"
+    }
+   ]
+  },
+  {
+   "id": "computer-use",
+   "name": "Desktop control agents",
+   "about": "Agents that see the screen and use the mouse and keyboard.",
+   "tools": [
+    {
+     "repo": "walidboulanouar/freefall",
+     "does": "Voice and screen agent for macOS, any model",
+     "via": "fb-zainfinds",
+     "added": "2026-W52"
+    },
+    {
+     "repo": "lymvista/DeskDive",
+     "does": "Single small Rust binary for Linux, Windows and macOS",
+     "via": "fb-zainfinds",
+     "added": "2026-W52"
+    },
+    {
+     "repo": "trycua/cua",
+     "does": "Drivers, sandboxes and benchmarks for computer use",
+     "via": "github-search",
+     "added": "2026-W52"
+    },
+    {
+     "repo": "vercel-labs/agent-desktop",
+     "does": "Command line tool that gives agents a desktop",
+     "via": "github-search",
+     "added": "2026-W52"
+    },
+    {
+     "repo": "simular-ai/Agent-S",
+     "does": "Research framework for agents that use a computer",
+     "via": "github-search",
+     "added": "2026-W52"
+    },
+    {
+     "repo": "bytebot-ai/bytebot",
+     "does": "Self-hosted agent inside a Linux desktop container",
+     "via": "github-search",
+     "added": "2026-W52"
+    },
+    {
+     "repo": "bytedance/UI-TARS-desktop",
+     "does": "Desktop app and agent stack around a vision model",
+     "via": "github-search",
+     "added": "2026-W52"
+    },
+    {
+     "repo": "OthersideAI/self-operating-computer",
+     "does": "Early framework driven by screenshots and clicks",
+     "via": "github-search",
+     "added": "2026-W52"
+    },
+    {
+     "repo": "saadkamal/opensky",
+     "does": "Voice or text control for macOS, Windows and Linux",
+     "via": "github-search",
+     "added": "2026-W52"
+    },
+    {
+     "repo": "microsoft/UFO",
+     "does": "Windows automation with cooperating agents",
+     "via": "github-search",
+     "added": "2026-W52"
+    }
+   ]
+  },
+  {
+   "id": "ai-trading",
+   "name": "AI trading agents",
+   "about": "Research markets, test strategies and simulate or place trades.",
+   "tools": [
+    {
+     "repo": "HKUDS/Vibe-Trading",
+     "does": "Chat-style research, backtests and simulated trades",
+     "via": "fb-zainfinds",
+     "added": "2026-W52"
+    },
+    {
+     "repo": "HKUDS/AI-Trader",
+     "does": "Agents that trade on their own across markets",
+     "via": "github-search",
+     "added": "2026-W52"
+    },
+    {
+     "repo": "TauricResearch/TradingAgents",
+     "does": "Analyst, trader and risk agents that debate a trade",
+     "via": "github-search",
+     "added": "2026-W52"
+    },
+    {
+     "repo": "virattt/ai-hedge-fund",
+     "does": "Team of investor-style agents, for learning",
+     "via": "github-search",
+     "added": "2026-W52"
+    },
+    {
+     "repo": "OpenByteInc/QuantDinger",
+     "does": "Self-hosted research, strategy and backtest platform",
+     "via": "github-search",
+     "added": "2026-W52"
+    },
+    {
+     "repo": "TraderAlice/OpenAlice",
+     "does": "One-person research desk across asset classes",
+     "via": "github-search",
+     "added": "2026-W52"
+    },
+    {
+     "repo": "The-Swarm-Corporation/AutoHedge",
+     "does": "Agent swarm for analysis, risk and execution",
+     "via": "github-search",
+     "added": "2026-W52"
+    },
+    {
+     "repo": "AI4Finance-Foundation/FinRobot",
+     "does": "Agent platform for financial analysis",
+     "via": "github-search",
+     "added": "2026-W52"
+    },
+    {
+     "repo": "AI4Finance-Foundation/FinRL",
+     "does": "Reinforcement learning library for trading",
+     "via": "github-search",
+     "added": "2026-W52"
+    },
+    {
+     "repo": "Polymarket/agents",
+     "does": "Agent toolkit for one prediction market",
+     "via": "github-search",
+     "added": "2026-W52"
+    }
+   ]
+  },
+  {
+   "id": "ai-pentest",
+   "name": "AI penetration testing",
+   "about": "Agents that look for security holes in apps you are allowed to test.",
+   "tools": [
+    {
+     "repo": "0x4m4/hexstrike-ai",
+     "does": "MCP server that connects agents to 150+ security tools",
+     "via": "fb-pinoyfreecoder",
+     "added": "2026-W52"
+    },
+    {
+     "repo": "BitterSecurity/Decepticon",
+     "does": "Autonomous agent for red team exercises",
+     "via": "github-search",
+     "added": "2026-W52"
+    },
+    {
+     "repo": "usestrix/strix",
+     "does": "Finds app vulnerabilities and suggests fixes",
+     "via": "github-search",
+     "added": "2026-W52"
+    },
+    {
+     "repo": "KeygraphHQ/shannon",
+     "does": "Reads source code, then proves findings on web apps",
+     "via": "github-search",
+     "added": "2026-W52"
+    },
+    {
+     "repo": "GreyDGL/PentestGPT",
+     "does": "Early research framework for agent-led testing",
+     "via": "github-search",
+     "added": "2026-W52"
+    },
+    {
+     "repo": "vxcontrol/pentagi",
+     "does": "Self-hosted multi-agent testing system",
+     "via": "github-search",
+     "added": "2026-W52"
+    },
+    {
+     "repo": "Armur-Ai/Pentest-Swarm-AI",
+     "does": "Swarm of agents for web apps and APIs",
+     "via": "github-search",
+     "added": "2026-W52"
+    },
+    {
+     "repo": "GH05TCREW/pentestagent",
+     "does": "Black-box testing for bug bounty work",
+     "via": "github-search",
+     "added": "2026-W52"
+    },
+    {
+     "repo": "aliasrobotics/cai",
+     "does": "Framework for building security agents",
+     "via": "github-search",
+     "added": "2026-W52"
+    },
+    {
+     "repo": "xalgorix/xalgorix",
+     "does": "Verifies each finding and writes a scored report",
+     "via": "github-search",
+     "added": "2026-W52"
+    }
+   ]
+  },
+  {
+   "id": "llm-red-team",
+   "name": "LLM safety testing",
+   "about": "Probe a model or AI app for leaks, jailbreaks and bad output.",
+   "tools": [
+    {
+     "repo": "NVIDIA/garak",
+     "does": "Vulnerability scanner with a large set of probes",
+     "via": "fb-rammcodes",
+     "added": "2026-W52"
+    },
+    {
+     "repo": "promptfoo/promptfoo",
+     "does": "Prompt tests, model comparison and red teaming",
+     "via": "github-search",
+     "added": "2026-W52"
+    },
+    {
+     "repo": "microsoft/PyRIT",
+     "does": "Automated and multi-turn attack toolkit with a web UI",
+     "via": "github-search",
+     "added": "2026-W52"
+    },
+    {
+     "repo": "Tencent/AI-Infra-Guard",
+     "does": "Scans agents, skills, MCP servers and AI infrastructure",
+     "via": "github-search",
+     "added": "2026-W52"
+    },
+    {
+     "repo": "msoedov/agentic_security",
+     "does": "Fuzzing and scanning for model endpoints",
+     "via": "github-search",
+     "added": "2026-W52"
+    },
+    {
+     "repo": "confident-ai/deepteam",
+     "does": "Red teaming framework for models and agents",
+     "via": "github-search",
+     "added": "2026-W52"
+    },
+    {
+     "repo": "Giskard-AI/giskard-oss",
+     "does": "Evaluation and testing library for agents",
+     "via": "github-search",
+     "added": "2026-W52"
+    },
+    {
+     "repo": "protectai/llm-guard",
+     "does": "Filters for the text going in and out of a model",
+     "via": "github-search",
+     "added": "2026-W52"
+    },
+    {
+     "repo": "cyberark/FuzzyAI",
+     "does": "Fuzzer that looks for possible jailbreaks",
+     "via": "github-search",
+     "added": "2026-W52"
+    }
+   ]
+  },
+  {
+   "id": "video-from-code",
+   "name": "Video from code",
+   "about": "Write a script or a page, get a rendered video.",
+   "tools": [
+    {
+     "repo": "Leonxlnx/cinetic",
+     "does": "Launch films directed by a coding agent",
+     "via": "fb-zainfinds",
+     "added": "2026-W52"
+    },
+    {
+     "repo": "remotion-dev/remotion",
+     "does": "Videos written as React components",
+     "via": "github-search",
+     "added": "2026-W52"
+    },
+    {
+     "repo": "motion-canvas/motion-canvas",
+     "does": "Animated explainers in TypeScript, with an editor",
+     "via": "github-search",
+     "added": "2026-W52"
+    },
+    {
+     "repo": "3b1b/manim",
+     "does": "Animation engine for maths explainers",
+     "via": "github-search",
+     "added": "2026-W52"
+    },
+    {
+     "repo": "ManimCommunity/manim",
+     "does": "Community-run fork of the maths animation engine",
+     "via": "github-search",
+     "added": "2026-W52"
+    },
+    {
+     "repo": "nexu-io/html-video",
+     "does": "Turns HTML and data into MP4 on a laptop",
+     "via": "github-search",
+     "added": "2026-W52"
+    },
+    {
+     "repo": "heygen-com/hyperframes",
+     "does": "HTML to MP4, with an editor for agents",
+     "via": "github-search",
+     "added": "2026-W52"
+    },
+    {
+     "repo": "mifi/editly",
+     "does": "Declarative editing from the command line",
+     "via": "github-search",
+     "added": "2026-W52"
+    },
+    {
+     "repo": "Zulko/moviepy",
+     "does": "Cut, join and compose clips in Python",
+     "via": "github-search",
+     "added": "2026-W52"
+    }
+   ]
+  },
+  {
+   "id": "windows-setup",
+   "name": "Windows setup and debloat",
+   "about": "Trim, tune and set up a Windows install.",
+   "tools": [
+    {
+     "repo": "ChrisTitusTech/winutil",
+     "does": "Installs, tweaks, fixes and updates in one window",
+     "via": "fb-pinoyfreecoder",
+     "added": "2026-W52"
+    },
+    {
+     "repo": "ntdevlabs/tiny11builder",
+     "does": "Builds a smaller Windows 11 installer",
+     "via": "fb-pinoyfreecoder",
+     "added": "2026-W52"
+    },
+    {
+     "repo": "crazy-max/WindowsSpyBlocker",
+     "does": "Rules that block Windows telemetry",
+     "via": "fb-pinoyfreecoder",
+     "added": "2026-W52"
+    },
+    {
+     "repo": "Raphire/Win11Debloat",
+     "does": "Script that removes apps and turns off telemetry",
+     "via": "github-search",
+     "added": "2026-W52"
+    },
+    {
+     "repo": "farag2/Sophia-Script-for-Windows",
+     "does": "Fine-grained PowerShell tweaks, each reversible",
+     "via": "github-search",
+     "added": "2026-W52"
+    },
+    {
+     "repo": "hellzerg/optimizer",
+     "does": "Privacy and performance switches in one app",
+     "via": "github-search",
+     "added": "2026-W52"
+    },
+    {
+     "repo": "undergroundwires/privacy.sexy",
+     "does": "Build your own privacy script, also Mac and Linux",
+     "via": "github-search",
+     "added": "2026-W52"
+    },
+    {
+     "repo": "memstechtips/Winhance",
+     "does": "App for removing, tuning and customising",
+     "via": "github-search",
+     "added": "2026-W52"
+    },
+    {
+     "repo": "memstechtips/UnattendedWinstall",
+     "does": "Answer files that debloat during installation",
+     "via": "github-search",
+     "added": "2026-W52"
+    },
+    {
+     "repo": "rayenghanmi/RyTuneX",
+     "does": "Modern tuning app for Windows 10 and 11",
+     "via": "github-search",
+     "added": "2026-W52"
+    },
+    {
+     "repo": "flick9000/winscript",
+     "does": "Pick options, get a setup script",
+     "via": "github-search",
+     "added": "2026-W52"
+    },
+    {
+     "repo": "Atlas-OS/Atlas",
+     "does": "Full playbook for a lighter Windows",
+     "via": "github-search",
+     "added": "2026-W52"
+    },
+    {
+     "repo": "thedogecraft/sparkle",
+     "does": "Debloat and tuning app with restore points",
+     "via": "github-search",
+     "added": "2026-W52"
+    }
+   ]
+  },
+  {
+   "id": "pc-cleaners",
+   "name": "PC and Mac cleaners",
+   "about": "Free up disk space or memory and find what is using it.",
+   "tools": [
+    {
+     "repo": "0xCodez/cleanly",
+     "does": "New cleaner with a space map, Windows and macOS",
+     "via": "fb-rammcodes",
+     "added": "2026-W52"
+    },
+    {
+     "repo": "henrypp/memreduct",
+     "does": "Tiny memory monitor and cleaner for Windows",
+     "via": "fb-pinoyfreecoder",
+     "added": "2026-W52"
+    },
+    {
+     "repo": "harry0703/MangoDisk",
+     "does": "Disk cleaner and space analyser on three systems",
+     "via": "github-search",
+     "added": "2026-W52"
+    },
+    {
+     "repo": "bleachbit/bleachbit",
+     "does": "Long-running cleaner for Windows and Linux",
+     "via": "github-search",
+     "added": "2026-W52"
+    },
+    {
+     "repo": "qarmin/czkawka",
+     "does": "Finds duplicates, empty folders and similar images",
+     "via": "github-search",
+     "added": "2026-W52"
+    },
+    {
+     "repo": "tw93/Mole",
+     "does": "Command line and native cleaner",
+     "via": "github-search",
+     "added": "2026-W52"
+    },
+    {
+     "repo": "alienator88/Pearcleaner",
+     "does": "Removes Mac apps and their leftovers",
+     "via": "github-search",
+     "added": "2026-W52"
+    },
+    {
+     "repo": "IgorMundstein/WinMemoryCleaner",
+     "does": "Portable memory cleaner for Windows",
+     "via": "github-search",
+     "added": "2026-W52"
+    },
+    {
+     "repo": "arsenetar/dupeguru",
+     "does": "Finds duplicate files, music and pictures",
+     "via": "github-search",
+     "added": "2026-W52"
+    }
+   ]
+  },
+  {
+   "id": "book-libraries",
+   "name": "Self-hosted book libraries",
+   "about": "Keep ebooks, comics and audiobooks on your own server.",
+   "tools": [
+    {
+     "repo": "bookorbit/bookorbit",
+     "does": "Ebooks, PDFs, audiobooks and comics in one library",
+     "via": "fb-zainfinds",
+     "added": "2026-W52"
+    },
+    {
+     "repo": "grimmory-tools/grimmory",
+     "does": "Library for ebooks, comics and audiobooks",
+     "via": "github-search",
+     "added": "2026-W52"
+    },
+    {
+     "repo": "booklore-app/booklore",
+     "does": "Smart shelves, metadata and Kobo sync",
+     "via": "github-search",
+     "added": "2026-W52"
+    },
+    {
+     "repo": "advplyr/audiobookshelf",
+     "does": "Audiobook and podcast server with mobile apps",
+     "via": "github-search",
+     "added": "2026-W52"
+    },
+    {
+     "repo": "janeczku/calibre-web",
+     "does": "Web reader on top of a Calibre database",
+     "via": "github-search",
+     "added": "2026-W52"
+    },
+    {
+     "repo": "Kareadita/Kavita",
+     "does": "Fast reading server for manga, comics and books",
+     "via": "github-search",
+     "added": "2026-W52"
+    },
+    {
+     "repo": "gotson/komga",
+     "does": "Comics and magazine server with an API",
+     "via": "github-search",
+     "added": "2026-W52"
+    },
+    {
+     "repo": "kovidgoyal/calibre",
+     "does": "Desktop ebook manager with a built-in server",
+     "via": "github-search",
+     "added": "2026-W52"
+    },
+    {
+     "repo": "stumpapp/stump",
+     "does": "Comics and book server written in Rust",
+     "via": "github-search",
+     "added": "2026-W52"
+    },
+    {
+     "repo": "crocodilestick/Calibre-Web-Automated",
+     "does": "Calibre-Web with automatic imports",
+     "via": "github-search",
+     "added": "2026-W52"
+    }
+   ]
+  },
+  {
+   "id": "network-diagrams",
+   "name": "Homelab diagrams",
+   "about": "Draw or generate a map of servers, switches and services.",
+   "tools": [
+    {
+     "repo": "Goblinmine/homelab-diagram",
+     "does": "Editor that knows ports, VLANs and VMs",
+     "via": "fb-zainfinds",
+     "added": "2026-W52"
+    },
+    {
+     "repo": "scanopy/scanopy",
+     "does": "Scans the network and keeps the diagram current",
+     "via": "github-search",
+     "added": "2026-W52"
+    },
+    {
+     "repo": "Pouzor/homelable",
+     "does": "Homelab map with live status",
+     "via": "github-search",
+     "added": "2026-W52"
+    },
+    {
+     "repo": "cidrblock/drawthe.net",
+     "does": "Network diagrams from a YAML file",
+     "via": "github-search",
+     "added": "2026-W52"
+    },
+    {
+     "repo": "oddlama/nix-topology",
+     "does": "Diagrams generated from NixOS configuration",
+     "via": "github-search",
+     "added": "2026-W52"
+    },
+    {
+     "repo": "jgraph/drawio",
+     "does": "General diagram editor with network shapes",
+     "via": "github-search",
+     "added": "2026-W52"
+    },
+    {
+     "repo": "mingrammer/diagrams",
+     "does": "Cloud architecture diagrams in Python",
+     "via": "github-search",
+     "added": "2026-W52"
+    },
+    {
+     "repo": "excalidraw/excalidraw",
+     "does": "Hand-drawn style whiteboard",
+     "via": "github-search",
+     "added": "2026-W52"
+    }
+   ]
+  },
+  {
+   "id": "linux-on-android",
+   "name": "Linux on Android",
+   "about": "Get a Linux shell or desktop on a phone.",
+   "tools": [
+    {
+     "repo": "shreya-d2604/wlinux",
+     "does": "Alpine Linux terminal as a single app, no root",
+     "via": "fb-rammcodes",
+     "added": "2026-W52"
+    },
+    {
+     "repo": "termux/termux-app",
+     "does": "Terminal and package system for Android",
+     "via": "github-search",
+     "added": "2026-W52"
+    },
+    {
+     "repo": "termux/proot-distro",
+     "does": "Installs Linux distributions inside Termux",
+     "via": "github-search",
+     "added": "2026-W52"
+    },
+    {
+     "repo": "CypherpunkArmory/UserLAnd",
+     "does": "Runs distributions and apps without root",
+     "via": "github-search",
+     "added": "2026-W52"
+    },
+    {
+     "repo": "mayukh4/linux-android",
+     "does": "GPU-accelerated desktop on an old phone",
+     "via": "github-search",
+     "added": "2026-W52"
+    },
+    {
+     "repo": "sabamdarif/termux-desktop",
+     "does": "One script for a full Termux desktop",
+     "via": "github-search",
+     "added": "2026-W52"
+    },
+    {
+     "repo": "LinuxDroidMaster/Termux-Desktops",
+     "does": "Desktop scripts with audio and acceleration",
+     "via": "github-search",
+     "added": "2026-W52"
+    },
+    {
+     "repo": "meefik/linuxdeploy",
+     "does": "Installs a distribution on rooted phones",
+     "via": "github-search",
+     "added": "2026-W52"
+    },
+    {
+     "repo": "RandomCoderOrg/ubuntu-on-android",
+     "does": "Ready-made Ubuntu desktop for Termux",
+     "via": "github-search",
+     "added": "2026-W52"
+    }
+   ]
+  },
+  {
+   "id": "item-trackers",
+   "name": "DIY item trackers",
+   "about": "Track your own keys and bags through a phone network.",
+   "tools": [
+    {
+     "repo": "seemoo-lab/openhaystack",
+     "does": "The original framework for home-made tags",
+     "via": "fb-pinoyfreecoder",
+     "added": "2026-W52"
+    },
+    {
+     "repo": "hybridgroup/go-haystack",
+     "does": "Tag firmware and tools in Go",
+     "via": "github-search",
+     "added": "2026-W52"
+    },
+    {
+     "repo": "dchristl/macless-haystack",
+     "does": "Same idea without needing a Mac",
+     "via": "github-search",
+     "added": "2026-W52"
+    },
+    {
+     "repo": "biemster/FindMy",
+     "does": "Scripts that query the Find My network",
+     "via": "github-search",
+     "added": "2026-W52"
+    },
+    {
+     "repo": "malmeloo/FindMy.py",
+     "does": "Python library for Find My reports",
+     "via": "github-search",
+     "added": "2026-W52"
+    },
+    {
+     "repo": "leonboe1/GoogleFindMyTools",
+     "does": "Tools for the Google Find Hub network",
+     "via": "github-search",
+     "added": "2026-W52"
+    },
+    {
+     "repo": "MatthewKuKanich/FindMyFlipper",
+     "does": "Turns a Flipper Zero into a tag",
+     "via": "github-search",
+     "added": "2026-W52"
+    }
+   ]
+  },
+  {
+   "id": "distributed-storage",
+   "name": "Distributed storage",
+   "about": "Pool disks across machines into one file or object store.",
+   "tools": [
+    {
+     "repo": "deepseek-ai/3FS",
+     "does": "File system for AI training and inference",
+     "via": "fb-zainfinds",
+     "added": "2026-W52"
+    },
+    {
+     "repo": "seaweedfs/seaweedfs",
+     "does": "Object store and file system for many small files",
+     "via": "github-search",
+     "added": "2026-W52"
+    },
+    {
+     "repo": "juicedata/juicefs",
+     "does": "POSIX file system on object storage",
+     "via": "github-search",
+     "added": "2026-W52"
+    },
+    {
+     "repo": "minio/minio",
+     "does": "S3-compatible object store",
+     "via": "github-search",
+     "added": "2026-W52"
+    },
+    {
+     "repo": "rustfs/rustfs",
+     "does": "S3-compatible object store in Rust",
+     "via": "github-search",
+     "added": "2026-W52"
+    },
+    {
+     "repo": "ceph/ceph",
+     "does": "Object, block and file storage platform",
+     "via": "github-search",
+     "added": "2026-W52"
+    },
+    {
+     "repo": "cubefs/cubefs",
+     "does": "Cloud-native file and object storage",
+     "via": "github-search",
+     "added": "2026-W52"
+    },
+    {
+     "repo": "Alluxio/alluxio",
+     "does": "Data layer between compute and storage",
+     "via": "github-search",
+     "added": "2026-W52"
+    },
+    {
+     "repo": "happyfish100/fastdfs",
+     "does": "Lightweight file store for web services",
+     "via": "github-search",
+     "added": "2026-W52"
+    },
+    {
+     "repo": "gluster/glusterfs",
+     "does": "Scale-out network file system",
+     "via": "github-search",
+     "added": "2026-W52"
+    },
+    {
+     "repo": "deuxfleurs-org/garage",
+     "does": "Small S3 store for home and distant sites",
+     "via": "github-search",
+     "added": "2026-W52"
+    }
+   ]
+  },
+  {
+   "id": "audio-relay",
+   "name": "PC audio to phone",
+   "about": "Send sound between a computer and a phone.",
+   "tools": [
+    {
+     "repo": "Sujalx77/RustyRelay",
+     "does": "Windows sound to Android or any browser",
+     "via": "fb-rammcodes",
+     "added": "2026-W52"
+    },
+    {
+     "repo": "mkckr0/audio-share",
+     "does": "Windows or Linux sound to Android",
+     "via": "github-search",
+     "added": "2026-W52"
+    },
+    {
+     "repo": "teamclouday/AndroidMic",
+     "does": "Uses a phone as the PC microphone",
+     "via": "github-search",
+     "added": "2026-W52"
+    },
+    {
+     "repo": "sonosaurus/sonobus",
+     "does": "Low-latency audio between any devices",
+     "via": "github-search",
+     "added": "2026-W52"
+    },
+    {
+     "repo": "Genymobile/scrcpy",
+     "does": "Mirrors a phone, sound included, to a computer",
+     "via": "github-search",
+     "added": "2026-W52"
+    },
+    {
+     "repo": "rom1v/sndcpy",
+     "does": "Forwards Android sound to a computer",
+     "via": "github-search",
+     "added": "2026-W52"
+    }
+   ]
+  }
+ ]
+}

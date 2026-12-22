@@ -1,0 +1,48 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Same Idea: open source tools, ranked against others that do the same job</title>
+<meta name="description" content="A weekly comparison of open source repos grouped by what they do. Sort and filter by stars, forks, size, language, licence and recent work.">
+<meta property="og:title" content="Same Idea">
+<meta property="og:description" content="Open source tools, ranked against others that do the same job. Updated every week.">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 16 16'%3E%3Crect width='16' height='16' rx='4' fill='%2317171a'/%3E%3Cpath d='M4 6h8M4 10h8' stroke='%23fff' stroke-width='1.6' stroke-linecap='round'/%3E%3C/svg%3E">
+<link rel="stylesheet" href="styles.css">
+</head>
+<body>
+<div class="wrap">
+  <header class="top"><a class="wordmark" href="./">Same Idea</a>
+    <nav><a href="#how">How it ranks</a><a href="sources.html">Sources</a><a href="https://github.com/tanzir71/same-idea">GitHub</a></nav></header>
+  <section class="intro"><h1>Open source tools, ranked against others that do the same job</h1><p class="muted" id="read">Loading the latest figures.</p></section>
+  <main class="body">
+    <nav class="rail" id="rail" aria-label="Concepts"></nav>
+    <section>
+      <div class="pick"><label><span hidden>Concept</span><select class="field" id="pick" aria-label="Concept"></select></label></div>
+      <div class="concept"><h2 id="title"></h2><p class="muted" id="about"></p></div>
+      <form class="bar" id="bar" onsubmit="return false">
+        <input class="field" id="q" type="search" placeholder="Search all repos" aria-label="Search all repos" autocomplete="off">
+        <select class="field sort-m" id="sort" aria-label="Sort by"></select>
+        <select class="field" id="language" aria-label="Language"></select>
+        <select class="field" id="licence" aria-label="Licence"></select>
+        <select class="field" id="stars" aria-label="Stars"></select>
+        <select class="field" id="size" aria-label="Repo size"></select>
+        <select class="field" id="updated" aria-label="Updated"></select>
+        <button class="clear" id="clear" type="button" hidden>Clear</button>
+        <output id="count"></output>
+      </form>
+      <div class="card list"><table><thead><tr id="head"></tr></thead><tbody id="rows"></tbody></table><p class="none" id="none" hidden>No repo matches these filters.</p></div>
+    </section>
+  </main>
+  <section class="how" id="how">
+    <h2>How it ranks</h2>
+    <div><span class="pts">40 points</span><h3>Stars</h3><p>Counted on a log scale against the leader of the concept.</p></div>
+    <div><span class="pts">30 points</span><h3>Recent work</h3><p>Full marks for a change in the last week, none after a year or once archived.</p></div>
+    <div><span class="pts">20 points</span><h3>Forks</h3><p>Same log scale as stars.</p></div>
+    <div><span class="pts">10 points</span><h3>Licence</h3><p>Full marks for a standard open licence, half for a custom one.</p></div>
+  </section>
+  <footer class="foot"><span>Figures come from GitHub. A high rank is not a security review.</span><a href="https://tanziro.com">tanziro.com</a></footer>
+</div>
+<script type="module" src="app.js"></script>
+</body>
+</html>

@@ -1,0 +1,41 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Sources, Same Idea</title>
+<meta name="description" content="The creators and feeds that Same Idea reads to find new open source tools.">
+<link rel="stylesheet" href="styles.css">
+</head>
+<body>
+<div class="wrap">
+  <header class="top"><a class="wordmark" href="./">Same Idea</a>
+    <nav><a href="./#how">How it ranks</a><a href="sources.html">Sources</a><a href="https://github.com/tanzir71/same-idea">GitHub</a></nav></header>
+  <section class="intro"><h1>Where new tools come from</h1><p class="muted" id="sum">Loading the list.</p></section>
+  <main id="groups"></main>
+  <footer class="foot"><span>To suggest a source, open an issue on GitHub.</span><a href="https://tanziro.com">tanziro.com</a></footer>
+</div>
+<script type="module">
+const el = (t, p = {}, ...k) => { const n = Object.assign(document.createElement(t), p); n.append(...k); return n; };
+const get = (p) => fetch(p, { cache: 'no-cache' }).then((r) => (r.ok ? r.json() : null));
+const [{ sources }, status] = await Promise.all([get('data/sources.json'), get('data/source-status.json')]);
+const GROUPS = [
+  ['weekly', 'Read every week', 'Public feeds that a weekly job checks for repos not listed yet.'],
+  ['browser', 'Opened every week', 'Creator pages without a feed.'],
+  ['by-hand', 'Read by hand', 'These platforms do not open posts to automated readers.'],
+  ['unconfirmed', 'Not confirmed yet', 'Known to share repos, but the feed has not been read.'],
+];
+document.getElementById('sum').textContent = `${sources.length} accounts and feeds on ${new Set(sources.map((s) => s.platform)).size} platforms.`;
+const last = (s) => { const v = status?.sources?.[s.id]; return !v ? '' : v.ok ? (v.newest ? `Newest item ${v.newest}` : 'Read') : 'Could not be read last time'; };
+document.getElementById('groups').append(...GROUPS.map(([k, title, about]) => {
+  const rows = sources.filter((s) => s.state === k);
+  if (!rows.length) return '';
+  return el('section', { className: 'group' }, el('h2', { textContent: `${title}, ${rows.length}` }), el('p', { className: 'muted small', textContent: about }),
+    el('div', { className: 'card' }, el('table', {}, el('tbody', {}, ...rows.map((s) => el('tr', {},
+      el('td', { style: 'width:28%' }, el('div', { className: 'name' }, el('a', { href: s.url, textContent: s.name, rel: 'noopener' }))),
+      el('td', { style: 'width:14%', textContent: s.platform }), el('td', { style: 'width:36%', textContent: s.covers }),
+      el('td', { textContent: [s.cadence, last(s)].filter(Boolean).join('. ') })))))));
+}));
+</script>
+</body>
+</html>
