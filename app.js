@@ -145,7 +145,7 @@ try {
   all = concepts.flatMap((c) => rankConcept(c, figures.repos, figures.readAt));
   for (const r of all) { r.days = daysSince(r.pushed, figures.readAt); r.isNew = r.added === latest && r.via !== 'github-search'; }
   const day = new Date(figures.readAt).toLocaleDateString('en-GB', { day: 'numeric', month: 'short', year: 'numeric', timeZone: 'Asia/Dhaka' });
-  $('read').textContent = `${all.length} repos in ${concepts.length} concepts. Figures read from GitHub on ${day}.`;
+  $('read').textContent = `${all.length} repos in ${concepts.length} concepts. Updated weekly, last on ${day}.`;
   fromUrl();
   $('q').value = state.q;
   $('q').oninput = (e) => { state.q = e.target.value; save(); draw(); };
