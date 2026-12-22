@@ -97,7 +97,7 @@ th.lang { padding-left: 16px; }
 @media (max-width: 1180px) {
   .body { grid-template-columns: minmax(0, 1fr); gap: 20px; }
   .rail { display: none; }
-  .pick { display: block; }
+  .pick { display: block; margin-bottom: 20px; }
   .pick .field { width: 100%; max-width: none; }
 }
 @media (max-width: 820px) {
@@ -125,5 +125,5 @@ th.lang { padding-left: 16px; }
   .group thead { display: none; }
   .group tr { display: block; padding: 12px 0; border-bottom: 1px solid var(--line); }
   .group tr:last-child { border-bottom: 0; }
-  .group td { display: block; border: 0; padding: 0 14px; }
+  .group td { display: block; width: auto !important; border: 0; padding: 0 14px; }
 }

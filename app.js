@@ -80,12 +80,12 @@ function row(r, wide) {
         r.isNew ? el('span', { className: 'tag new', textContent: 'New', title: 'Added in the latest round' }) : null,
         r.archived ? el('span', { className: 'tag', textContent: 'Archived' }) : null),
       wide ? `${r.conceptName}. ${r.does}` : r.does,
-      el('div', { className: 'meta' }, ...[`${compact(r.stars)} stars`, `${compact(r.forks)} forks`, size(r.sizeKb), r.language || 'No main language', licenceLabel(r.license), updated].map((t) => el('span', { textContent: t })))),
+      el('div', { className: 'meta' }, ...[`${compact(r.stars)} stars`, `${compact(r.forks)} forks`, size(r.sizeKb), r.language || 'No main language', licenceLabel(r.license), updated === 'Today' ? 'Updated today' : `Updated ${updated} ago`].map((t) => el('span', { textContent: t })))),
     el('td', { className: 'num score', textContent: r.score, title: Object.entries(r.parts).map(([k, v]) => `${k} ${Math.round(v)}`).join(', ') }),
     el('td', { className: 'num', textContent: compact(r.stars), title: change }),
     el('td', { className: 'num', textContent: compact(r.forks) }),
     el('td', { className: 'num', textContent: size(r.sizeKb) }),
-    el('td', { className: 'lang', textContent: r.language || 'Mixed', title: mix }),
+    el('td', { className: 'lang', textContent: state.language && state.language !== r.language ? `${r.language || 'Mixed'}, ${state.language}` : r.language || 'Mixed', title: mix }),
     el('td', { textContent: licenceLabel(r.license) }),
     el('td', { textContent: updated, title: r.pushed }));
 }
