@@ -1,8 +1,8 @@
 {
- "readAt": "2026-12-22T07:56:26Z",
+ "readAt": "2026-12-22T07:57:32Z",
  "repos": {
   "stablyai/orca": {
-   "stars": 203280,
+   "stars": 203283,
    "forks": 13188,
    "sizeKb": 5673222,
    "language": "TypeScript",
@@ -26,7 +26,7 @@
    "archived": false,
    "created": "2026-03-17",
    "pushed": "2026-12-22",
-   "issues": 15446,
+   "issues": 15445,
    "homepage": "https://orca.dev"
   },
   "generalaction/emdash": {
@@ -297,7 +297,7 @@
    "homepage": "https://cmux.com"
   },
   "walidboulanouar/freefall": {
-   "stars": 39088,
+   "stars": 39090,
    "forks": 6567,
    "sizeKb": 14929,
    "language": "Python",
@@ -565,7 +565,7 @@
    "homepage": "https://www.hyperwriteai.com/self-operating-computer"
   },
   "saadkamal/opensky": {
-   "stars": 7188,
+   "stars": 7189,
    "forks": 1035,
    "sizeKb": 96971,
    "language": "JavaScript",
@@ -934,7 +934,7 @@
   },
   "BitterSecurity/Decepticon": {
    "stars": 22125,
-   "forks": 3727,
+   "forks": 3728,
    "sizeKb": 342349,
    "language": "Python",
    "languages": [
@@ -1005,7 +1005,7 @@
    "archived": false,
    "created": "2025-08-05",
    "pushed": "2026-12-22",
-   "issues": 776,
+   "issues": 775,
    "homepage": "https://strix.ai"
   },
   "KeygraphHQ/shannon": {
@@ -1089,7 +1089,7 @@
    "archived": false,
    "created": "2025-01-06",
    "pushed": "2026-12-08",
-   "issues": 98,
+   "issues": 97,
    "homepage": "https://pentagi.com"
   },
   "Armur-Ai/Pentest-Swarm-AI": {
@@ -1207,7 +1207,7 @@
    "homepage": "https://www.xalgorix.com"
   },
   "NVIDIA/garak": {
-   "stars": 12139,
+   "stars": 12140,
    "forks": 1848,
    "sizeKb": 21068,
    "language": "Python",
@@ -1477,7 +1477,7 @@
    "homepage": null
   },
   "Leonxlnx/cinetic": {
-   "stars": 9507,
+   "stars": 9508,
    "forks": 599,
    "sizeKb": 220223,
    "language": "TypeScript",
@@ -1658,7 +1658,7 @@
    "homepage": "https://open-design.ai/html-video"
   },
   "heygen-com/hyperframes": {
-   "stars": 111717,
+   "stars": 111716,
    "forks": 10491,
    "sizeKb": 596174,
    "language": "TypeScript",
@@ -1749,8 +1749,8 @@
    "homepage": "https://zulko.github.io/moviepy/"
   },
   "ChrisTitusTech/winutil": {
-   "stars": 68511,
-   "forks": 3997,
+   "stars": 68513,
+   "forks": 3998,
    "sizeKb": 19467,
    "language": "PowerShell",
    "languages": [
@@ -3407,7 +3407,7 @@
    "homepage": null
   },
   "deepseek-ai/3FS": {
-   "stars": 11822,
+   "stars": 11823,
    "forks": 1274,
    "sizeKb": 16471,
    "language": "C++",
