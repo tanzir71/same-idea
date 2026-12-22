@@ -1,182 +1,12 @@
 {
  "week": "2026-W52",
- "checkedAt": "2026-12-22T07:56:38Z",
- "linksFound": 209,
+ "checkedAt": "2026-12-22T09:56:12Z",
+ "linksFound": 60,
  "candidates": [
-  {
-   "repo": "anomalyco/rune",
-   "about": "Rune: Native UI framework",
-   "stars": 13733,
-   "language": "Rust",
-   "topics": [],
-   "created": "2026-10-22",
-   "starsPerDay": 225,
-   "via": [
-    "bsky-githubopensource",
-    "bsky-github-trending",
-    "github-jastfan-trending",
-    "mastodon-rusttrending",
-    "tg-githubtrending",
-    "tg-github-open-source"
-   ]
-  },
-  {
-   "repo": "google-research/harness2",
-   "about": "",
-   "stars": 31890,
-   "language": "Python",
-   "topics": [],
-   "created": "2026-10-06",
-   "starsPerDay": 420,
-   "via": [
-    "bsky-github-trending",
-    "github-jastfan-trending",
-    "mastodon-ghtrend",
-    "tg-githubtrending"
-   ]
-  },
-  {
-   "repo": "sickn33/agentic-awesome-skills",
-   "about": "3,899+ reusable AI agent skills for Claude Code, Codex, Cursor and Gemini CLI. AAS Core adds local catalog discovery, agent-owned selection and plan preview. CL",
-   "stars": 53772,
-   "language": "Python",
-   "topics": [
-    "agent-skills",
-    "agentic-skills",
-    "ai-agent-skills",
-    "ai-agents",
-    "ai-coding",
-    "ai-workflows"
-   ],
-   "created": "2026-01-14",
-   "starsPerDay": 157,
-   "via": [
-    "bsky-github-trending",
-    "github-jastfan-trending",
-    "mastodon-ghtrend",
-    "tg-githubtrending"
-   ]
-  },
-  {
-   "repo": "1jehuang/jcode",
-   "about": "High performance coding agent harness written in Rust, built for heavy multi-agent dev workflows",
-   "stars": 23556,
-   "language": "Rust",
-   "topics": [
-    "ai",
-    "ai-agent",
-    "ai-coding-agent",
-    "claude",
-    "cli",
-    "coding-agent"
-   ],
-   "created": "2026-01-05",
-   "starsPerDay": 67,
-   "via": [
-    "bsky-github-trending",
-    "github-jastfan-trending",
-    "mastodon-ghtrend",
-    "mastodon-rusttrending"
-   ]
-  },
-  {
-   "repo": "openhackai/OpenHack",
-   "about": "The #1 Open Source Pentest Harness",
-   "stars": 4415,
-   "language": "TypeScript",
-   "topics": [
-    "agents",
-    "ai",
-    "cybersecurity",
-    "hacking",
-    "llm",
-    "pentest"
-   ],
-   "created": "2026-05-23",
-   "starsPerDay": 21,
-   "via": [
-    "bsky-github-trending",
-    "github-jastfan-trending",
-    "mastodon-ghtrend",
-    "tg-githubtrending"
-   ]
-  },
-  {
-   "repo": "fastrepl/anarlog",
-   "about": "Open-source, local-first AI notepad for private meetings. Bot-free, local SQLite, BYOK & native Rust/GPUI alternative to Granola.",
-   "stars": 12806,
-   "language": "Rust",
-   "topics": [
-    "ai-notetaker",
-    "byok",
-    "gpui",
-    "local-first",
-    "mcp",
-    "meeting-notes"
-   ],
-   "created": "2024-12-09",
-   "starsPerDay": 17,
-   "via": [
-    "bsky-github-trending",
-    "github-jastfan-trending",
-    "github-trending-rss",
-    "mastodon-ghtrend"
-   ]
-  },
-  {
-   "repo": "HiveForensics-AI/knolo-core",
-   "about": "The open framework AI agents use to share knowledge with one another. Pack knowledge into a portable, verifiable Knowledge Image, pin it by digest, mount it loc",
-   "stars": 1284,
-   "language": "JavaScript",
-   "topics": [
-    "agent-skills",
-    "ai-agents",
-    "deterministic-search",
-    "gemini-cli-extension",
-    "knolo",
-    "knowledge-bases"
-   ],
-   "created": "2025-08-24",
-   "starsPerDay": 3,
-   "via": [
-    "bsky-github-trending",
-    "github-jastfan-trending",
-    "mastodon-ghtrend",
-    "tg-githubtrending"
-   ]
-  },
-  {
-   "repo": "mattpocock/skills",
-   "about": "Skills for Real Engineers. Straight from my .agents directory.",
-   "stars": 354920,
-   "language": "Shell",
-   "topics": [],
-   "created": "2026-02-03",
-   "starsPerDay": 1102,
-   "via": [
-    "bsky-github-trending",
-    "github-trending-rss",
-    "mastodon-ghtrend"
-   ]
-  },
-  {
-   "repo": "azakhary/humanoit",
-   "about": "Open-source 3D character editor for body and face sculpting, strand-based hair grooming, garment design and animation.",
-   "stars": 6432,
-   "language": "JavaScript",
-   "topics": [],
-   "created": "2026-12-15",
-   "starsPerDay": 919,
-   "via": [
-    "bsky-githubopensource",
-    "devto-morinaga",
-    "tg-github-open-source"
-   ]
-  },
   {
    "repo": "debpalash/VoiceStudio",
    "about": "VoiceStudio is the open-source, fully-local ElevenLabs alternative — voice cloning, voice design, video dubbing, dictation, transcription & audiobook creation i",
-   "stars": 133652,
+   "stars": 133801,
    "language": "Python",
    "topics": [
     "ai",
@@ -187,38 +17,29 @@
     "huggingface"
    ],
    "created": "2026-04-09",
-   "starsPerDay": 522,
+   "starsPerDay": 521,
    "via": [
     "bsky-github-trending",
-    "github-jastfan-trending",
     "mastodon-ghtrend"
    ]
   },
   {
-   "repo": "shanraisshan/claude-code-best-practice",
-   "about": "from vibe coding to agentic engineering - practice makes claude perfect",
-   "stars": 74935,
-   "language": "HTML",
-   "topics": [
-    "agentic-ai",
-    "agentic-coding",
-    "agentic-engineering",
-    "agentic-workflow",
-    "ai",
-    "ai-agents"
-   ],
-   "created": "2025-10-31",
-   "starsPerDay": 180,
+   "repo": "anomalyco/rune",
+   "about": "Rune: Native UI framework",
+   "stars": 13815,
+   "language": "Rust",
+   "topics": [],
+   "created": "2026-10-22",
+   "starsPerDay": 226,
    "via": [
-    "devto-gittrending",
-    "github-trending-rss",
-    "mastodon-ghtrend"
+    "bsky-github-trending",
+    "mastodon-rusttrending"
    ]
   },
   {
    "repo": "immich-app/immich",
    "about": "High performance self-hosted photo and video management solution.",
-   "stars": 123496,
+   "stars": 123520,
    "language": "TypeScript",
    "topics": [
     "backup-tool",
@@ -232,14 +53,13 @@
    "starsPerDay": 69,
    "via": [
     "bsky-github-trending",
-    "github-jastfan-trending",
     "mastodon-ghtrend"
    ]
   },
   {
    "repo": "danieldaeschle/rusty-teams",
    "about": "A fast, native Microsoft Teams chat client.",
-   "stars": 3670,
+   "stars": 3677,
    "language": "Rust",
    "topics": [
     "artcraft",
@@ -250,430 +70,78 @@
    "created": "2026-10-07",
    "starsPerDay": 48,
    "via": [
-    "devto-gittrending",
     "mastodon-ghtrend",
-    "tg-githubtrending"
+    "devto-gittrending"
    ]
   },
   {
-   "repo": "ag-ui-protocol/ag-ui",
-   "about": "AG-UI: the Agent-User Interaction Protocol. Bring Agents into Frontend Applications.",
-   "stars": 23717,
+   "repo": "openhackai/OpenHack",
+   "about": "The #1 Open Source Pentest Harness",
+   "stars": 4516,
    "language": "TypeScript",
    "topics": [
-    "ag-ui-protocol",
-    "agent-frontend",
-    "agent-ui",
-    "agentic-workflow",
-    "ai-agents"
-   ],
-   "created": "2025-05-07",
-   "starsPerDay": 40,
-   "via": [
-    "bsky-github-trending",
-    "github-jastfan-trending",
-    "mastodon-ghtrend"
-   ]
-  },
-  {
-   "repo": "MengTo/Skills",
-   "about": "Agent skills for designers and builders using Codex, Claude, Cursor, and other AI coding agents. At DesignCode, I teach courses on using AI tools to build apps ",
-   "stars": 12721,
-   "language": "HTML",
-   "topics": [],
-   "created": "2026-02-03",
-   "starsPerDay": 40,
-   "via": [
-    "bsky-github-trending",
-    "github-jastfan-trending",
-    "tg-githubtrending"
-   ]
-  },
-  {
-   "repo": "google-gemini/gemini-skills",
-   "about": "Skills for the Gemini API, SDK and model/agent interactions",
-   "stars": 7660,
-   "language": "Python",
-   "topics": [
-    "gemini",
-    "gemini-api",
-    "skills"
-   ],
-   "created": "2026-02-06",
-   "starsPerDay": 24,
-   "via": [
-    "github-trending-rss",
-    "mastodon-ghtrend",
-    "tg-githubtrending"
-   ]
-  },
-  {
-   "repo": "ZigZagBoi1/V14.00-v14.23-Research",
-   "about": "Open-source PS5 14.00 Kernal R/W V14.00-14.23 jailbreak research. Kernel R/W Is Complete. Clone it and build your own.",
-   "stars": 976,
-   "language": "Assembly",
-   "topics": [
-    "ps5",
-    "ps5-homebrew",
-    "ps5-jailbreak",
-    "ps5-tools"
-   ],
-   "created": "2026-10-16",
-   "starsPerDay": 15,
-   "via": [
-    "bsky-github-trending",
-    "mastodon-ghtrend",
-    "tg-githubtrending"
-   ]
-  },
-  {
-   "repo": "tiann/iDroid",
-   "about": "Open an app. You're in iOS.",
-   "stars": 18431,
-   "language": "C++",
-   "topics": [
-    "android",
-    "ios",
-    "ios-on-android"
-   ],
-   "created": "2026-12-09",
-   "starsPerDay": 1418,
-   "via": [
-    "bsky-githubopensource",
-    "tg-github-open-source"
-   ]
-  },
-  {
-   "repo": "Bndrwe/bob",
-   "about": "3D modeling, lighting and path tracing for AI agents. 194x faster than Blender on average across 31 benchmark parts. One 1.11 MB file, no dependencies.",
-   "stars": 2907,
-   "language": "Python",
-   "topics": [
-    "3d",
     "agents",
-    "ai-agents",
-    "cad",
-    "llm-tools",
-    "mcp"
-   ],
-   "created": "2026-12-18",
-   "starsPerDay": 969,
-   "via": [
-    "bsky-githubopensource",
-    "tg-github-open-source"
-   ]
-  },
-  {
-   "repo": "obra/superpowers",
-   "about": "An agentic skills framework & software development methodology that works.",
-   "stars": 342002,
-   "language": "Shell",
-   "topics": [
     "ai",
-    "brainstorming",
-    "coding",
-    "obra",
-    "sdlc",
-    "skills"
+    "cybersecurity",
+    "hacking",
+    "llm",
+    "pentest"
    ],
-   "created": "2025-10-09",
-   "starsPerDay": 779,
-   "via": [
-    "github-trending-rss",
-    "mastodon-ghtrend"
-   ]
-  },
-  {
-   "repo": "rokartur/rscode",
-   "about": "Visual Studio Code, rebuilt in Rust",
-   "stars": 14634,
-   "language": "Rust",
-   "topics": [],
-   "created": "2026-11-25",
-   "starsPerDay": 542,
-   "via": [
-    "bsky-githubopensource",
-    "ruanyf-weekly"
-   ]
-  },
-  {
-   "repo": "NousResearch/hermes-agent",
-   "about": "The agent that grows with you",
-   "stars": 275317,
-   "language": "Python",
-   "topics": [
-    "ai",
-    "ai-agent",
-    "ai-agents",
-    "anthropic",
-    "chatgpt",
-    "claude"
-   ],
-   "created": "2025-07-22",
-   "starsPerDay": 533,
-   "via": [
-    "github-trending-rss",
-    "mastodon-ghtrend"
-   ]
-  },
-  {
-   "repo": "pbakaus/impeccable",
-   "about": "The design vocabulary for your coding agent. Steer with polish and bolder, review with critique and audit, catch AI slop before it ships.",
-   "stars": 129418,
-   "language": "Rust",
-   "topics": [
-    "agent-skills",
-    "ai",
-    "anti-slop",
-    "design",
-    "slop"
-   ],
-   "created": "2025-11-16",
-   "starsPerDay": 323,
-   "via": [
-    "github-jastfan-trending",
-    "github-trending-rss"
-   ]
-  },
-  {
-   "repo": "horizon-rust/horizon",
-   "about": "Minecraft 26.3 rewritten in Rust.",
-   "stars": 15639,
-   "language": "Rust",
-   "topics": [
-    "game-engine",
-    "gamedev",
-    "linux",
-    "minecraft",
-    "minecraft-java",
-    "reimplementation"
-   ],
-   "created": "2026-10-03",
-   "starsPerDay": 195,
-   "via": [
-    "github-trending-rss",
-    "mastodon-ghtrend"
-   ]
-  },
-  {
-   "repo": "Rover1218/PixelPerch",
-   "about": "A Dynamic Island and a glass dock (taskbar replacement) for Windows 11 and Windows 10, on x64 and ARM64: music, calendar, file shelf, clipboard and more. One sm",
-   "stars": 1929,
-   "language": "Rust",
-   "topics": [
-    "arm64",
-    "customization",
-    "desktop-app",
-    "direct2d",
-    "dock",
-    "dynamic-island"
-   ],
-   "created": "2026-12-07",
-   "starsPerDay": 129,
-   "via": [
-    "bsky-githubopensource",
-    "tg-github-open-source"
-   ]
-  },
-  {
-   "repo": "magnitudedev/magnitude",
-   "about": "Open source inference engine that spreads models across your GPU, RAM, and SSD so they run on everyday Macs and PCs. Works on Apple Silicon, NVIDIA, AMD, Intel,",
-   "stars": 24017,
-   "language": "Rust",
-   "topics": [],
-   "created": "2026-06-12",
-   "starsPerDay": 124,
-   "via": [
-    "github-trending-rss",
-    "mastodon-rusttrending"
-   ]
-  },
-  {
-   "repo": "antirez/ds4",
-   "about": "DeepSeek 4 Flash and PRO local inference engine for Metal, CUDA and ROCm",
-   "stars": 25202,
-   "language": "C",
-   "topics": [],
-   "created": "2026-05-06",
-   "starsPerDay": 110,
+   "created": "2026-05-23",
+   "starsPerDay": 21,
    "via": [
     "bsky-github-trending",
     "mastodon-ghtrend"
    ]
   },
   {
-   "repo": "onekb/OpenUU",
-   "about": "",
-   "stars": 3257,
-   "language": "Swift",
-   "topics": [],
-   "created": "2026-11-20",
-   "starsPerDay": 102,
-   "via": [
-    "bsky-githubopensource",
-    "tg-github-open-source"
-   ]
-  },
-  {
-   "repo": "sudiptacmd/homedroid",
-   "about": "Turn an old Android phone into a home server: SSH, web hosting, Jellyfin with hardware transcoding, Immich, qBittorrent, Home Assistant and a web dashboard. No ",
-   "stars": 4459,
-   "language": "Kotlin",
+   "repo": "fastrepl/anarlog",
+   "about": "Open-source, local-first AI notepad for private meetings. Bot-free, local SQLite, BYOK & native Rust/GPUI alternative to Granola.",
+   "stars": 12870,
+   "language": "Rust",
    "topics": [
-    "android",
-    "android-server",
-    "cloudflare-tunnel",
-    "home-server",
-    "homelab",
-    "immich"
+    "ai-notetaker",
+    "byok",
+    "gpui",
+    "local-first",
+    "mcp",
+    "meeting-notes"
    ],
-   "created": "2026-09-29",
-   "starsPerDay": 53,
-   "via": [
-    "bsky-githubopensource",
-    "tg-github-open-source"
-   ]
-  },
-  {
-   "repo": "SnailSploit/Claude-Red",
-   "about": "claude-red is a curated library of offensive security skills designed for the Claude skills system. Each skill is a structured SKILL.md file that primes Claude ",
-   "stars": 13255,
-   "language": "Python",
-   "topics": [
-    "claude-ai",
-    "claude-pt",
-    "claude-skills",
-    "redteam",
-    "redteam-tools",
-    "skills"
-   ],
-   "created": "2026-03-04",
-   "starsPerDay": 45,
+   "created": "2024-12-09",
+   "starsPerDay": 17,
    "via": [
     "bsky-github-trending",
     "mastodon-ghtrend"
-   ]
-  },
-  {
-   "repo": "openai/plugins",
-   "about": "OpenAI Plugins",
-   "stars": 12674,
-   "language": "JavaScript",
-   "topics": [],
-   "created": "2026-03-04",
-   "starsPerDay": 43,
-   "via": [
-    "github-trending-rss",
-    "mastodon-ghtrend"
-   ]
-  },
-  {
-   "repo": "HuskerMinion/techo5",
-   "about": "Open firmware for the Echo Show 5, 1st and 2nd gen: Alpine Linux instead of Android, no Alexa. A local Home Assistant voice satellite with its own touch screen,",
-   "stars": 1841,
-   "language": "Go",
-   "topics": [
-    "alexa-alternative",
-    "alpine-linux",
-    "checkers",
-    "cronos",
-    "echo-show",
-    "echo-show-5"
-   ],
-   "created": "2026-09-14",
-   "starsPerDay": 19,
-   "via": [
-    "bsky-github-trending",
-    "tg-githubtrending"
-   ]
-  },
-  {
-   "repo": "unitycatalog/unitycatalog",
-   "about": "Open, Multi-modal Catalog for Data & AI",
-   "stars": 4366,
-   "language": "Java",
-   "topics": [
-    "apache-iceberg",
-    "apache-spark",
-    "catalog-managed-tables",
-    "delta-lake",
-    "iceberg-rest-catalog",
-    "unity-catalog"
-   ],
-   "created": "2024-06-13",
-   "starsPerDay": 5,
-   "via": [
-    "bsky-github-trending",
-    "tg-githubtrending"
-   ]
-  },
-  {
-   "repo": "NVIDIA/physicsnemo",
-   "about": "PhysicsNeMo is an open-source framework for researching, implementing, training, and deploying state-of-the-art Physics-AI models",
-   "stars": 4408,
-   "language": "Python",
-   "topics": [
-    "cfd",
-    "deep-learning",
-    "machine-learning",
-    "nvidia-gpu",
-    "nvidia-warp",
-    "pde"
-   ],
-   "created": "2023-01-26",
-   "starsPerDay": 3,
-   "via": [
-    "bsky-github-trending",
-    "tg-githubtrending"
-   ]
-  },
-  {
-   "repo": "morluto/rea",
-   "about": "Reverse engineer anything, Reimagine everything. RE anything from app behavior down to native binaries.   Discord:                  https://discord.gg/reatools",
-   "stars": 507112,
-   "language": "TypeScript",
-   "topics": [
-    "agent-skills",
-    "ai",
-    "android",
-    "claude-code",
-    "cli",
-    "cpp"
-   ],
-   "created": "2026-04-14",
-   "starsPerDay": 2012,
-   "via": [
-    "github-trending-rss"
    ]
   },
   {
    "repo": "jonathanmuller/NoModem",
    "about": "LTE on a $5 ESP32-S3: no modem chip, no SIM card. The Wi-Fi radio becomes a software-defined LTE phone with a SoftSIM, real IP, UDP and TCP sockets. Includes a ",
-   "stars": 9966,
+   "stars": 10094,
    "language": "C",
    "topics": [],
    "created": "2026-12-17",
-   "starsPerDay": 1993,
+   "starsPerDay": 2019,
    "via": [
     "tg-github-open-source"
    ]
   },
   {
-   "repo": "skuza-oss/vodka",
-   "about": "VODKA — high-performance Windows D3D12 Xbox Series compatibility layer and desktop launcher by skuza. Community: https://fluxer.gg/KWtkSeP9",
-   "stars": 17476,
-   "language": "HLSL",
+   "repo": "mattpocock/skills",
+   "about": "Skills for Real Engineers. Straight from my .agents directory.",
+   "stars": 355010,
+   "language": "Shell",
    "topics": [],
-   "created": "2026-12-06",
-   "starsPerDay": 1165,
+   "created": "2026-02-03",
+   "starsPerDay": 1103,
    "via": [
-    "bsky-githubopensource"
+    "bsky-github-trending"
    ]
   },
   {
    "repo": "affaan-m/ECC",
    "about": "The agent harness performance optimization system. Skills, instincts, memory, security, and research-first development for Claude Code, Codex, Opencode, Cursor ",
-   "stars": 326476,
+   "stars": 326537,
    "language": "JavaScript",
    "topics": [
     "ai-agents",
@@ -686,55 +154,36 @@
    "created": "2026-01-18",
    "starsPerDay": 966,
    "via": [
-    "github-trending-rss"
+    "bsky-github-trending"
    ]
   },
   {
-   "repo": "ultraworkers/claw-code",
-   "about": "An agent-managed museum exhibit, built in Rust with Gajae-Code / LazyCodex — developed and maintained with no human intervention.",
-   "stars": 194198,
-   "language": "Rust",
+   "repo": "azakhary/humanoit",
+   "about": "Open-source 3D character editor for body and face sculpting, strand-based hair grooming, garment design and animation.",
+   "stars": 6502,
+   "language": "JavaScript",
    "topics": [],
-   "created": "2026-03-31",
-   "starsPerDay": 730,
+   "created": "2026-12-15",
+   "starsPerDay": 929,
    "via": [
-    "github-trending-rss"
+    "devto-morinaga"
    ]
   },
   {
-   "repo": "ACE-Music/ACE-Music-V1-Flash",
-   "about": "ACE Music V1 Flash: text to whole songs on your own computer, streamed faster than they play. A looped 2B language model, a DiT and an audio decoder for MLX, Py",
-   "stars": 7573,
+   "repo": "Bndrwe/bob",
+   "about": "3D modeling, lighting and path tracing for AI agents. 194x faster than Blender on average across 31 benchmark parts. One 1.11 MB file, no dependencies.",
+   "stars": 2920,
    "language": "Python",
    "topics": [
-    "llama-cpp",
-    "local-ai",
-    "looped-transformer",
-    "mlx",
-    "music-generation",
-    "song-generation"
-   ],
-   "created": "2026-12-11",
-   "starsPerDay": 688,
-   "via": [
-    "bsky-githubopensource"
-   ]
-  },
-  {
-   "repo": "BaaRai/ARTEX",
-   "about": "ARTEX: AI autonomous penetration testing system. Self-hosted, model-agnostic, evidence-backed findings. Community continuation of Autumn-27/ARTEX, AGPL-3.0.",
-   "stars": 49088,
-   "language": "Go",
-   "topics": [
-    "ai",
+    "3d",
+    "agents",
     "ai-agents",
-    "artex",
-    "autonomous-agents",
-    "bug-bounty",
-    "docker"
+    "cad",
+    "llm-tools",
+    "mcp"
    ],
-   "created": "2026-10-08",
-   "starsPerDay": 663,
+   "created": "2026-12-18",
+   "starsPerDay": 730,
    "via": [
     "bsky-githubopensource"
    ]
@@ -742,7 +191,7 @@
   {
    "repo": "LewisOrton/tailremote",
    "about": "The fastest remote desktop. 0.5 MB native host (macOS · Windows · Linux), ultra-low-latency, butter smooth, over Tailscale & LAN.",
-   "stars": 13160,
+   "stars": 13219,
    "language": "C",
    "topics": [
     "hevc",
@@ -753,202 +202,46 @@
     "omarchy"
    ],
    "created": "2026-12-02",
-   "starsPerDay": 658,
+   "starsPerDay": 661,
    "via": [
     "bsky-githubopensource"
    ]
   },
   {
-   "repo": "garrytan/gstack",
-   "about": "Ship agent-written code you can trust: review, QA, a destructive-command guard and PRs that carry their own evidence, for Claude Code and other coding agents.",
-   "stars": 145334,
-   "language": "TypeScript",
-   "topics": [
-    "agent-skills",
-    "ai-agents",
-    "claude-code",
-    "code-review",
-    "codex"
-   ],
-   "created": "2026-03-11",
-   "starsPerDay": 510,
-   "via": [
-    "github-trending-rss"
-   ]
-  },
-  {
-   "repo": "JuliusBrussee/caveman",
-   "about": "why use many token when few token do trick. Skill + local proxy for coding agents: shorter answers, smaller tool output, every original recoverable.",
-   "stars": 128148,
+   "repo": "BaaRai/ARTEX",
+   "about": "ARTEX: AI autonomous penetration testing system. Self-hosted, model-agnostic, evidence-backed findings. Community continuation of Autumn-27/ARTEX, AGPL-3.0.",
+   "stars": 49200,
    "language": "Go",
    "topics": [
     "ai",
-    "anthropic",
-    "caveman",
-    "claude",
-    "claude-code",
-    "llm"
+    "ai-agents",
+    "artex",
+    "autonomous-agents",
+    "bug-bounty",
+    "docker"
    ],
-   "created": "2026-04-04",
-   "starsPerDay": 489,
+   "created": "2026-10-08",
+   "starsPerDay": 656,
    "via": [
-    "github-jastfan-trending"
+    "bsky-githubopensource"
    ]
   },
   {
-   "repo": "anthropics/skills",
-   "about": "Public repository for Agent Skills",
-   "stars": 210684,
-   "language": "Python",
-   "topics": [
-    "agent-skills"
-   ],
-   "created": "2025-09-22",
-   "starsPerDay": 462,
-   "via": [
-    "github-trending-rss"
-   ]
-  },
-  {
-   "repo": "Ray-lea/Argus",
-   "about": "现代 Windows 任务管理器 · A modern task manager for Windows, built with Rust and GPUI Kit.",
-   "stars": 31808,
-   "language": "Rust",
-   "topics": [
-    "gpui",
-    "process-manager",
-    "rust",
-    "system-monitor",
-    "task-manager",
-    "windows"
-   ],
-   "created": "2026-10-12",
-   "starsPerDay": 448,
-   "via": [
-    "github-trending-rss"
-   ]
-  },
-  {
-   "repo": "addyosmani/agent-skills",
-   "about": "Production-grade engineering skills for AI coding agents.",
-   "stars": 126145,
-   "language": "JavaScript",
-   "topics": [
-    "agent-skills",
-    "antigravity",
-    "claude-code",
-    "codex",
-    "cursor",
-    "skills"
-   ],
-   "created": "2026-02-15",
-   "starsPerDay": 408,
-   "via": [
-    "github-trending-rss"
-   ]
-  },
-  {
-   "repo": "msitarzewski/agency-agents",
-   "about": "A complete AI agency at your fingertips - From frontend wizards to Reddit community ninjas, from whimsy injectors to reality checkers. Each agent is a specializ",
-   "stars": 177233,
-   "language": "Shell",
-   "topics": [],
-   "created": "2025-10-13",
-   "starsPerDay": 407,
-   "via": [
-    "github-trending-rss"
-   ]
-  },
-  {
-   "repo": "KnowifyLab/Understand-Anything",
-   "about": "Graphs that teach > graphs that impress. Turn any code into an interactive knowledge graph you can explore, search, and ask questions about. Works with Claude C",
-   "stars": 97328,
-   "language": "TypeScript",
-   "topics": [
-    "antigravity-skills",
-    "business-knowledge",
-    "claude-code",
-    "claude-skills",
-    "codebase-analysis",
-    "codex"
-   ],
-   "created": "2026-03-15",
-   "starsPerDay": 345,
-   "via": [
-    "github-trending-rss"
-   ]
-  },
-  {
-   "repo": "github/spec-kit",
-   "about": "💫 Toolkit to help you get started with SDD or any other process!",
-   "stars": 156514,
-   "language": "Python",
-   "topics": [
-    "ai",
-    "copilot",
-    "development",
-    "engineering",
-    "prd",
-    "spec"
-   ],
-   "created": "2025-08-21",
-   "starsPerDay": 321,
-   "via": [
-    "github-trending-rss"
-   ]
-  },
-  {
-   "repo": "tashfeenahmed/freellmapi",
-   "about": "10.1 billion tokens per month. 87 free LLM providers. 1,313 free model endpoints. All behind one /v1 endpoint, plus any custom OpenAI-compatible endpoint. Smart",
-   "stars": 67958,
-   "language": "TypeScript",
-   "topics": [],
-   "created": "2026-04-21",
-   "starsPerDay": 277,
-   "via": [
-    "github-jastfan-trending"
-   ]
-  },
-  {
-   "repo": "lostfnm/hotd0g",
+   "repo": "google-research/harness2",
    "about": "",
-   "stars": 2489,
-   "language": "Objective-C",
-   "topics": [],
-   "created": "2026-12-11",
-   "starsPerDay": 249,
-   "via": [
-    "tg-github-open-source"
-   ]
-  },
-  {
-   "repo": "Alishahryar1/free-claude-code",
-   "about": "Use Claude Code, Codex, Antigravity, VSCode, Pi, and OpenCode (and 6 other harnesses) for free (1.3B+ free tokens) from your terminal, app, IDE, or phone, and n",
-   "stars": 81505,
+   "stars": 31915,
    "language": "Python",
    "topics": [],
-   "created": "2026-01-28",
-   "starsPerDay": 248,
+   "created": "2026-10-06",
+   "starsPerDay": 414,
    "via": [
-    "mastodon-ghtrend"
-   ]
-  },
-  {
-   "repo": "anthropics/claude-code",
-   "about": "Claude Code is an agentic coding tool that lives in your terminal, understands your codebase, and helps you code faster by executing routine tasks, explaining c",
-   "stars": 160069,
-   "language": "TypeScript",
-   "topics": [],
-   "created": "2025-02-22",
-   "starsPerDay": 240,
-   "via": [
-    "github-trending-rss"
+    "bsky-github-trending"
    ]
   },
   {
    "repo": "ZhuLinsen/daily_stock_analysis",
    "about": "LLM 驱动的多市场股票智能分析系统：多源行情、实时新闻、决策看板与自动推送，支持零成本定时运行。  LLM-powered multi-market stock analysis system with multi-source market data, real-time news, decision dashbo",
-   "stars": 78391,
+   "stars": 78476,
    "language": "Python",
    "topics": [
     "a-stock",
@@ -965,32 +258,20 @@
    ]
   },
   {
-   "repo": "openai/codex",
-   "about": "Coding agent that runs in your terminal",
-   "stars": 139583,
-   "language": "Rust",
-   "topics": [],
-   "created": "2025-04-13",
-   "starsPerDay": 226,
-   "via": [
-    "github-trending-rss"
-   ]
-  },
-  {
-   "repo": "google-gemini/gemini-cli",
-   "about": "An open-source AI agent that brings the power of Gemini directly into your terminal.",
-   "stars": 110173,
-   "language": "TypeScript",
+   "repo": "shanraisshan/claude-code-best-practice",
+   "about": "from vibe coding to agentic engineering - practice makes claude perfect",
+   "stars": 74964,
+   "language": "HTML",
    "topics": [
+    "agentic-ai",
+    "agentic-coding",
+    "agentic-engineering",
+    "agentic-workflow",
     "ai",
-    "ai-agents",
-    "cli",
-    "gemini",
-    "gemini-api",
-    "mcp-client"
+    "ai-agents"
    ],
-   "created": "2025-04-17",
-   "starsPerDay": 179,
+   "created": "2025-10-31",
+   "starsPerDay": 180,
    "via": [
     "github-trending-rss"
    ]
@@ -998,7 +279,7 @@
   {
    "repo": "google/anneal",
    "about": "Formal verification for Rust programs in Lean 4",
-   "stars": 4810,
+   "stars": 4811,
    "language": "Lean",
    "topics": [
     "formal-verification",
@@ -1013,109 +294,28 @@
    ]
   },
   {
-   "repo": "Fission-AI/OpenSpec",
-   "about": "Spec-driven development (SDD) for AI coding assistants.",
-   "stars": 77577,
-   "language": "TypeScript",
-   "topics": [
-    "ai",
-    "context-engineering",
-    "engineering",
-    "planning",
-    "prd",
-    "sdd"
-   ],
-   "created": "2025-08-05",
-   "starsPerDay": 154,
-   "via": [
-    "github-trending-rss"
-   ]
-  },
-  {
-   "repo": "clash-verge-rev/clash-verge-rev",
-   "about": "A modern GUI client based on Tauri, designed to run in Windows, macOS and Linux for tailored proxy experience",
-   "stars": 166634,
-   "language": "Rust",
-   "topics": [
-    "clash",
-    "clash-meta",
-    "clash-verge",
-    "linux",
-    "mac",
-    "mihomo"
-   ],
-   "created": "2023-11-21",
-   "starsPerDay": 148,
-   "via": [
-    "mastodon-rusttrending"
-   ]
-  },
-  {
-   "repo": "mksglu/context-mode",
-   "about": "Free, local plugin that keeps tool output out of your coding agent's context window. Sandbox and SQLite FTS5 search, 99% fewer bytes in context. Works with Clau",
-   "stars": 43777,
-   "language": "JavaScript",
-   "topics": [
-    "antigravity",
-    "claude",
-    "claude-code",
-    "claude-code-hooks",
-    "claude-code-plugins",
-    "claude-code-skill"
-   ],
-   "created": "2026-02-23",
-   "starsPerDay": 145,
-   "via": [
-    "mastodon-ghtrend"
-   ]
-  },
-  {
-   "repo": "K-Dense-AI/scientific-agent-skills",
-   "about": "Turn any AI agent into an AI Scientist. The #1 Agent Skills library for science, used by 250,000+ scientists worldwide. 177 ready-to-use validated skills plus 1",
-   "stars": 61308,
+   "repo": "sickn33/agentic-awesome-skills",
+   "about": "3,899+ reusable AI agent skills for Claude Code, Codex, Cursor and Gemini CLI. AAS Core adds local catalog discovery, agent-owned selection and plan preview. CL",
+   "stars": 53912,
    "language": "Python",
    "topics": [
     "agent-skills",
-    "ai-scientist",
-    "bioinformatics",
-    "chemoinformatics",
-    "claude",
-    "claude-skills"
+    "agentic-skills",
+    "ai-agent-skills",
+    "ai-agents",
+    "ai-coding",
+    "ai-workflows"
    ],
-   "created": "2025-10-19",
-   "starsPerDay": 143,
+   "created": "2026-01-14",
+   "starsPerDay": 158,
    "via": [
-    "github-trending-rss"
-   ]
-  },
-  {
-   "repo": "naklecha/caramel-2",
-   "about": "Caramel-2, a voice model that runs on your MacBook",
-   "stars": 835,
-   "language": "Python",
-   "topics": [],
-   "created": "2026-12-16",
-   "starsPerDay": 139,
-   "via": [
-    "tg-github-open-source"
-   ]
-  },
-  {
-   "repo": "openai/codex-plugin-cc",
-   "about": "Use Codex from Claude Code to review code or delegate tasks.",
-   "stars": 36100,
-   "language": "JavaScript",
-   "topics": [],
-   "created": "2026-03-30",
-   "starsPerDay": 135,
-   "via": [
-    "github-trending-rss"
+    "bsky-github-trending"
    ]
   },
   {
    "repo": "zheznanohana/nekodrop",
    "about": "One radio, two worlds, never offline — native AirDrop on Windows over the Wi-Fi card already inside your laptop. ｜ 一块网卡，两个世界，永不掉线 — 用笔记本自带无线网卡在 Windows 上原生收发 Ai",
-   "stars": 4567,
+   "stars": 4575,
    "language": "Rust",
    "topics": [
     "airdrop",
@@ -1126,236 +326,617 @@
     "iwlwifi"
    ],
    "created": "2026-11-17",
-   "starsPerDay": 130,
+   "starsPerDay": 131,
    "via": [
     "bsky-githubopensource"
    ]
   },
   {
-   "repo": "jesdga95/basalt",
-   "about": "Local inference engine optimized for NVIDIA Blackwell",
-   "stars": 9263,
-   "language": "C++",
+   "repo": "Rover1218/PixelPerch",
+   "about": "A Dynamic Island and a glass dock (taskbar replacement) for Windows 11 and Windows 10, on x64 and ARM64: music, calendar, file shelf, clipboard and more. One sm",
+   "stars": 1936,
+   "language": "Rust",
    "topics": [
-    "blackwell",
-    "cuda",
-    "llm-inference",
-    "local-llm",
-    "moe",
-    "nvidia"
+    "arm64",
+    "customization",
+    "desktop-app",
+    "direct2d",
+    "dock",
+    "dynamic-island"
    ],
-   "created": "2026-10-06",
-   "starsPerDay": 122,
+   "created": "2026-12-07",
+   "starsPerDay": 129,
    "via": [
-    "tg-github-open-source"
-   ]
-  },
-  {
-   "repo": "Yeachan-Heo/oh-my-claudecode",
-   "about": "Teams-first Multi-agent orchestration for Claude Code",
-   "stars": 41407,
-   "language": "TypeScript",
-   "topics": [
-    "agentic-coding",
-    "ai-agents",
-    "automation",
-    "claude",
-    "claude-code",
-    "multi-agent-systems"
-   ],
-   "created": "2026-01-09",
-   "starsPerDay": 119,
-   "via": [
-    "github-trending-rss"
+    "bsky-githubopensource"
    ]
   },
   {
    "repo": "hitxueliang/cancel-without-pain",
    "about": "Direct subscription cancellation URLs, hidden downgrade flows & billing support scripts across 50+ US/UK/AU services (no dark-pattern mazes).",
-   "stars": 233,
+   "stars": 235,
    "language": null,
    "topics": [],
    "created": "2026-12-20",
-   "starsPerDay": 117,
+   "starsPerDay": 118,
    "via": [
     "hn-show-github"
    ]
   },
   {
-   "repo": "router-for-me/CLIProxyAPI",
-   "about": "Wrap Antigravity, ChatGPT Codex, Claude Code, Grok Build, Muse Code, Devin as an OpenAI/Gemini/Claude/Codex compatible API service, allowing you to enjoy the fr",
-   "stars": 61112,
-   "language": "Go",
-   "topics": [
-    "antigravity",
-    "claude",
-    "claude-code",
-    "codex",
-    "devin",
-    "gemini"
-   ],
-   "created": "2025-07-01",
-   "starsPerDay": 113,
-   "via": [
-    "github-trending-rss"
-   ]
-  },
-  {
-   "repo": "zeroclaw-labs/zeroclaw",
-   "about": "Fast, small, and fully autonomous AI personal assistant infrastructure, any OS, any platform — deploy anywhere, swap anything 🦀",
-   "stars": 33875,
-   "language": "Rust",
-   "topics": [
-    "agent",
-    "agentic",
-    "ai",
-    "ai-assistant",
-    "hermes-agent",
-    "infra"
-   ],
-   "created": "2026-02-13",
-   "starsPerDay": 109,
-   "via": [
-    "mastodon-rusttrending"
-   ]
-  },
-  {
-   "repo": "ESP-DECT/esp-dect",
-   "about": "",
-   "stars": 206,
+   "repo": "antirez/ds4",
+   "about": "DeepSeek 4 Flash and PRO local inference engine for Metal, CUDA and ROCm",
+   "stars": 25211,
    "language": "C",
    "topics": [],
-   "created": "2026-12-20",
-   "starsPerDay": 103,
+   "created": "2026-05-06",
+   "starsPerDay": 110,
    "via": [
-    "hn-show-github"
+    "bsky-github-trending"
    ]
   },
   {
-   "repo": "SamG-Coder/ProcThreeTree",
-   "about": "",
-   "stars": 1019,
-   "language": "JavaScript",
-   "topics": [],
-   "created": "2026-12-11",
-   "starsPerDay": 102,
-   "via": [
-    "devto-morinaga"
-   ]
-  },
-  {
-   "repo": "PrimeIntellect-ai/prime-agent",
-   "about": "A self-improving RLM agent for coding workflows and long-running autonomous tasks.",
-   "stars": 23274,
+   "repo": "LadybirdBrowser/ladybird",
+   "about": "Truly independent web browser",
+   "stars": 72640,
    "language": "Rust",
-   "topics": [],
-   "created": "2026-05-08",
-   "starsPerDay": 102,
+   "topics": [
+    "browser",
+    "browser-engine"
+   ],
+   "created": "2024-05-30",
+   "starsPerDay": 78,
    "via": [
     "mastodon-rusttrending"
    ]
   },
   {
-   "repo": "google/skills",
-   "about": "Agent Skills for Google products and technologies",
-   "stars": 26497,
+   "repo": "1jehuang/jcode",
+   "about": "High performance coding agent harness written in Rust, built for heavy multi-agent dev workflows",
+   "stars": 23590,
+   "language": "Rust",
+   "topics": [
+    "ai",
+    "ai-agent",
+    "ai-coding-agent",
+    "claude",
+    "cli",
+    "coding-agent"
+   ],
+   "created": "2026-01-05",
+   "starsPerDay": 67,
+   "via": [
+    "bsky-github-trending"
+   ]
+  },
+  {
+   "repo": "sudiptacmd/homedroid",
+   "about": "Turn an old Android phone into a home server: SSH, web hosting, Jellyfin with hardware transcoding, Immich, qBittorrent, Home Assistant and a web dashboard. No ",
+   "stars": 4473,
+   "language": "Kotlin",
+   "topics": [
+    "android",
+    "android-server",
+    "cloudflare-tunnel",
+    "home-server",
+    "homelab",
+    "immich"
+   ],
+   "created": "2026-09-29",
+   "starsPerDay": 53,
+   "via": [
+    "bsky-githubopensource"
+   ]
+  },
+  {
+   "repo": "flectar/mail",
+   "about": "Built from the ground up for speed. Flectar Mail delivers native performance, instant startup, and about 20 MB of private memory at idle.",
+   "stars": 5286,
+   "language": "Rust",
+   "topics": [
+    "android",
+    "caldav",
+    "calendar",
+    "contacts",
+    "cross-platform",
+    "desktop-app"
+   ],
+   "created": "2026-09-03",
+   "starsPerDay": 48,
+   "via": [
+    "mastodon-rusttrending"
+   ]
+  },
+  {
+   "repo": "scenario-labs/skills",
+   "about": "Get production-ready images, video, audio, and 3D from any AI agent: skills that pick the right model, price before spending, and keep characters and brands con",
+   "stars": 5918,
    "language": "Python",
    "topics": [
-    "google",
-    "googlecloud",
+    "3d-models",
+    "agent-skills",
+    "ai-agents",
+    "ai-art",
+    "blender",
+    "claude-code"
+   ],
+   "created": "2026-08-12",
+   "starsPerDay": 45,
+   "via": [
+    "bsky-github-trending"
+   ]
+  },
+  {
+   "repo": "SnailSploit/Claude-Red",
+   "about": "claude-red is a curated library of offensive security skills designed for the Claude skills system. Each skill is a structured SKILL.md file that primes Claude ",
+   "stars": 13257,
+   "language": "Python",
+   "topics": [
+    "claude-ai",
+    "claude-pt",
+    "claude-skills",
+    "redteam",
+    "redteam-tools",
     "skills"
    ],
-   "created": "2026-03-31",
-   "starsPerDay": 100,
+   "created": "2026-03-04",
+   "starsPerDay": 45,
+   "via": [
+    "bsky-github-trending"
+   ]
+  },
+  {
+   "repo": "jordanful/supergif",
+   "about": "A GIF encoder written in Rust. 26–32% smaller files at comparable image quality, using the same GIF89a format since 1989.",
+   "stars": 170,
+   "language": "HTML",
+   "topics": [],
+   "created": "2026-12-18",
+   "starsPerDay": 43,
+   "via": [
+    "hn-show-github"
+   ]
+  },
+  {
+   "repo": "openai/plugins",
+   "about": "OpenAI Plugins",
+   "stars": 12698,
+   "language": "JavaScript",
+   "topics": [],
+   "created": "2026-03-04",
+   "starsPerDay": 43,
    "via": [
     "github-trending-rss"
    ]
   },
   {
-   "repo": "danielwh2/ply2d",
-   "about": "ply2d: zero-WebGL 2.5D pixel-art engine (6.9 KiB gzip), model importers, React components, engine adapters, and coding-agent skill.",
-   "stars": 3005,
+   "repo": "MengTo/Skills",
+   "about": "Agent skills for designers and builders using Codex, Claude, Cursor, and other AI coding agents. At DesignCode, I teach courses on using AI tools to build apps ",
+   "stars": 12801,
+   "language": "HTML",
+   "topics": [],
+   "created": "2026-02-03",
+   "starsPerDay": 40,
+   "via": [
+    "bsky-github-trending"
+   ]
+  },
+  {
+   "repo": "ag-ui-protocol/ag-ui",
+   "about": "AG-UI: the Agent-User Interaction Protocol. Bring Agents into Frontend Applications.",
+   "stars": 23724,
    "language": "TypeScript",
    "topics": [
-    "agent-skills",
-    "aseprite",
-    "canvas",
-    "claude-code",
-    "codex",
-    "cursor"
+    "ag-ui-protocol",
+    "agent-frontend",
+    "agent-ui",
+    "agentic-workflow",
+    "ai-agents"
    ],
-   "created": "2026-11-20",
-   "starsPerDay": 94,
+   "created": "2025-05-07",
+   "starsPerDay": 40,
+   "via": [
+    "bsky-github-trending"
+   ]
+  },
+  {
+   "repo": "goccy/go-linux",
+   "about": "A Linux machine inside a Go process: a real Linux kernel translated to Go that runs Linux programs and OCI container images, with no daemon, root, hypervisor or",
+   "stars": 780,
+   "language": "Go",
+   "topics": [
+    "arm64",
+    "container",
+    "containers",
+    "docker",
+    "docker-api",
+    "emulator"
+   ],
+   "created": "2026-11-30",
+   "starsPerDay": 35,
    "via": [
     "devto-morinaga"
    ]
   },
   {
-   "repo": "RinDig/icm-architect",
-   "about": "Agent skill: design any process, idea, or problem into an ICM workspace (folder structure as agent architecture), or restructure an existing folder into one",
-   "stars": 14588,
-   "language": "Python",
+   "repo": "ktataa/patchbay",
+   "about": "",
+   "stars": 144,
+   "language": "JavaScript",
    "topics": [],
-   "created": "2026-07-18",
-   "starsPerDay": 93,
+   "created": "2026-12-17",
+   "starsPerDay": 29,
+   "via": [
+    "hn-show-github"
+   ]
+  },
+  {
+   "repo": "ardia-browser/ardia",
+   "about": "Free, open-source Chromium browser with Arc's sidebar, Dia's polish, uBlock Origin, and a CLI for your own agents. Mac, Windows, Linux, iOS & Android.",
+   "stars": 5465,
+   "language": "Rust",
+   "topics": [
+    "arc-alternative",
+    "browser",
+    "browser-automation",
+    "chromium",
+    "claude-code",
+    "codex"
+   ],
+   "created": "2026-06-19",
+   "starsPerDay": 29,
    "via": [
     "github-jastfan-trending"
    ]
   },
   {
-   "repo": "bmad-code-org/BMAD-METHOD",
-   "about": "Breakthrough Method for Agile Ai Driven Development",
-   "stars": 57160,
-   "language": "Python",
+   "repo": "GyulyVGC/sniffnet",
+   "about": "Comfortably monitor your network traffic 🕵️‍♂️",
+   "stars": 44145,
+   "language": "Rust",
    "topics": [
-    "agile",
-    "ai",
-    "context-engineering",
-    "sdlc",
-    "spec-driven-development"
+    "app",
+    "application",
+    "cybersecurity",
+    "gui",
+    "iced",
+    "ip-geolocation"
    ],
-   "created": "2025-04-13",
-   "starsPerDay": 92,
+   "created": "2022-07-31",
+   "starsPerDay": 28,
    "via": [
-    "github-trending-rss"
+    "mastodon-rusttrending"
    ]
   },
   {
-   "repo": "VoltAgent/claude-code-skills",
-   "about": "Claude Code skills: a curated collection of 1000+ agent skills from official dev teams and the community, compatible with Claude Code, Codex, Gemini CLI, Cursor",
-   "stars": 38452,
-   "language": null,
+   "repo": "CapSoftware/Cap",
+   "about": "Open source Loom alternative. Beautiful, shareable screen recordings.",
+   "stars": 26960,
+   "language": "Rust",
    "topics": [
-    "agent-skills",
-    "ai-agents",
-    "awesome-list",
-    "claude-code",
-    "claude-code-skills",
-    "claude-skills"
+    "app",
+    "cap",
+    "coss",
+    "loom",
+    "mac",
+    "nextjs"
    ],
-   "created": "2025-10-28",
-   "starsPerDay": 92,
+   "created": "2023-11-17",
+   "starsPerDay": 24,
    "via": [
-    "github-trending-rss"
+    "mastodon-rusttrending"
    ]
   },
   {
-   "repo": "wshobson/agents",
-   "about": "Plugins, agents, skills, and commands for Claude Code, Codex CLI, Cursor, OpenCode, Antigravity CLI, GitHub Copilot, and Pi, written once in Markdown and adapte",
-   "stars": 44018,
+   "repo": "HuskerMinion/techo5",
+   "about": "Open firmware for the Echo Show 5, 1st and 2nd gen: Alpine Linux instead of Android, no Alexa. A local Home Assistant voice satellite with its own touch screen,",
+   "stars": 1875,
+   "language": "Go",
+   "topics": [
+    "alexa-alternative",
+    "alpine-linux",
+    "checkers",
+    "cronos",
+    "echo-show",
+    "echo-show-5"
+   ],
+   "created": "2026-09-14",
+   "starsPerDay": 19,
+   "via": [
+    "bsky-github-trending"
+   ]
+  },
+  {
+   "repo": "kalil0321/reverse-api-engineer",
+   "about": "Reverse engineer any website into a typed API client. Works with Claude Code, Codex, Cursor and OpenCode.",
+   "stars": 6841,
+   "language": "Python",
+   "topics": [],
+   "created": "2025-12-23",
+   "starsPerDay": 19,
+   "via": [
+    "github-jastfan-trending"
+   ]
+  },
+  {
+   "repo": "commaai/openpilot",
+   "about": "openpilot is an operating system for robotics. Currently, it upgrades the driver assistance system on 300+ supported cars.",
+   "stars": 66498,
    "language": "Python",
    "topics": [
-    "agent-skills",
-    "agentic-ai",
-    "ai-agents",
-    "anthropic",
-    "antigravity",
-    "claude"
+    "advanced-driver-assistance-systems",
+    "driver-assistance-systems",
+    "robotics"
    ],
-   "created": "2025-07-24",
-   "starsPerDay": 85,
+   "created": "2016-11-24",
+   "starsPerDay": 18,
    "via": [
-    "github-trending-rss"
+    "mastodon-ghtrend"
+   ]
+  },
+  {
+   "repo": "DayuanJiang/PecoFence",
+   "about": "A free, open-source Stardock Fences alternative for Windows 11 and 10. Glass fences, live folders, tabs, Peek. Rust, a few MB of RAM at rest, 11 languages, port",
+   "stars": 1825,
+   "language": "Rust",
+   "topics": [
+    "desktop",
+    "desktop-organizer",
+    "direct2d",
+    "fences",
+    "productivity",
+    "rust"
+   ],
+   "created": "2026-09-13",
+   "starsPerDay": 18,
+   "via": [
+    "mastodon-rusttrending"
+   ]
+  },
+  {
+   "repo": "dgtlmoon/changedetection.io",
+   "about": "Best and simplest tool for website change detection, web page monitoring, and website change alerts. Perfect for tracking content changes, price drops, restock ",
+   "stars": 36580,
+   "language": "Python",
+   "topics": [
+    "back-in-stock",
+    "change-alert",
+    "change-detection",
+    "change-monitoring",
+    "monitoring",
+    "notifications"
+   ],
+   "created": "2021-01-27",
+   "starsPerDay": 17,
+   "via": [
+    "noted"
+   ]
+  },
+  {
+   "repo": "gofiber/fiber",
+   "about": "⚡️ Express inspired web framework written in Go",
+   "stars": 41156,
+   "language": "Go",
+   "topics": [
+    "express",
+    "expressjs",
+    "fast",
+    "fiber",
+    "flexible",
+    "framework"
+   ],
+   "created": "2020-01-16",
+   "starsPerDay": 16,
+   "via": [
+    "mastodon-ghtrend"
+   ]
+  },
+  {
+   "repo": "fabio-rovai/open-ontologies",
+   "about": "Plan, apply and roll back changes to a production ontology, with a blast radius report and a proof an auditor can re-check.",
+   "stars": 3506,
+   "language": "Rust",
+   "topics": [
+    "ai-native",
+    "description-logics",
+    "formal-verification",
+    "infrastructure-as-code",
+    "isabelle-language",
+    "knowledge-graph"
+   ],
+   "created": "2026-03-09",
+   "starsPerDay": 12,
+   "via": [
+    "mastodon-rusttrending"
+   ]
+  },
+  {
+   "repo": "Mahmud0808/TeleDrive",
+   "about": "Turn a private Telegram channel into your personal cloud drive. Android, Windows, Linux and macOS, auto backup, optional E2E encryption, built-in file manager a",
+   "stars": 1285,
+   "language": "Kotlin",
+   "topics": [
+    "android",
+    "backup",
+    "cloud-storage",
+    "compose-multiplatform",
+    "encryption",
+    "file-manager"
+   ],
+   "created": "2026-08-21",
+   "starsPerDay": 10,
+   "via": [
+    "tg-github-open-source"
+   ]
+  },
+  {
+   "repo": "crowdsecurity/crowdsec",
+   "about": "Open-source IDS/IPS, WAF and bot detection for Linux, Windows, Docker and Kubernetes, with a crowdsourced blocklist of malicious IPs.",
+   "stars": 16232,
+   "language": "Go",
+   "topics": [
+    "anti-bot",
+    "blocklist",
+    "bot-detection",
+    "bot-protection",
+    "cybersecurity",
+    "docker"
+   ],
+   "created": "2020-05-15",
+   "starsPerDay": 7,
+   "via": [
+    "noted"
+   ]
+  },
+  {
+   "repo": "abhinavxd/libredesk",
+   "about": "Open-source, self-hosted customer support desk in a single binary. A lightweight alternative to Intercom, Zendesk, Chatwoot.",
+   "stars": 5690,
+   "language": "Go",
+   "topics": [
+    "ai-agent",
+    "chat-widget",
+    "customer-service",
+    "customer-success",
+    "customer-support",
+    "customer-support-automation"
+   ],
+   "created": "2024-05-12",
+   "starsPerDay": 6,
+   "via": [
+    "mastodon-ghtrend"
+   ]
+  },
+  {
+   "repo": "unitycatalog/unitycatalog",
+   "about": "Open, Multi-modal Catalog for Data & AI",
+   "stars": 4369,
+   "language": "Java",
+   "topics": [
+    "apache-iceberg",
+    "apache-spark",
+    "catalog-managed-tables",
+    "delta-lake",
+    "iceberg-rest-catalog",
+    "unity-catalog"
+   ],
+   "created": "2024-06-13",
+   "starsPerDay": 5,
+   "via": [
+    "bsky-github-trending"
+   ]
+  },
+  {
+   "repo": "HiveForensics-AI/knolo-core",
+   "about": "The open framework AI agents use to share knowledge with one another. Pack knowledge into a portable, verifiable Knowledge Image, pin it by digest, mount it loc",
+   "stars": 1312,
+   "language": "JavaScript",
+   "topics": [
+    "agent-skills",
+    "ai-agents",
+    "deterministic-search",
+    "gemini-cli-extension",
+    "knolo",
+    "knowledge-bases"
+   ],
+   "created": "2025-08-24",
+   "starsPerDay": 3,
+   "via": [
+    "bsky-github-trending"
+   ]
+  },
+  {
+   "repo": "NVIDIA/physicsnemo",
+   "about": "PhysicsNeMo is an open-source framework for researching, implementing, training, and deploying state-of-the-art Physics-AI models",
+   "stars": 4409,
+   "language": "Python",
+   "topics": [
+    "cfd",
+    "deep-learning",
+    "machine-learning",
+    "nvidia-gpu",
+    "nvidia-warp",
+    "pde"
+   ],
+   "created": "2023-01-26",
+   "starsPerDay": 3,
+   "via": [
+    "bsky-github-trending"
+   ]
+  },
+  {
+   "repo": "JustDashboard/Just-Dashboard",
+   "about": "Your whole Linux server in one private control panel: deploy apps, Docker, databases, proxy & TLS, terminal, files, Git and backups. Free and self-hosted.",
+   "stars": 197,
+   "language": "Go",
+   "topics": [
+    "control-panel",
+    "dashboard",
+    "database-management",
+    "deployment",
+    "devops",
+    "docker"
+   ],
+   "created": "2026-08-18",
+   "starsPerDay": 2,
+   "via": [
+    "hn-show-github"
+   ]
+  },
+  {
+   "repo": "harelba/q",
+   "about": "q - Run SQL directly on delimited files and multi-file sqlite databases",
+   "stars": 10365,
+   "language": "Python",
+   "topics": [
+    "cli",
+    "command-line",
+    "command-line-tool",
+    "csv",
+    "database",
+    "python"
+   ],
+   "created": "2012-01-30",
+   "starsPerDay": 2,
+   "via": [
+    "devto-gittrending"
+   ]
+  },
+  {
+   "repo": "logtide-dev/logtide",
+   "about": "🛡️ Open-source observability platform and SIEM. Logs, traces and metrics with OTLP ingestion and Sigma detection rules. Self-hosted, GDPR-ready alternative to ",
+   "stars": 471,
+   "language": "TypeScript",
+   "topics": [
+    "devops",
+    "docker",
+    "docker-compose",
+    "gdpr",
+    "log-management",
+    "monitoring"
+   ],
+   "created": "2025-11-14",
+   "starsPerDay": 1,
+   "via": [
+    "noted"
+   ]
+  },
+  {
+   "repo": "coneshare/coneshare",
+   "about": "Self-Hosted Virtual Data Room (VDR) & Document Tracking. Open-Source DocSend alternative with Built-in MCP Server.",
+   "stars": 111,
+   "language": "Python",
+   "topics": [
+    "chatgpt",
+    "claude",
+    "dataroom",
+    "docsend-alternative",
+    "document-tracking",
+    "dropbox"
+   ],
+   "created": "2025-09-13",
+   "starsPerDay": 0,
+   "via": [
+    "ruanyf-weekly"
    ]
   }
  ]

@@ -20,9 +20,9 @@ const el = (t, p = {}, ...k) => { const n = Object.assign(document.createElement
 const get = (p) => fetch(p, { cache: 'no-cache' }).then((r) => (r.ok ? r.json() : null));
 const [{ sources }, status] = await Promise.all([get('data/sources.json'), get('data/source-status.json')]);
 const GROUPS = [
-  ['weekly', 'Read every week', 'Public feeds that a weekly job checks for repos not listed yet.'],
+  ['weekly', 'Read every week', 'Public feeds, checked each Monday for repos not listed yet.'],
   ['browser', 'Opened every week', 'Creator pages without a feed.'],
-  ['by-hand', 'Read by hand', 'These platforms do not open posts to automated readers.'],
+  ['by-hand', 'Read by hand', 'An automated reader gets no posts, no fresh posts or no repo names from these.'],
   ['unconfirmed', 'Not confirmed yet', 'Known to share repos, but the feed has not been read.'],
 ];
 document.getElementById('sum').textContent = `${sources.length} accounts and feeds on ${new Set(sources.map((s) => s.platform)).size} platforms.`;

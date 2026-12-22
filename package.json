@@ -5,13 +5,8 @@
   "license": "MIT",
   "scripts": {
     "refresh": "node scripts/refresh.mjs",
-    "scan": "node scripts/scan.mjs",
     "post": "node scripts/render-post.mjs",
     "check": "node scripts/check.mjs",
     "test": "node --test scripts/site.test.mjs"
-  },
-  "dependencies": {
-    "@resvg/resvg-js": "^2.6.2",
-    "satori": "^0.67.1"
   }
 }

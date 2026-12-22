@@ -25,5 +25,8 @@ for (const f of list('data/weeks')) {
   const w = read(`data/weeks/${f}`);
   if (f !== `${w.week}.json` || !['claimed', 'done'].includes(w.status)) errors.push(`data/weeks/${f} is not valid`);
 }
+const figures = read('data/figures.json').repos;
+const missing = [...seen.keys()].filter((k) => !Object.keys(figures).some((n) => n.toLowerCase() === k));
+if (missing.length) errors.push(`No figures yet, run scripts/refresh.mjs: ${missing.join(', ')}`);
 if (errors.length) { console.error(errors.join('\n')); process.exit(1); }
 console.log(`${seen.size} repos in ${concepts.length} concepts, all fine`);

@@ -1,5 +1,5 @@
 {
- "note": "Add, drop or change sources here. state: weekly = the Monday job reads the feed. browser = the weekly scan opens the page. by-hand = posts are not open to automated readers. unconfirmed = listed, not read yet.",
+ "note": "Add, drop or change sources here. state: weekly = the Monday run reads the feed. browser = the Monday run opens the page. by-hand = an automated reader gets no posts, no fresh posts or no repo names from it. unconfirmed = listed, not read yet.",
  "sources": [
   {
    "id": "fb-rammcodes",
@@ -65,7 +65,7 @@
    "feedType": "bluesky",
    "covers": "Pitches for one open source app or developer tool per post",
    "cadence": "Several a day",
-   "state": "weekly"
+   "state": "by-hand"
   },
   {
    "id": "mastodon-ghtrend",
@@ -153,7 +153,7 @@
    "feedType": "rss",
    "covers": "Monthly hand-picked list of beginner-friendly projects by language, in Chinese and English",
    "cadence": "Monthly",
-   "state": "weekly"
+   "state": "by-hand"
   },
   {
    "id": "ruanyf-weekly",
@@ -175,7 +175,7 @@
    "feedType": "rss",
    "covers": "Weekly developer tool reviews, not only open source",
    "cadence": "Weekly",
-   "state": "weekly"
+   "state": "by-hand"
   },
   {
    "id": "selfh-st",
@@ -186,7 +186,7 @@
    "feedType": "rss",
    "covers": "Weekly news and new releases for self-hosted software",
    "cadence": "Weekly",
-   "state": "weekly"
+   "state": "by-hand"
   },
   {
    "id": "noted",
@@ -208,7 +208,7 @@
    "feedType": "rss",
    "covers": "Weekly Go news with a tools and libraries section",
    "cadence": "Weekly",
-   "state": "weekly"
+   "state": "by-hand"
   },
   {
    "id": "terminal-trove",
@@ -263,7 +263,7 @@
    "feedType": "telegram",
    "covers": "Bot posting repos from GitHub's trending page",
    "cadence": "Several a day",
-   "state": "weekly"
+   "state": "by-hand"
   },
   {
    "id": "tg-github-open-source",

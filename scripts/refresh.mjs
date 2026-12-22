@@ -1,5 +1,5 @@
 // Reads every listed repo at GitHub and writes data/figures.json. Never edits the list itself.
-import { read, write, exists, list, weekId, github, pool } from './common.mjs';
+import { read, write, exists, list, weekId, readRepos } from './common.mjs';
 
 const tools = read('data/tools.json');
 const old = exists('data/figures.json') ? read('data/figures.json') : { repos: {} };
@@ -7,23 +7,23 @@ const names = [...new Set(tools.concepts.flatMap((c) => c.tools.map((t) => t.rep
 const repos = {};
 const failed = [];
 
-await pool(names, 6, async (name) => {
-  try {
-    const r = await github(`/repos/${name}`);
-    const langs = await github(`/repos/${name}/languages`).catch(() => ({}));
-    const total = Object.values(langs).reduce((a, b) => a + b, 0);
-    repos[name] = {
-      stars: r.stargazers_count, forks: r.forks_count, sizeKb: r.size, language: r.language,
-      languages: Object.entries(langs).map(([n, b]) => [n, Math.round((b / total) * 100)]).filter(([, p]) => p >= 5).slice(0, 4),
-      topics: (r.topics || []).slice(0, 8), license: r.license?.spdx_id ?? null, archived: r.archived,
-      created: r.created_at.slice(0, 10), pushed: r.pushed_at.slice(0, 10), issues: r.open_issues_count,
-      homepage: r.homepage || null, movedTo: r.full_name.toLowerCase() === name.toLowerCase() ? undefined : r.full_name,
-    };
-  } catch (e) {
-    failed.push(`${name}: ${e.message}`);
-    if (old.repos[name]) repos[name] = { ...old.repos[name], stale: true };
+const read1 = await readRepos(names);
+for (const name of names) {
+  const r = read1.get(name.toLowerCase());
+  const was = old.repos[name];
+  if (!r) {
+    failed.push(`${name}: not found. Renamed, deleted or private?`);
+    if (was) repos[name] = { ...was, stale: true };
+    continue;
   }
-});
+  // Search gives the main language only. The full mix was read on 22 Dec 2026 and is kept while the main language stays the same.
+  const mix = was?.language === r.language ? was?.languages : undefined;
+  repos[name] = {
+    stars: r.stargazers_count, forks: r.forks_count, sizeKb: r.size, language: r.language, languages: mix,
+    topics: (r.topics || []).slice(0, 8), license: r.license?.spdx_id ?? null, archived: r.archived,
+    created: r.created_at.slice(0, 10), pushed: r.pushed_at.slice(0, 10), issues: r.open_issues_count, homepage: r.homepage || null,
+  };
+}
 
 // A broad failure means GitHub or the token is the problem: keep the last good file.
 if (failed.length > names.length / 4) {

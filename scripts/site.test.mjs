@@ -1,7 +1,7 @@
 import test from 'node:test';
 import assert from 'node:assert/strict';
 import { weekId, read } from './common.mjs';
-import { repoLinks, items } from './scan.mjs';
+import { parse } from './scan.mjs';
 import { story, captions } from './render-post.mjs';
 import { rankConcept, compact, size, ago } from '../lib/score.mjs';
 
@@ -11,15 +11,9 @@ test('week changes at midnight in Dhaka', () => {
   assert.equal(weekId('2026-12-27T18:01:00Z'), '2026-W53');
   assert.equal(weekId('2027-01-04T12:00:00Z'), '2027-W01');
 });
-test('repo links are found and cleaned', () => {
-  const t = '<a href="https://github.com/a-b/c.d">x</a> github.com/sponsors/me https://github.com/foo/bar.git, https:&#x2F;&#x2F;github.com&#x2F;x&#x2F;y.';
-  assert.deepEqual(repoLinks(t), ['a-b/c.d', 'foo/bar', 'x/y']);
-});
-test('each feed type gives items with dates', () => {
-  assert.equal(items('rss', '<rss><item><pubDate>Mon, 21 Dec 2026 10:00:00 GMT</pubDate></item></rss>')[0].date, 'Mon, 21 Dec 2026 10:00:00 GMT');
-  assert.equal(items('atom', '<feed><entry><updated>2026-12-21T10:00:00Z</updated></entry></feed>')[0].date, '2026-12-21T10:00:00Z');
-  assert.equal(items('bluesky', JSON.stringify({ feed: [{ post: { record: { createdAt: '2026-12-21', text: 'x' } } }] }))[0].date, '2026-12-21');
-  assert.equal(items('telegram', 'a tgme_widget_message_wrap <time datetime="2026-12-21T01:00:00+00:00">')[0].date, '2026-12-21T01:00:00+00:00');
+test('a feed list is read, with links cleaned and strange lines left out', () => {
+  const r = parse('# one 2026-12-22\nhttps://github.com/a-b/c.d\nx/y.git\nnot a repo\n\n# two failed HTTP 403');
+  assert.deepEqual(r, { one: { ok: true, newest: '2026-12-22', repos: ['a-b/c.d', 'x/y'] }, two: { ok: false, error: 'HTTP 403', repos: [] } });
 });
 test('score stays in range, archived repos lose activity points, ranks have no gaps', () => {
   const { concepts } = read('data/tools.json');

@@ -1,134 +1,64 @@
 {
- "checkedAt": "2026-12-22T07:56:38Z",
+ "checkedAt": "2026-12-22T09:56:12Z",
  "sources": {
   "bsky-github-trending": {
    "ok": true,
-   "items": 30,
-   "recent": 30,
-   "links": 29,
+   "links": 24,
    "newest": "2026-12-22"
   },
   "bsky-githubopensource": {
    "ok": true,
-   "items": 30,
-   "recent": 17,
-   "links": 17,
+   "links": 6,
    "newest": "2026-12-21"
-  },
-  "bsky-githubprojects": {
-   "ok": true,
-   "items": 30,
-   "recent": 30,
-   "links": 0,
-   "newest": "2026-12-22"
-  },
-  "console-dev": {
-   "ok": true,
-   "items": 10,
-   "recent": 10,
-   "links": 0,
-   "newest": "2026-12-17"
   },
   "devto-gittrending": {
    "ok": true,
-   "items": 12,
-   "recent": 8,
-   "links": 3,
+   "links": 2,
    "newest": "2026-12-21"
   },
   "devto-morinaga": {
    "ok": true,
-   "items": 12,
-   "recent": 1,
-   "links": 6,
+   "links": 3,
    "newest": "2026-12-19"
   },
   "github-jastfan-trending": {
    "ok": true,
-   "items": 25,
-   "recent": 25,
-   "links": 25,
+   "links": 3,
    "newest": "2026-12-22"
   },
   "github-trending-rss": {
    "ok": true,
-   "items": 13,
-   "recent": 13,
-   "links": 95,
-   "newest": null
-  },
-  "golang-weekly": {
-   "ok": true,
-   "items": 4,
-   "recent": 1,
-   "links": 0,
-   "newest": "2026-12-18"
-  },
-  "hellogithub": {
-   "ok": true,
-   "items": 128,
-   "recent": 0,
-   "links": 0,
-   "newest": "2026-11-27"
+   "links": 2,
+   "newest": "2026-12-21"
   },
   "hn-show-github": {
    "ok": true,
-   "items": 50,
-   "recent": 13,
-   "links": 13,
+   "links": 6,
    "newest": "2026-12-22"
   },
   "mastodon-ghtrend": {
    "ok": true,
-   "items": 20,
-   "recent": 9,
-   "links": 76,
+   "links": 10,
    "newest": "2026-12-21"
   },
   "mastodon-rusttrending": {
    "ok": true,
-   "items": 20,
-   "recent": 20,
-   "links": 20,
+   "links": 7,
    "newest": "2026-12-22"
   },
   "noted": {
    "ok": true,
-   "items": 50,
-   "recent": 7,
-   "links": 4,
+   "links": 3,
    "newest": "2026-12-17"
   },
   "ruanyf-weekly": {
    "ok": true,
-   "items": 3,
-   "recent": 1,
-   "links": 12,
+   "links": 2,
    "newest": "2026-12-18"
-  },
-  "selfh-st": {
-   "ok": true,
-   "items": 25,
-   "recent": 1,
-   "links": 0,
-   "newest": "2026-12-18"
-  },
-  "terminal-trove": {
-   "ok": false,
-   "error": "HTTP 403"
   },
   "tg-github-open-source": {
    "ok": true,
-   "items": 20,
-   "recent": 20,
-   "links": 15,
-   "newest": "2026-12-22"
-  },
-  "tg-githubtrending": {
-   "ok": true,
-   "items": 20,
-   "recent": 20,
-   "links": 20,
+   "links": 2,
    "newest": "2026-12-22"
   }
  }

@@ -3,8 +3,8 @@
 // A week with nothing new writes nothing.
 import fs from 'node:fs';
 import path from 'node:path';
-import satori from 'satori';
-import { Resvg } from '@resvg/resvg-js';
+import { satori } from '../vendor/satori.mjs';
+import { Resvg, initWasm } from '../vendor/resvg.mjs';
 import { ROOT, read, write, exists, list } from './common.mjs';
 import { rankConcept, compact } from '../lib/score.mjs';
 
@@ -95,13 +95,15 @@ export function captions(s) {
   return { x: xText, xLength: count(xText), facebook: fb };
 }
 
+let ready;
 export async function render(week) {
   const s = story(week);
   if (!s) return null;
   const fonts = [font('geist-sans-latin-400-normal.woff', 400, 'Sans'), font('geist-sans-latin-500-normal.woff', 500, 'Sans'), font('geist-mono-latin-400-normal.woff', 400, 'Mono')];
+  await (ready ??= initWasm(fs.readFileSync(path.join(ROOT, 'vendor/resvg.wasm'))));
   for (const [id, l] of Object.entries(LAYOUTS)) {
     const svg = await satori(l.draw(s), { width: l.width, height: l.height, fonts });
-    write(`posts/${week}/${id}.png`, new Resvg(svg, { fitTo: { mode: 'width', value: l.width } }).render().asPng());
+    write(`posts/${week}/${id}.png`, Buffer.from(new Resvg(svg, { fitTo: { mode: 'width', value: l.width } }).render().asPng()));
   }
   const c = captions(s);
   write(`posts/${week}/x.txt`, c.x + '\n');

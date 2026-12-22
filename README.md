@@ -8,17 +8,19 @@ Page: https://tanzir71.github.io/same-idea/
 
 ## How it stays current
 
-| Part | When | What it changes |
-| --- | --- | --- |
-| `Refresh and publish` workflow | Monday 02:00 Asia/Dhaka, and after each push | Reads every figure at GitHub, reads the feeds, renders the weekly post, publishes the page |
-| Weekly scan | Monday morning | Sorts new repos into concepts in `data/tools.json` and closes the week |
+One run each Monday morning does all of it and pushes the result to `main`. The page is served straight from `main`. There are no workflows in this repo and nothing to install.
+
+1. Reads the feeds and creator pages in `data/sources.json`, and checks the repos they name at GitHub.
+2. Sorts the good ones into concepts in `data/tools.json`.
+3. Reads every figure again, draws the weekly post and closes the week.
 
 ## Files
 
 - `data/tools.json`: the list. Concepts, their repos, one line on each, and where it was found. A tool can carry a `name` when its repo is called something else.
 - `data/sources.json`: the creators and feeds. Add or drop a source here without touching the page.
 - `data/skipped.json`: repos that were looked at and left out, with the reason.
-- `data/figures.json`, `data/history/`, `data/candidates.json`, `data/source-status.json`, `posts/`: written by the workflow. Do not edit them by hand.
+- `data/figures.json`, `data/history/`, `data/candidates.json`, `data/source-status.json`, `posts/`: written by the scripts. Do not edit them by hand.
+- `vendor/`: the two libraries that draw the post image, kept here so nothing has to be installed.
 - `data/weeks/`: one file per week. It stops two runs from doing the same week.
 - `lib/score.mjs`: the ranking. The page and the post image share it.
 
@@ -29,15 +31,15 @@ Each repo gets up to 100 points against the others in its own concept: stars 40 
 ## Run it locally
 
 ```
-npm ci
 npm run check
 npm test
+npm run refresh
 npm run post
 python3 -m http.server
 ```
 
-`npm run refresh` and `npm run scan` need a `GITHUB_TOKEN` for more than 60 requests an hour.
+`refresh` uses GitHub search, through the `gh` command where it is signed in and directly otherwise. Search gives one main language for each repo. The language mix of the first 131 repos was read on 22 December 2026.
 
 ## Licence
 
-Code: MIT. Geist fonts: SIL Open Font License, see `assets/fonts/LICENSE`. Repo figures come from the GitHub API.
+Code: MIT. Geist fonts: SIL Open Font License, see `assets/fonts/LICENSE`. Image libraries in `vendor/`: MPL-2.0. Repo figures come from the GitHub API.
