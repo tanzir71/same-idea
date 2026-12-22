@@ -75,7 +75,7 @@ function row(r, wide) {
       el('div', { className: 'name' },
         el('a', { href: `https://github.com/${r.repo}`, textContent: name, rel: 'noopener' }),
         el('span', { className: 'owner', textContent: owner }),
-        r.isNew ? el('span', { className: 'tag new', textContent: 'New', title: 'Found this week' }) : null,
+        r.isNew ? el('span', { className: 'tag new', textContent: 'New', title: 'Added in the latest round' }) : null,
         r.archived ? el('span', { className: 'tag', textContent: 'Archived' }) : null),
       wide ? `${r.conceptName}. ${r.does}` : r.does,
       el('div', { className: 'meta' }, ...[`${compact(r.stars)} stars`, `${compact(r.forks)} forks`, size(r.sizeKb), r.language || 'No main language', licenceLabel(r.license), updated].map((t) => el('span', { textContent: t })))),
