@@ -7,6 +7,9 @@ const MAX = 80;
 const NOT_REPOS = new Set(['topics', 'features', 'sponsors', 'orgs', 'apps', 'marketplace', 'trending', 'collections',
   'about', 'login', 'settings', 'search', 'explore', 'pricing', 'enterprise', 'user-attachments', 'readme', 'users', 'events']);
 
+// Kept out of a public file. The weekly scan still judges what is left.
+const UNFIT = /hentai|nsfw|porn|xxx|adult content|成人|crack(ed|s)?\b|keygen|warez|stealer|ransomware|aimbot|wallhack/i;
+
 const decode = (s) => s.replace(/&lt;/g, '<').replace(/&gt;/g, '>').replace(/&quot;/g, '"').replace(/&#x2F;|&#47;/g, '/').replace(/&amp;/g, '&');
 
 export function repoLinks(text) {
@@ -63,6 +66,7 @@ async function main() {
     try {
       const r = await github(`/repos/${c.repo}`);
       if (r.fork || r.archived || r.stargazers_count < 100) return;
+      if (UNFIT.test(`${r.full_name} ${r.description ?? ''} ${(r.topics || []).join(' ')}`)) return;
       const days = Math.max(1, Math.round((Date.now() - new Date(r.created_at)) / 86400e3));
       rows.push({ repo: r.full_name, about: (r.description || '').slice(0, 160), stars: r.stargazers_count, language: r.language,
         topics: (r.topics || []).slice(0, 6), created: r.created_at.slice(0, 10), starsPerDay: Math.round(r.stargazers_count / days), via: [...c.via] });
